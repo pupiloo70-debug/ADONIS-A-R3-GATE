@@ -1,0 +1,25 @@
+{
+  "status": "reported or package-documented; not all independently retested",
+  "items": [
+    {
+      "id": "P05-AUTH",
+      "state": "OPEN",
+      "detail": "실제 독립 인증기 및 기존 기본 경로의 오독 위험"
+    },
+    {
+      "id": "P02-BOUNDARY",
+      "state": "OPEN",
+      "detail": "Proxy/toJSON 및 무경고 정규화; 기존 보고 기준"
+    },
+    {
+      "id": "CORE-INTEGRATION",
+      "state": "ON_HOLD",
+      "detail": "전체 회귀·충돌·롤백 미검증"
+    },
+    {
+      "id": "RTI-LEDGER",
+      "state": "OPEN",
+      "detail": "원장, 독립 인증, 스케줄러 후속 구현"
+    }
+  ]
+}

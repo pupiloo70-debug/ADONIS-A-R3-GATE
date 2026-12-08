@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-12-08",
+  "latest": {
+    "research_id": "VLS-P05-AUTHENTICATION-20261208-01",
+    "date_kst": "2026-12-08",
+    "status": "LOCAL_SYNTHETIC_CANDIDATE_PREPARED_FOR_PUBLICATION",
+    "source_main_reported": "f8ce1deeb260667e864c772f33040be41046fbe0",
+    "readme": "../RESEARCH/2026/12/08/VLS-P05-AUTHENTICATION-20261208-01/README-KO.md",
+    "manifest": "../RESEARCH/2026/12/08/VLS-P05-AUTHENTICATION-20261208-01/EXECUTION-MANIFEST.json",
+    "checksums": "../RESEARCH/2026/12/08/VLS-P05-AUTHENTICATION-20261208-01/SHA256SUMS",
+    "archive": "../RESEARCH/2026/12/08/VLS-P05-AUTHENTICATION-20261208-01/Adonis_VOS_20261208_P05_research.zip",
+    "archive_sha256": "4a9b7ad451db62f41f5f3912d92f7e44ba0653502f7cf923aa3235cdf71e5669",
+    "recheck": "../RESEARCH/2026/12/08/VLS-P05-AUTHENTICATION-20261208-01/ARCHIVE-RECHECK/receipt.json",
+    "tests": {
+      "scope": "VLS P05 synthetic and candidate regression only",
+      "new": 12,
+      "regression": 74
+    },
+    "integration_verified": false
+  },
+  "current_state": "../RULES/CURRENT-STATE.json"
+}
