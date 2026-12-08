@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-08",
+  "scope": "INITIAL_ARCHIVE_PREPARATION",
+  "decision_ref": "../R3-DECISIONS/R3-DECISION-20261204-01.json",
+  "decisions": {
+    "DEC-01": "APPROVED",
+    "DEC-02": "UNDER_REVIEW",
+    "DEC-03": "APPROVED",
+    "DEC-04": "APPROVED_INTERNAL_RESEARCH_ONLY"
+  },
+  "invariants": {
+    "axioms": "AX-01~10 unchanged",
+    "centralcore": "0.2 retained",
+    "civic_trace_0_4_5": "APPROVED_RETAINED",
+    "civic_trace_0_4_6": "ON_HOLD",
+    "score": null,
+    "total_score": null,
+    "r3_final_approval_authority": true,
+    "private_case_data_publication": false
+  },
+  "integration": "ON_HOLD",
+  "deployment_approved": false,
+  "new_ar3_write_authority_granted": false,
+  "automatic_publication_enabled": false,
+  "remote_repository_verified": false
+}

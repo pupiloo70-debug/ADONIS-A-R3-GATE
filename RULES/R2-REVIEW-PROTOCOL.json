@@ -1,0 +1,23 @@
+{
+  "status": "PROPOSED_PROTOCOL",
+  "roles": "R2 independent review; no R3 approval or original modification",
+  "required": [
+    "source commit",
+    "direct access scope",
+    "execution mode",
+    "environment and command if executed",
+    "evidence hashes",
+    "findings",
+    "counterexamples",
+    "dissent",
+    "unverified"
+  ],
+  "rules": [
+    "preserve prior receipt",
+    "distinguish reported and executed",
+    "agreement is not proof",
+    "no private case data",
+    "write access requires actual service permissions and explicit scope"
+  ],
+  "template": "../R2-REVIEWS/REVIEW-TEMPLATE.json"
+}

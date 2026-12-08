@@ -1,0 +1,29 @@
+{
+  "scope": "existing internal research delegation",
+  "allow": [
+    "isolated local technical correction",
+    "synthetic testing",
+    "internal reporting"
+  ],
+  "separate_approval": [
+    "new write access",
+    "publication",
+    "new cost",
+    "purpose or axiom change",
+    "core integration",
+    "deployment",
+    "external enforcement"
+  ],
+  "authority_before_duty": true,
+  "victim_repeated_burden_transfer": false,
+  "invariants": {
+    "axioms": "AX-01~10 unchanged",
+    "centralcore": "0.2 retained",
+    "civic_trace_0_4_5": "APPROVED_RETAINED",
+    "civic_trace_0_4_6": "ON_HOLD",
+    "score": null,
+    "total_score": null,
+    "r3_final_approval_authority": true,
+    "private_case_data_publication": false
+  }
+}
