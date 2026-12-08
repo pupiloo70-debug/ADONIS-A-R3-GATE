@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: bare self-reported flags
+ok 1 - bare self-reported flags
+  ---
+  duration_ms: 2.454719
+  type: 'test'
+  ...
+# Subtest: grant alone
+ok 2 - grant alone
+  ---
+  duration_ms: 0.241866
+  type: 'test'
+  ...
+# Subtest: same-controller self-review
+ok 3 - same-controller self-review
+  ---
+  duration_ms: 0.187483
+  type: 'test'
+  ...
+# Subtest: partial access assertion
+ok 4 - partial access assertion
+  ---
+  duration_ms: 0.13212
+  type: 'test'
+  ...
+# Subtest: later revoked access
+ok 5 - later revoked access
+  ---
+  duration_ms: 0.336749
+  type: 'test'
+  ...
+# Subtest: untrusted proof-shaped field
+ok 6 - untrusted proof-shaped field
+  ---
+  duration_ms: 0.292072
+  type: 'test'
+  ...
+# Subtest: wrong material receipt
+ok 7 - wrong material receipt
+  ---
+  duration_ms: 0.161054
+  type: 'test'
+  ...
+# Subtest: won outcome not independent authentication
+ok 8 - won outcome not independent authentication
+  ---
+  duration_ms: 0.210488
+  type: 'test'
+  ...
+# Subtest: preserve unrelated verification, counterevidence and authority boundary
+ok 9 - preserve unrelated verification, counterevidence and authority boundary
+  ---
+  duration_ms: 0.554137
+  type: 'test'
+  ...
+# Subtest: ordinary missing source stays open
+ok 10 - ordinary missing source stays open
+  ---
+  duration_ms: 0.370179
+  type: 'test'
+  ...
+# Subtest: legacy synthetic match stays unchanged
+ok 11 - legacy synthetic match stays unchanged
+  ---
+  duration_ms: 0.19195
+  type: 'test'
+  ...
+# Subtest: real input still rejected
+ok 12 - real input still rejected
+  ---
+  duration_ms: 0.378062
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.284697
