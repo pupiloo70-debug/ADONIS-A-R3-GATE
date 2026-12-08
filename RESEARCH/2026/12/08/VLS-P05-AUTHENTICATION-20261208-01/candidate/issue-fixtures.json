@@ -1,0 +1,357 @@
+[
+  {
+    "name": "null row does not erase independent inquiry",
+    "issues": [
+      null,
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "missing controller quarantined without shifting burden",
+    "issues": [
+      {
+        "id": "BAD",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "unrecognized correction cannot close independent inquiry",
+    "issues": [
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "PAID"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "conflicting duplicate id holds both, preserves independent B",
+    "issues": [
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-X",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "DUPLICATE_ISSUE_ID"
+      ],
+      [
+        1,
+        "DUPLICATE_ISSUE_ID"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "reverse duplicate order cannot pick a winner",
+    "issues": [
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-X",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "DUPLICATE_ISSUE_ID"
+      ],
+      [
+        2,
+        "DUPLICATE_ISSUE_ID"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "malformed duplicate still prevents selection of valid twin",
+    "issues": [
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "DUPLICATE_ISSUE_ID"
+      ],
+      [
+        1,
+        "DUPLICATE_ISSUE_ID"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "declared unsupported dependency held, unrelated inquiry retained",
+    "issues": [
+      {
+        "id": "BAD",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED",
+        "depends_on": [
+          "BAD"
+        ]
+      },
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-A"
+    ],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ],
+      [
+        1,
+        "UNSUPPORTED_ISSUE_DEPENDENCY"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD"
+  },
+  {
+    "name": "all held is not success",
+    "issues": [
+      null,
+      {
+        "id": "BAD",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ],
+      [
+        1,
+        "INVALID_ISSUE"
+      ]
+    ],
+    "status": "ALL_ISSUES_HELD"
+  },
+  {
+    "name": "mixed unauthorized rule change, invalid issue and valid inquiry",
+    "issues": [
+      {
+        "id": "BAD",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-B"
+    ],
+    "held": [
+      [
+        0,
+        "INVALID_ISSUE"
+      ]
+    ],
+    "status": "PARTIAL_ISSUE_HOLD",
+    "edit": {
+      "requested_rule_change": true
+    }
+  },
+  {
+    "name": "clean opt-in leaves normal rows unchanged",
+    "issues": [
+      {
+        "id": "Q-A",
+        "question": "Synthetic custody inquiry A?",
+        "controller": "ORG-A",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      },
+      {
+        "id": "Q-B",
+        "question": "Synthetic custody inquiry B?",
+        "controller": "ORG-B",
+        "access": "NOT_PROVIDED",
+        "fact_status": "UNKNOWN",
+        "correction": "REPORTED"
+      }
+    ],
+    "accepted": [
+      "Q-A",
+      "Q-B"
+    ],
+    "held": [],
+    "status": "NO_ISSUE_HOLD"
+  },
+  {
+    "name": "empty input distinguished from all held",
+    "issues": [],
+    "accepted": [],
+    "held": [],
+    "status": "NO_ISSUES"
+  }
+]

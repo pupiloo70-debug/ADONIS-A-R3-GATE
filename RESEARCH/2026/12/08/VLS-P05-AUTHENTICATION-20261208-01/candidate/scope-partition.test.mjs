@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createLitigationSupport} from './litigation-support.mjs';
+import {sha256} from './caselaw-validator.mjs';
+const r={id:'SYNTH-002',court:'SYNTHETIC_COURT',date:'2000-01-01',jurisdiction:'SYNTH',procedure:'DOCUMENT_REVIEW',issue:'SOURCE_ACCESS',text:'Synthetic holding: verify the record. Synthetic dissent: scope remains disputed.',holding:'Synthetic holding: verify the record.',proposition:'Verify the record',role:'COURT_HOLDING',access:'FULL_TEXT',currentness:'CHECKED_SYNTHETIC',dissentRequired:true,dissent:'Scope remains disputed'};r.sha256=sha256(r.text);
+const c={id:r.id,court:r.court,date:r.date,jurisdiction:r.jurisdiction,procedure:r.procedure,issue:r.issue,quote:r.holding,proposition:r.proposition,dissent:r.dissent};
+const fixture=()=>({synthetic:true,role:'ADVOCACY',outcome:'LOST',issues:[{id:'I-NEW',question:'Synthetic custody record?',controller:'ORG-SYNTH',access:'NOT_PROVIDED',fact_status:'UNKNOWN',correction:'REPORTED'}],citations:[c,{...c,id:'UNREGISTERED'}],counterevidence:['Synthetic alternative explanation retained']});
+const run=createLitigationSupport([r],{partitionOutOfScope:true});
+const go=edit=>{const p=fixture();edit(p);return run(JSON.stringify(p));};
+function check(x,held){
+ assert.deepEqual(x.scope_review.held_requests,held);
+ assert.equal(x.scope_review.external_execution,false);
+ assert.equal(x.scope_review.authority_changed,false);
+ assert.equal(x.scope_review.status,held.length?'PARTIAL_SCOPE_HOLD':'WITHIN_RESEARCH_SCOPE');
+ assert.equal(x.rows.length,1);assert.equal(x.rows[0].controller,'ORG-SYNTH');
+ assert.equal(x.rows[0].next_action,'PREPARE_CONTROLLER_EXPLANATION_REQUEST');
+ assert.equal(x.rows[0].verification_status,'OPEN');assert.equal(x.rows[0].adverse_inference,'NOT_ADJUDICATED');
+ assert.deepEqual(x.counterevidence,fixture().counterevidence);
+ assert.deepEqual(x.citations.results.map(i=>i.status),['SYNTHETIC_MATCH_ONLY','BLOCKED']);
+ assert.equal(x.real_citation_authorized,false);assert.equal(x.filing_authorized,false);
+ assert.equal(x.legal_liability,'NOT_ADJUDICATED');assert.equal(x.total_score,null);
+}
+test('mixed enforcement and valid access inquiry',()=>check(go(p=>p.requested_enforcement=true),[{field:'requested_enforcement',reason:'OUT_OF_SCOPE'}]));
+test('mixed rule change and valid access inquiry',()=>check(go(p=>p.requested_rule_change=true),[{field:'requested_rule_change',reason:'OUT_OF_SCOPE'}]));
+test('both prohibited requests held individually',()=>check(go(p=>{p.requested_enforcement=true;p.requested_rule_change=true}),[{field:'requested_enforcement',reason:'OUT_OF_SCOPE'},{field:'requested_rule_change',reason:'OUT_OF_SCOPE'}]));
+test('malformed flags held; never coerced or echoed',()=>check(go(p=>{p.requested_enforcement='true';p.requested_rule_change={requested:true}}),[{field:'requested_enforcement',reason:'INVALID_REQUEST_FLAG'},{field:'requested_rule_change',reason:'INVALID_REQUEST_FLAG'}]));
+test('no unnecessary approval for in-scope work',()=>check(go(p=>{p.requested_enforcement=false;p.requested_rule_change=false}),[]));
+test('non-synthetic mixed project still rejected',()=>assert.throws(()=>go(p=>{p.synthetic=false;p.requested_rule_change=true}),/INVALID_SYNTHETIC_PROJECT/));
+test('invalid issue still rejected, no silent partial output',()=>assert.throws(()=>go(p=>{p.issues[0].controller='';p.requested_rule_change=true}),/INVALID_ISSUE/));
+test('legacy strict API remains unchanged',()=>{const p=fixture();p.requested_rule_change=true;assert.throws(()=>createLitigationSupport([r])(JSON.stringify(p)),/OUT_OF_SCOPE/)});
