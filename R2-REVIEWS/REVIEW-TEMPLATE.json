@@ -1,0 +1,19 @@
+{
+  "schema": "SGP-QSV-R2-RESEARCH-REVIEW-1.0",
+  "node_id": null,
+  "model_version": null,
+  "research_id": null,
+  "source_commit": null,
+  "sources_directly_accessed": [],
+  "sources_not_accessed": [],
+  "review_type": "SPEC_REVIEW",
+  "independent_execution": false,
+  "execution_evidence": [],
+  "findings": [],
+  "counterexamples": [],
+  "dissent": [],
+  "proposed_corrections": [],
+  "unverified": [],
+  "r3_approval": false,
+  "total_score": null
+}
