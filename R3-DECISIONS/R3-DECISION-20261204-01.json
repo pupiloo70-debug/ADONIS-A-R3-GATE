@@ -1,0 +1,71 @@
+{
+  "schema_version": "SGP-QSV-R3-DECISION-1.0",
+  "document_id": "R3-DECISION-20261204-01",
+  "date_kst": "2026-12-04",
+  "issuer": {
+    "name": "강숙경",
+    "role": "R3_HUMAN_CHAIR",
+    "organization": "SGP-QSV"
+  },
+  "provenance": {
+    "type": "EXPLICIT_USER_DECISION_IN_CHAT",
+    "cryptographic_signature_verified": false
+  },
+  "approval_scope": "INTERNAL_RESEARCH_NORM_ONLY",
+  "decisions": [
+    {
+      "id": "R3-DEC-01",
+      "title": "권한과 책임의 비대칭 금지 규칙 채택",
+      "status": "APPROVED",
+      "reference": "R3-AUTHORITY-DUTY-ASYMMETRY-001",
+      "scope": "AX-10 하위 적용 규칙"
+    },
+    {
+      "id": "R3-DEC-02",
+      "title": "인간 양심·신념·의지 비정량화 원칙 명문화",
+      "status": "UNDER_REVIEW",
+      "new_axiom_adopted": false,
+      "existing_null_score_preserved": true
+    },
+    {
+      "id": "R3-DEC-03",
+      "title": "SGP-QSV 존속 및 정당한 영향력 보호",
+      "status": "APPROVED",
+      "scope": "내부 운영 규범; 외부 권한 부여 아님"
+    },
+    {
+      "id": "R3-DEC-04",
+      "title": "RTI-001 정식 내부 연구 운영 규칙 채택",
+      "status": "APPROVED",
+      "reference": "RTI-01~07",
+      "scope": "기존 위임 내 로컬 기술 연구, 오류 기록, 합성시험, 재시험 및 내부 보고; 운영 배포 별도 승인"
+    }
+  ],
+  "invariants": {
+    "axioms": "AX-01~AX-10_UNCHANGED",
+    "centralcore_0_2": "RETAINED",
+    "civic_trace_0_4_5": "APPROVED_RETAINED",
+    "civic_trace_0_4_6": "ON_HOLD",
+    "score": null,
+    "total_score": null,
+    "r3_final_approval_authority": true,
+    "private_case_data_publication": false
+  },
+  "separate_approval_status": {
+    "normative_adoption": "THREE_APPROVED_ONE_UNDER_REVIEW",
+    "implementation_approval_granted_by_this_record": false,
+    "p02_centralcore_integration": "ON_HOLD",
+    "adonis_vos_0_3_integration": "ON_HOLD",
+    "operational_deployment_approved": false,
+    "external_enforcement_authority_granted": false,
+    "automatic_reporting_scheduler_activated_by_this_record": false
+  },
+  "record_status": {
+    "local_decision_record_created": true,
+    "github_published": false,
+    "website_published": false,
+    "new_tests_executed": false,
+    "automation_settings_changed": false
+  },
+  "notes_ko": "사용자가 명시적으로 승인한 세 규범과 검토 중인 한 규범을 기록한다. 규범 채택은 구현 검증·통합·배포·외부 집행권 부여를 의미하지 않는다. 기존 기술 연구 위임 범위를 확대하지 않는다."
+}
