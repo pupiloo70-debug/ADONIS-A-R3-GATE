@@ -1,0 +1,8 @@
+# ADONIS-A-R3-GATE
+> SGP-QSV independent research archive; proposed manual publication.
+- [Start](START-HERE.md)
+- [Latest](INDEX/latest.json)
+- [Current state](RULES/CURRENT-STATE.json)
+- [Review protocol](RULES/R2-REVIEW-PROTOCOL.json)
+- [Unresolved](INDEX/unresolved-issues.json)
+- [Core repository](https://github.com/pupiloo70-debug/adonis-vos)
