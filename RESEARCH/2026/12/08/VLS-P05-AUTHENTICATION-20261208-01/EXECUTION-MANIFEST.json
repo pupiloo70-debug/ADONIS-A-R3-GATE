@@ -1,0 +1,136 @@
+{
+  "run_id": "VLS-P05-AUTHENTICATION-20261208-01",
+  "start": {
+    "utc": "2026-12-07T23:57:12.977198+00:00",
+    "kst": "2026-12-08T08:57:12.977198+09:00"
+  },
+  "main_commit": "f8ce1deeb260667e864c772f33040be41046fbe0",
+  "integration_baseline_commit": "42122a759b1bdf9d9c4d692988ea7320cd983a72",
+  "previous_manifest_sha256": "e339123b7a5fba07ddb2fe36141926fde644aed3b96b92686c342a2a17b82a72",
+  "previous_checksum_count_verified": 41,
+  "previous_test_results_reused": false,
+  "previous_source_snapshots_reused": true,
+  "environment": {
+    "node": "v22.16.0",
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "baseline_sha256": {
+    "caselaw-validator.mjs": "5fefb227b66e1a2aec81cd68824d5fadb64904e5855e2e5b83f6fbf767058a97",
+    "correction-evidence.test.mjs": "7bc20585c9891d141835308c2e2896b98d147b088c5e38934d4cb9b90025f895",
+    "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+    "issue-fixtures.json": "5795d0872e26d5f6983911cc6fb356d6bec3268b9961e4f4f94373ccf95f8103",
+    "issue-partition.test.mjs": "9f67f47fc80072f406ce0120a4f932c5b5c2d9792526b0b99e687d7925f071bb",
+    "litigation-support.mjs": "dd3da2955cd99db4844c25e1eddd1cec82486a37e89054d3cfe3aa43ed1683be",
+    "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+    "registry-envelope.test.mjs": "43e0d5b5ff94f4b30b8e1439a24bcf4d5a64f19234c5a2ad3dfd9e03e8a57be6",
+    "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+    "scope-partition.test.mjs": "b3a313c02bff3734b274a9d25a8fd6b1af9fe1b1ace65743c4d1332541ac1ac2",
+    "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+  },
+  "receipts": [
+    {
+      "path": "logs/01-before.receipt.json",
+      "sha256": "d4425f5d0871f2f70ad6f836422ae4ed495b38fdafcdd102028b9570f90e42dc",
+      "actual": {
+        "tests": 12,
+        "pass": 2,
+        "fail": 10,
+        "skipped": 0
+      },
+      "exit_code": 1
+    },
+    {
+      "path": "logs/02-after.receipt.json",
+      "sha256": "cbd65fff408b9e7ac56e051d7e0f2edad94130177710434af0c753bb4c42d295",
+      "actual": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "skipped": 0
+      },
+      "exit_code": 0
+    },
+    {
+      "path": "logs/03-regression.receipt.json",
+      "sha256": "ee8d6e8890b7fc29a10e068729670d9f8fdd831e6eadb7b3ceb8937e9fc7e27b",
+      "actual": {
+        "tests": 74,
+        "pass": 74,
+        "fail": 0,
+        "skipped": 0
+      },
+      "exit_code": 0
+    }
+  ],
+  "public_source_check": {
+    "main_unchanged_since_2026_12_07": true,
+    "correction3_read": [
+      "README.md",
+      "vos_support.py"
+    ],
+    "correction4_read": [
+      "README.md",
+      "guard-candidate-v0.2/correction4_guard.py"
+    ],
+    "integration_four_blobs_match": true,
+    "rsi_requested_path_entries": 0,
+    "direct_git": "DNS_FAILURE",
+    "vls_dec6_dec7_publication": "NOT_FOUND_IN_MAIN",
+    "source_snapshot": "2026-12-07 verified local candidate, not current public main implementation"
+  },
+  "status": "LOCAL_SYNTHETIC_CANDIDATE_ONLY",
+  "modification": {
+    "file": "candidate/litigation-support.mjs",
+    "before_sha256": "dd3da2955cd99db4844c25e1eddd1cec82486a37e89054d3cfe3aa43ed1683be",
+    "after_sha256": "f4c758c09cddb1d2fd225996ab17aa113b0f825da1973690f59ce9597743aa45",
+    "patch_sha256": "111e959e9f6bf742e28aa54c6990c19730086206331a2c855e14315c8045a8de",
+    "traceability": "VERIFIED_LOCAL_BYTES",
+    "rollback": false,
+    "retest_receipts": [
+      "02-after",
+      "03-regression"
+    ],
+    "rollback_reason": "original snapshot unchanged; patch and retest verified"
+  },
+  "end": {
+    "utc": "2026-12-07T23:57:13.592977+00:00",
+    "kst": "2026-12-08T08:57:13.592977+09:00"
+  },
+  "candidate_sha256": {
+    "caselaw-validator.mjs": "5fefb227b66e1a2aec81cd68824d5fadb64904e5855e2e5b83f6fbf767058a97",
+    "correction-evidence.test.mjs": "7bc20585c9891d141835308c2e2896b98d147b088c5e38934d4cb9b90025f895",
+    "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+    "issue-fixtures.json": "5795d0872e26d5f6983911cc6fb356d6bec3268b9961e4f4f94373ccf95f8103",
+    "issue-partition.test.mjs": "9f67f47fc80072f406ce0120a4f932c5b5c2d9792526b0b99e687d7925f071bb",
+    "litigation-support.mjs": "f4c758c09cddb1d2fd225996ab17aa113b0f825da1973690f59ce9597743aa45",
+    "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+    "registry-envelope.test.mjs": "43e0d5b5ff94f4b30b8e1439a24bcf4d5a64f19234c5a2ad3dfd9e03e8a57be6",
+    "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+    "scope-partition.test.mjs": "b3a313c02bff3734b274a9d25a8fd6b1af9fe1b1ace65743c4d1332541ac1ac2",
+    "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+  },
+  "unverified_this_run": [
+    "P01-P05 full guard suite",
+    "G1-G9 mapping",
+    "legacy 24/132/14",
+    "integration 33/35/68",
+    "P02 full SHA256",
+    "actual source authenticity, actor independence, event history and scope validation",
+    "actual central core connection",
+    "public posting"
+  ],
+  "historical_counts": {
+    "integration": 33,
+    "independent_audit_rerun": 35,
+    "guard": 68
+  },
+  "invariants": {
+    "CIVIC_TRACE": "0.4.5 unchanged; 0.4.6 held",
+    "axioms": "AX-01~10 unchanged",
+    "total_score": null,
+    "legal_liability": "NOT_ADJUDICATED",
+    "external_execution": false,
+    "release": false
+  }
+}
