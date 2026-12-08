@@ -1,0 +1,35 @@
+{
+  "date_kst": "2026-12-08",
+  "source_zip_sha256": "4a9b7ad451db62f41f5f3912d92f7e44ba0653502f7cf923aa3235cdf71e5669",
+  "verification_scope": "uploaded package only; not remote source authentication or full integration",
+  "sha256_members_matched": 40,
+  "node": "v22.16.0",
+  "commands": {
+    "baseline": "node --test correction-evidence.test.mjs",
+    "candidate": "node --test correction-evidence.test.mjs",
+    "regression": "node --test validator.test.mjs litigation-support.test.mjs registry-isolation.test.mjs scope-partition.test.mjs registry-envelope.test.mjs issue-partition.test.mjs"
+  },
+  "results": {
+    "baseline": {
+      "pass": 2,
+      "fail": 10
+    },
+    "candidate": {
+      "pass": 12,
+      "fail": 0
+    },
+    "regression": {
+      "pass": 74,
+      "fail": 0
+    }
+  },
+  "logs": {
+    "candidate.log": "67eac0edd5ee1f979daa716bad4cf7daf613ca51ac2d6958f9496b4470fb61d0",
+    "regression.log": "a642dbb32a6f008d6e203a9fbba7e2b0f12bf6e2f712f672b5d2544c54a51f0f",
+    "baseline.log": "239d929567c888f74e3f4c6a7628be4f449da37b1f6f93b00d1f23994c9d36ce"
+  },
+  "independent_external_authentication": false,
+  "centralcore_integration_verified": false,
+  "previous_manifest_hash_matches": true,
+  "score": null
+}

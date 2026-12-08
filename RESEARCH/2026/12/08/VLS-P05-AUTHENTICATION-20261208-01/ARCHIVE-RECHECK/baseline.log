@@ -1,0 +1,300 @@
+TAP version 13
+# Subtest: bare self-reported flags
+not ok 1 - bare self-reported flags
+  ---
+  duration_ms: 5.296749
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: grant alone
+not ok 2 - grant alone
+  ---
+  duration_ms: 0.410677
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: same-controller self-review
+not ok 3 - same-controller self-review
+  ---
+  duration_ms: 0.564574
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: partial access assertion
+not ok 4 - partial access assertion
+  ---
+  duration_ms: 0.270699
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: later revoked access
+not ok 5 - later revoked access
+  ---
+  duration_ms: 0.539787
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: untrusted proof-shaped field
+not ok 6 - untrusted proof-shaped field
+  ---
+  duration_ms: 0.612535
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: wrong material receipt
+not ok 7 - wrong material receipt
+  ---
+  duration_ms: 0.366491
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:18:17)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: won outcome not independent authentication
+not ok 8 - won outcome not independent authentication
+  ---
+  duration_ms: 0.462613
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:19:55)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: preserve unrelated verification, counterevidence and authority boundary
+not ok 9 - preserve unrelated verification, counterevidence and authority boundary
+  ---
+  duration_ms: 1.207032
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:20:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'SYNTHETIC_CRITERIA_MET'
+    - 'OPEN'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'OPEN'
+  actual: 'SYNTHETIC_CRITERIA_MET'
+  operator: 'strictEqual'
+  stack: |-
+    pending (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:9:28)
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:20:151)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: ordinary missing source stays open
+not ok 10 - ordinary missing source stays open
+  ---
+  duration_ms: 0.574919
+  type: 'test'
+  location: '/tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:21:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'status')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/tmp.jdpNw7WYuh/baseline/correction-evidence.test.mjs:21:230)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: legacy synthetic match stays unchanged
+ok 11 - legacy synthetic match stays unchanged
+  ---
+  duration_ms: 0.320573
+  type: 'test'
+  ...
+# Subtest: real input still rejected
+ok 12 - real input still rejected
+  ---
+  duration_ms: 0.632414
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 2
+# fail 10
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 141.442225
