@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "latest": {
     "research_id": "VLS-P05-AUTHENTICATION-20261208-01",
     "date_kst": "2026-12-08",
@@ -17,6 +17,25 @@
       "regression": 74
     },
     "integration_verified": false
+  },
+  "latest_spec_research": {
+    "research_id": "CONSCIENCE-WORLD-001",
+    "revision": "REV-A",
+    "date_kst": "2026-12-09",
+    "status": "PUBLIC_REGISTERED_SPEC_ONLY",
+    "registration_commit": "3392cdb76f15793515596a43c7e00465ddd6b411",
+    "readme": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/README-KO.md",
+    "spec": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-SPEC.json",
+    "addendum": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-ADDENDUM-REV-A.json",
+    "checksums": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/SHA256SUMS-REV-A",
+    "registered_files": 8,
+    "counterexample_specs": 24,
+    "simulation_tests_executed": 0,
+    "initial_issue_creation": "HTTP_403",
+    "subsequent_manual_registration": "COMPLETED",
+    "integration_verified": false,
+    "deployment_approved": false,
+    "total_score": null
   },
   "current_state": "../RULES/CURRENT-STATE.json"
 }
