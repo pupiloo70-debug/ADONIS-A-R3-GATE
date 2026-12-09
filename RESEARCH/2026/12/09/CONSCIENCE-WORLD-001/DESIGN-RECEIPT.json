@@ -1,0 +1,14 @@
+{
+  "record_type": "SPECIFICATION_PREPARATION_RECEIPT_NOT_EXECUTION",
+  "research_id": "CONSCIENCE-WORLD-001",
+  "created_utc": "2026-12-09T02:42:43.782311+00:00",
+  "created_kst": "2026-12-09T11:42:43.782370+09:00",
+  "code_executed": false,
+  "tests_executed": 0,
+  "github_issue_attempt": "HTTP 403; not registered",
+  "prior_execution_reused": false,
+  "files": {
+    "RESEARCH-SPEC.json": "562ce17d6c7e1695cb63b2cc3d8df983b4196deb46644af117e472f9faefda4e",
+    "README-KO.md": "dc5b9c27c2b697ddf94abb5f39a178e03bf391a19de1925e821d0165d70c8c08"
+  }
+}
