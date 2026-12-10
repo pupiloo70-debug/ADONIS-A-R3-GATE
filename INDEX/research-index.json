@@ -1,4 +1,5 @@
 {
+  "as_of": "2026-12-10",
   "entries": [
     {
       "research_id": "VLS-P05-AUTHENTICATION-20261208-01",
@@ -17,7 +18,57 @@
         "regression": 74
       },
       "integration_verified": false
+    },
+    {
+      "research_id": "CONSCIENCE-WORLD-001",
+      "revision": "REV-A",
+      "date_kst": "2026-12-09",
+      "status": "PUBLIC_REGISTERED_SPEC_ONLY",
+      "registration_commit": "3392cdb76f15793515596a43c7e00465ddd6b411",
+      "readme": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/README-KO.md",
+      "spec": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-SPEC.json",
+      "addendum": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-ADDENDUM-REV-A.json",
+      "checksums": "../RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/SHA256SUMS-REV-A",
+      "registered_files": 8,
+      "counterexample_specs": 24,
+      "simulation_tests_executed": 0,
+      "initial_issue_creation": "HTTP_403",
+      "subsequent_manual_registration": "COMPLETED",
+      "integration_verified": false,
+      "deployment_approved": false,
+      "total_score": null
+    },
+    {
+      "research_id": "CAG-P05-RESPONSE-MATERIAL-20261210-01",
+      "date_kst": "2026-12-10",
+      "status": "PUBLIC_ARCHIVED_LOCAL_TESTED_CANDIDATE",
+      "registration_commit": "6c814b8763645dbe8d99b0c6acfc7f2de3cada51",
+      "source_main_reported": "672629dd05df7e888398d11adf1f5c24b1cead68",
+      "readme": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/README-KO.md",
+      "manifest": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/EXECUTION-MANIFEST.json",
+      "checksums": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/SHA256SUMS",
+      "archive": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/Adonis_VOS_20261210_CAG_gap_research.zip",
+      "archive_sha256_expected": "fb58a9a076a3d9f6ceb05a2f81319b93757da95382a44c19d79e350dbb22d98a",
+      "remote_archive_sha256_verified": false,
+      "patch": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/candidate.patch",
+      "tests": {
+        "scope": "Standalone CAG synthetic research",
+        "baseline_new_pass": 2,
+        "baseline_new_fail": 10,
+        "new": 12,
+        "regression": 16,
+        "candidate_pass": 28,
+        "candidate_fail": 0
+      },
+      "previous_run_chain_status": "UNVERIFIED",
+      "independent_review_verified": false,
+      "integration_verified": false,
+      "deployment_approved": false,
+      "score": null,
+      "total_score": null
     }
   ],
-  "historical_imports": "12월 1~7일 자료는 원본 확인 후 링크 또는 원본 보존 방식으로 후속 등록; 이번 패키지에 포함하지 않음"
+  "historical_imports": "12월 1~7일 자료는 원본 확인 후 링크 또는 원본 보존 방식으로 후속 등록; 이번 패키지에 포함하지 않음",
+  "latest_index": "latest.json",
+  "current_state": "../RULES/CURRENT-STATE.json"
 }
