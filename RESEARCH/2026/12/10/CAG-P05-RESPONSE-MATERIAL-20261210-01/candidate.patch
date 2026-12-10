@@ -1,0 +1,36 @@
+--- a/src/controller-accountability-gate.mjs
++++ b/src/controller-accountability-gate.mjs
+@@ -55,8 +55,13 @@
+     const actualGap = ['REQUESTED','PARTIAL','REFUSED','REPORTED_MISSING','REPORTED_DESTROYED','UNKNOWN'].includes(row.request_state) || row.independent_access === 'NO';
+     const assertedObstruction = row.obstruction_type !== 'NONE_REPORTED';
+     const reviewedDuty = row.duty_status === 'INDEPENDENTLY_REVIEWED';
+-    const materialUnverified = !sourceLinked || row.response_verified !== 'YES' || row.independent_access !== 'YES';
+-    const needsReview = actualGap || assertedObstruction || row.legitimate_limitations !== 'NONE_REPORTED';
++    // A verified reply (including a refusal) is not verification of the requested material.
++    const verificationGap = row.request_state === 'PROVIDED' &&
++      (row.evidence_status !== 'INDEPENDENTLY_CHECKED' || !sourceLinked ||
++       row.response_verified !== 'YES' || row.independent_access !== 'YES');
++    const materialUnverified = row.request_state !== 'PROVIDED' || verificationGap ||
++      assertedObstruction || row.legitimate_limitations !== 'NONE_REPORTED';
++    const needsReview = actualGap || verificationGap || assertedObstruction || row.legitimate_limitations !== 'NONE_REPORTED';
+     const cert = materialUnverified ? 'NOT_CERTIFIED' : 'ITEM_VERIFICATION_ELIGIBLE_FOR_HUMAN_REVIEW';
+     const controllerReview = !needsReview ? 'NO_GAP_IDENTIFIED_FROM_INPUT' : !sourceLinked ? 'ALLEGATION_REQUIRES_DOCUMENTS' : 'EVIDENCE_LINKED_EXPLANATION_REVIEW';
+     const legalEscalation = actualGap && sourceLinked && reviewedDuty ? 'LEGAL_REMEDY_REVIEW_CANDIDATE' : 'NO_AUTOMATIC_LEGAL_INFERENCE';
+@@ -65,7 +70,8 @@
+     if (['REPORTED_MISSING','REPORTED_DESTROYED'].includes(row.request_state)) humanTasks.push('REVIEW_EVIDENCE_PRESERVATION');
+     if (assertedObstruction) humanTasks.push('REVIEW_REPORTED_VERIFICATION_OBSTRUCTION');
+     if (row.legitimate_limitations !== 'NONE_REPORTED') humanTasks.push('REVIEW_LAWFUL_NONDISCLOSURE_GROUNDS');
+-    if (actualGap && row.independent_access !== 'YES') humanTasks.push('REQUEST_INDEPENDENT_REVIEW_PATH');
++    if (verificationGap) humanTasks.push('VERIFY_REPORTED_RESPONSE_AND_SOURCE');
++    if ((actualGap || verificationGap) && row.independent_access !== 'YES') humanTasks.push('REQUEST_INDEPENDENT_REVIEW_PATH');
+     if (legalEscalation === 'LEGAL_REMEDY_REVIEW_CANDIDATE') humanTasks.push('COUNSEL_REVIEW_PROCEDURAL_REMEDIES');
+     const item = {
+       id:row.id, controller_id:row.controller_id, requested_material:row.requested_material,
+@@ -73,6 +79,7 @@
+       source_refs:[...row.source_refs], certification:cert, controller_review:controllerReview,
+       legal_escalation:legalEscalation, independent_access:row.independent_access,
+       legitimate_limitations:row.legitimate_limitations,
++      response_verified:row.response_verified, obstruction_type:row.obstruction_type,
+       claimant_proof_failure:'NOT_INFERRED', wrongfulness:'NOT_ADJUDICATED', collusion:'NOT_ESTABLISHED',
+       exoneration:'NOT_AUTOMATIC', explanation:row.explanation, human_review_tasks:humanTasks
+     };
