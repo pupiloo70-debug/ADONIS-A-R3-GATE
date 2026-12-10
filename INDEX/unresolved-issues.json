@@ -1,4 +1,5 @@
 {
+  "as_of": "2026-12-10",
   "status": "reported or package-documented; not all independently retested",
   "items": [
     {
@@ -20,6 +21,36 @@
       "id": "RTI-LEDGER",
       "state": "OPEN",
       "detail": "원장, 독립 인증, 스케줄러 후속 구현"
+    },
+    {
+      "id": "CONSCIENCE-WORLD-001",
+      "state": "SPEC_ONLY",
+      "detail": "윤리적 중앙코어, 독립 AI 공존, 킬스위치 및 안전 준수 보호 연구. 반례 명세 24건, 실제 시뮬레이션 미실행."
+    },
+    {
+      "id": "CAG-P05-RESPONSE-MATERIAL",
+      "state": "LOCAL_TESTED_AWAITING_INDEPENDENT_REVIEW",
+      "detail": "회신 확인과 원자료 검증 분리. 로컬 시험 28/28 기록. 독립 검증 및 중앙코어 연결 미완료."
+    },
+    {
+      "id": "CAG-P02-ISOLATION",
+      "state": "OPEN",
+      "detail": "손상된 항목의 완전한 의존성별 격리 및 정상 검증 업무 보존."
+    },
+    {
+      "id": "RESEARCH-HASH-CHAIN",
+      "state": "UNVERIFIED",
+      "detail": "12월 10일 연구와 직전 회차 매니페스트 사이의 해시 연결 미검증."
+    },
+    {
+      "id": "CAG-REMOTE-ARCHIVE",
+      "state": "UNVERIFIED",
+      "detail": "12월 10일 원격 ZIP 전체 SHA256 검증 필요."
     }
-  ]
+  ],
+  "latest_index": "latest.json",
+  "research_index": "research-index.json",
+  "current_state": "../RULES/CURRENT-STATE.json",
+  "total_score": null,
+  "r3_final_approval_authority": true
 }
