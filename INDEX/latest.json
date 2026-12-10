@@ -1,6 +1,36 @@
+
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "latest": {
+    "research_id": "CAG-P05-RESPONSE-MATERIAL-20261210-01",
+    "date_kst": "2026-12-10",
+    "status": "PUBLIC_ARCHIVED_LOCAL_TESTED_CANDIDATE",
+    "registration_commit": "6c814b8763645dbe8d99b0c6acfc7f2de3cada51",
+    "source_main_reported": "672629dd05df7e888398d11adf1f5c24b1cead68",
+    "readme": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/README-KO.md",
+    "manifest": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/EXECUTION-MANIFEST.json",
+    "checksums": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/SHA256SUMS",
+    "archive": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/Adonis_VOS_20261210_CAG_gap_research.zip",
+    "archive_sha256_expected": "fb58a9a076a3d9f6ceb05a2f81319b93757da95382a44c19d79e350dbb22d98a",
+    "remote_archive_sha256_verified": false,
+    "patch": "../RESEARCH/2026/12/10/CAG-P05-RESPONSE-MATERIAL-20261210-01/candidate.patch",
+    "tests": {
+      "scope": "Standalone CAG synthetic research",
+      "baseline_new_pass": 2,
+      "baseline_new_fail": 10,
+      "new": 12,
+      "regression": 16,
+      "candidate_pass": 28,
+      "candidate_fail": 0
+    },
+    "previous_run_chain_status": "UNVERIFIED",
+    "independent_review_verified": false,
+    "integration_verified": false,
+    "deployment_approved": false,
+    "score": null,
+    "total_score": null
+  },
+  "previous_execution_research": {
     "research_id": "VLS-P05-AUTHENTICATION-20261208-01",
     "date_kst": "2026-12-08",
     "status": "LOCAL_SYNTHETIC_CANDIDATE_PREPARED_FOR_PUBLICATION",
