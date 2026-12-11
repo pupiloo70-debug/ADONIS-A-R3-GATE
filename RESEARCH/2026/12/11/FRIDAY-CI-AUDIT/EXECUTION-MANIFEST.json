@@ -1,0 +1,401 @@
+{
+  "date_kst": "2026-12-11",
+  "main_sha": "672629dd05df7e888398d11adf1f5c24b1cead68",
+  "ci_run_sha": "52b4791a95eb81060abd41780bf456dbddc47352",
+  "ci_run_id": 45726358200,
+  "ci_run_url": "https://github.com/pupiloo70-debug/adonis-vos/actions/runs/45726358200",
+  "ci_run_date_utc": "2026-11-26T00:06:48Z",
+  "ci_job_id": 139597112571,
+  "ci_log_counts": {
+    "gate": 16,
+    "p02": 11,
+    "npm_node": 51,
+    "duplicates": 27,
+    "failures": 0,
+    "skips": 0
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "node": "v22.16.0"
+  },
+  "source_acquisition": "Prior public synthetic ZIP byte-matched against pinned GitHub tree; cli, fixture, project tests fetched and reconstructed then blob-verified. No full git checkout: DNS failure. Prior outputs not reused as fresh results.",
+  "files": {
+    "original/src/agents.mjs": {
+      "git_blob_expected": "328b3e6f1916b2780fff9a1aa17327be8c1234f8",
+      "git_blob_actual": "328b3e6f1916b2780fff9a1aa17327be8c1234f8",
+      "sha256": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+      "public_path": "src/agents.mjs"
+    },
+    "original/src/engine.mjs": {
+      "git_blob_expected": "43ad65aa1227fef66fd6e3ed7a939e32c7e0d089",
+      "git_blob_actual": "43ad65aa1227fef66fd6e3ed7a939e32c7e0d089",
+      "sha256": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+      "public_path": "src/engine.mjs"
+    },
+    "original/src/project.mjs": {
+      "git_blob_expected": "8e19946db317736679c270384937fce77dae9335",
+      "git_blob_actual": "8e19946db317736679c270384937fce77dae9335",
+      "sha256": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+      "public_path": "src/project.mjs"
+    },
+    "original/src/test.mjs": {
+      "git_blob_expected": "1c9fbaf0bc24cf2718405cb1a82e082493aee9bc",
+      "git_blob_actual": "1c9fbaf0bc24cf2718405cb1a82e082493aee9bc",
+      "sha256": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23",
+      "public_path": "src/test.mjs"
+    },
+    "original/src/cli.mjs": {
+      "git_blob_expected": "9ae64f4569db92453395b8085882cd0ccd83c279",
+      "git_blob_actual": "9ae64f4569db92453395b8085882cd0ccd83c279",
+      "sha256": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+      "public_path": "src/cli.mjs"
+    },
+    "original/src/p02-input-boundary.mjs": {
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "public_path": "src/p02-input-boundary.mjs"
+    },
+    "original/tests/project.test.mjs": {
+      "git_blob_expected": "de6c4d910931ad27f78ba7861651a0b5993ab0d2",
+      "git_blob_actual": "de6c4d910931ad27f78ba7861651a0b5993ab0d2",
+      "sha256": "6a64a6437397906256bb00e37c4a2fd40b92c1fce3e25b3f7af424f357736ecf",
+      "public_path": "tests/project.test.mjs"
+    },
+    "original/examples/synthetic-project.json": {
+      "git_blob_expected": "78e995025a254a42ee166f577762559f4fd07988",
+      "git_blob_actual": "78e995025a254a42ee166f577762559f4fd07988",
+      "sha256": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+      "public_path": "examples/synthetic-project.json"
+    },
+    "original/tests/p02-input-boundary.test.mjs": {
+      "git_blob_expected": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "git_blob_actual": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "sha256": "1eb5af098ab3ced98d4a98c52797b28e7ad4b86f1cbbe6d0c8f174e44b48a99f",
+      "public_path": "tests/p02-input-boundary.test.mjs"
+    },
+    "original/tests/core-new.test.mjs": {
+      "git_blob_expected": "5394f39924f4c492e8db117274b05a3c8560e2c7",
+      "git_blob_actual": "5394f39924f4c492e8db117274b05a3c8560e2c7",
+      "sha256": "517f4dc6bdc71d83b665bdb533432f602a1dada73baa2e601569961f2bcf26cc",
+      "public_path": "research/2026-12-04-friday-regression/original/tests/core-new.test.mjs"
+    },
+    "original/tests/p02-conflicts.test.mjs": {
+      "git_blob_expected": "ea0bde3d07042e29d5b588065ff23ce1109d1785",
+      "git_blob_actual": "ea0bde3d07042e29d5b588065ff23ce1109d1785",
+      "sha256": "1578369bea5c2765d49c22b8050407f059265c5252480a4bd6c64c58bb798ac3",
+      "public_path": "research/2026-12-04-friday-regression/original/tests/p02-conflicts.test.mjs"
+    },
+    "original/tests/p02-privacy.test.mjs": {
+      "git_blob_expected": "570e8862cffc5fcb05ac09b70e7aa7318380cbe1",
+      "git_blob_actual": "570e8862cffc5fcb05ac09b70e7aa7318380cbe1",
+      "sha256": "8ddad2bce7afc727e446e9ff065ac4713cd0c1e28a1a96e3ab9a4696006e977f",
+      "public_path": "research/2026-12-04-friday-regression/original/tests/p02-privacy.test.mjs"
+    },
+    "original/rti/recursive_policy.py": {
+      "git_blob_expected": "60d26e14e73c367efd37f928b21a6e81080727ae",
+      "git_blob_actual": "60d26e14e73c367efd37f928b21a6e81080727ae",
+      "sha256": "521fbb84a01dbd9a646eeb345a34a9c8144e834df9759c3d8981b2da92ddee63",
+      "public_path": "research/2026-12-04-friday-regression/original/rti/recursive_policy.py"
+    },
+    "original/rti/test_recursive_policy.py": {
+      "git_blob_expected": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "git_blob_actual": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "sha256": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98",
+      "public_path": "research/2026-12-04-friday-regression/original/rti/test_recursive_policy.py"
+    },
+    "original/rti/test_cutoff.py": {
+      "git_blob_expected": "40c94ed08add9388c2854db298b5900dcafae077",
+      "git_blob_actual": "40c94ed08add9388c2854db298b5900dcafae077",
+      "sha256": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+      "public_path": "research/2026-12-04-friday-regression/original/rti/test_cutoff.py"
+    },
+    "original/rti/test_invariants.py": {
+      "git_blob_expected": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "git_blob_actual": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "sha256": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+      "public_path": "research/2026-12-04-friday-regression/original/rti/test_invariants.py"
+    },
+    "original/rti/probe_receipt.py": {
+      "git_blob_expected": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "git_blob_actual": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "sha256": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+      "public_path": "research/2026-12-04-friday-regression/original/rti/probe_receipt.py"
+    },
+    "candidate/src/p02-input-boundary.mjs": {
+      "git_blob_expected": "233cf82c95122ed1d31af9757b8d65017cbf9713",
+      "git_blob_actual": "233cf82c95122ed1d31af9757b8d65017cbf9713",
+      "sha256": "1ace50bb7ef763e3a889045f0878b0bb159605fc0571422a26416f27e0268c77",
+      "public_path": "research/2026-12-04-friday-regression/candidate/src/p02-input-boundary.mjs"
+    },
+    "candidate/tests/p02-input-boundary.test.mjs": {
+      "git_blob_expected": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "git_blob_actual": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "sha256": "1eb5af098ab3ced98d4a98c52797b28e7ad4b86f1cbbe6d0c8f174e44b48a99f",
+      "public_path": "research/2026-12-04-friday-regression/candidate/tests/p02-input-boundary.test.mjs"
+    },
+    "candidate/tests/p02-conflicts.test.mjs": {
+      "git_blob_expected": "ea0bde3d07042e29d5b588065ff23ce1109d1785",
+      "git_blob_actual": "ea0bde3d07042e29d5b588065ff23ce1109d1785",
+      "sha256": "1578369bea5c2765d49c22b8050407f059265c5252480a4bd6c64c58bb798ac3",
+      "public_path": "research/2026-12-04-friday-regression/candidate/tests/p02-conflicts.test.mjs"
+    },
+    "candidate/tests/p02-privacy.test.mjs": {
+      "git_blob_expected": "570e8862cffc5fcb05ac09b70e7aa7318380cbe1",
+      "git_blob_actual": "570e8862cffc5fcb05ac09b70e7aa7318380cbe1",
+      "sha256": "8ddad2bce7afc727e446e9ff065ac4713cd0c1e28a1a96e3ab9a4696006e977f",
+      "public_path": "research/2026-12-04-friday-regression/candidate/tests/p02-privacy.test.mjs"
+    },
+    "candidate/rti/recursive_policy.py": {
+      "git_blob_expected": "ad95f806088613330d320dedf57d857cf74e0742",
+      "git_blob_actual": "ad95f806088613330d320dedf57d857cf74e0742",
+      "sha256": "84ff816dd38c98e53add146435f6b21cb536516225522dbdfdf6555fcbb83f94",
+      "public_path": "research/2026-12-04-friday-regression/candidate/rti/recursive_policy.py"
+    },
+    "candidate/rti/test_recursive_policy.py": {
+      "git_blob_expected": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "git_blob_actual": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "sha256": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98",
+      "public_path": "research/2026-12-04-friday-regression/candidate/rti/test_recursive_policy.py"
+    },
+    "candidate/rti/test_cutoff.py": {
+      "git_blob_expected": "40c94ed08add9388c2854db298b5900dcafae077",
+      "git_blob_actual": "40c94ed08add9388c2854db298b5900dcafae077",
+      "sha256": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+      "public_path": "research/2026-12-04-friday-regression/candidate/rti/test_cutoff.py"
+    },
+    "candidate/rti/test_invariants.py": {
+      "git_blob_expected": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "git_blob_actual": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "sha256": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+      "public_path": "research/2026-12-04-friday-regression/candidate/rti/test_invariants.py"
+    },
+    "candidate/rti/probe_receipt.py": {
+      "git_blob_expected": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "git_blob_actual": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "sha256": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+      "public_path": "research/2026-12-04-friday-regression/candidate/rti/probe_receipt.py"
+    }
+  },
+  "runs": [
+    {
+      "name": "engine",
+      "cwd": "recovered/original",
+      "command": [
+        "node",
+        "src/test.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/engine.stdout",
+      "stdout_sha256": "2d1000699248f36053ec2bdedd3b4613b3f3e92de665f12ceca4f1cd783d4dd8",
+      "stderr": "logs/engine.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "core24",
+      "cwd": "recovered/original",
+      "command": [
+        "node",
+        "--test",
+        "tests/project.test.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/core24.stdout",
+      "stdout_sha256": "3d52a7018f024868be656ab3bec7baa24644bb8d881440557071f58800e5ec8d",
+      "stderr": "logs/core24.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "core-synthetic4",
+      "cwd": "recovered/original",
+      "command": [
+        "node",
+        "--test",
+        "tests/core-new.test.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/core-synthetic4.stdout",
+      "stdout_sha256": "397680263d23d9d35c57ce4ab8b06539e5da95e1faa6ba1dd7ee9c7ddb521b2c",
+      "stderr": "logs/core-synthetic4.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "original-p02",
+      "cwd": "recovered/original",
+      "command": [
+        "node",
+        "--test",
+        "tests/p02-input-boundary.test.mjs",
+        "tests/p02-conflicts.test.mjs",
+        "tests/p02-privacy.test.mjs"
+      ],
+      "exit_code": 1,
+      "stdout": "logs/original-p02.stdout",
+      "stdout_sha256": "4c6612903220fbd753b78396f1c5bc971efb704a8458042d6c41bc12b2e6d1b9",
+      "stderr": "logs/original-p02.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "original-rti",
+      "cwd": "recovered/original/rti",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_recursive_policy",
+        "test_cutoff",
+        "test_invariants"
+      ],
+      "exit_code": 1,
+      "stdout": "logs/original-rti.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "logs/original-rti.stderr",
+      "stderr_sha256": "447e80a1c32634d0512901d64173435dcc9e74a536e18353e53889f4c70110c9"
+    },
+    {
+      "name": "original-receipt-probe",
+      "cwd": "recovered/original/rti",
+      "command": [
+        "python",
+        "probe_receipt.py"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/original-receipt-probe.stdout",
+      "stdout_sha256": "247c8246b615cf64e689677f1f400b878ecda7697ff9d011a4491c4bb5c1c7e4",
+      "stderr": "logs/original-receipt-probe.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-p02",
+      "cwd": "recovered/candidate",
+      "command": [
+        "node",
+        "--test",
+        "tests/p02-input-boundary.test.mjs",
+        "tests/p02-conflicts.test.mjs",
+        "tests/p02-privacy.test.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/candidate-p02.stdout",
+      "stdout_sha256": "fd95e9c133018fecac0e356d110b2a705622da9611bec3cf2c7958604b52db40",
+      "stderr": "logs/candidate-p02.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-rti",
+      "cwd": "recovered/candidate/rti",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_recursive_policy",
+        "test_cutoff",
+        "test_invariants"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/candidate-rti.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "logs/candidate-rti.stderr",
+      "stderr_sha256": "dbf8ee76adfce8280a1197a5cddd88979712fb05bb262c153bb973846d0e7916"
+    },
+    {
+      "name": "candidate-receipt-probe",
+      "cwd": "recovered/candidate/rti",
+      "command": [
+        "python",
+        "probe_receipt.py"
+      ],
+      "exit_code": 0,
+      "stdout": "logs/candidate-receipt-probe.stdout",
+      "stdout_sha256": "cbd5c1cd77af63ab9ac12ecb8c9296870cb4b9a0d5247dbc9c43aaf43eb2ba0a",
+      "stderr": "logs/candidate-receipt-probe.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "original_unchanged": true,
+  "local_patch_applied": false,
+  "unverified_this_run": [
+    "correction.3 Python132 and Bridge14",
+    "correction.4 guard68",
+    "integration v1/v2 and independent audits",
+    "P02 full bridge local reproduction",
+    "authenticated independent receipt/replay protection",
+    "large input splitting and reassembly",
+    "full default npm test at latest main",
+    "independent human audit",
+    "0.3 default-path integration and rollback",
+    "authority-duty-purpose research entire suite",
+    "CT-046 and all axioms executable enforcement",
+    "CI workflow-specific listing endpoint rejected; repository-wide listing returned one run",
+    "actual RTI report caller and time ordering",
+    "operational rollback"
+  ],
+  "decision_boundaries": {
+    "score": null,
+    "total_score": null,
+    "AX_01_10": "PRESERVE",
+    "civic_trace": "0.4.5",
+    "civic_trace_046": "R3_RELEASE_NOT_APPROVED",
+    "r3_final_authority": true,
+    "github_mutation": false,
+    "release": false
+  },
+  "ci_config": {
+    "adonis-research-regression.yml": {
+      "git_blob": "21156bae48136703108d060b9ccf6b438f20ce10",
+      "sha256": "f2388ec4a8507f692bb2649b5e0fdeaaa1627e08a5a3066f5cca6be362a6725c",
+      "unchanged_since_20261204": true,
+      "unchanged_since_ci_run": true
+    },
+    "package.json": {
+      "git_blob": "88d3fae689269e3ad1d53a97c3d1dd85b254a7f7",
+      "sha256": "172662862a22cd7877b972bd0d8fd6bde89330bddd3c69a2716ae6b0080f5abf",
+      "unchanged_since_20261204": true,
+      "unchanged_since_ci_run": true
+    }
+  },
+  "comparison_since_20261204": {
+    "base_sha": "5eef23eb40cc3b085df822e9421d1c423eec4942",
+    "ahead_by": 55,
+    "behind_by": 0,
+    "changes": "Research archives, DOT coordination records and README; no changes to default src/tests/package/workflow or prior integration paths."
+  },
+  "ci_scope": {
+    "workflow_state": "active",
+    "returned_run_count": 1,
+    "latest_confirmed_run_is_historical": true,
+    "schedule_configured": false,
+    "node_test_executions": 78,
+    "node_unique_tests": 51,
+    "duplicate_executions": 27,
+    "separate_engine_checks": 12,
+    "python_research_tests": "OMITTED",
+    "ci_dependency_blob_comparison": "16 selected files identical between CI SHA and latest main; this is not a fresh run",
+    "raw_ci_log_retained": false,
+    "ci_log_source": "GitHub Actions job logs read via connector; summaries recorded, raw CI log not included"
+  },
+  "actual_results": {
+    "engine": "12/12",
+    "core24": "24/24",
+    "core_synthetic": "4/4",
+    "original_p02": "10/16 (6 failures)",
+    "candidate_p02": "16/16",
+    "original_rti": "14/21 (7 failures)",
+    "candidate_rti": "21/21",
+    "original_receipt_probe": "RESOLVED_LOCAL",
+    "candidate_receipt_probe": "RESOLVED_LOCAL"
+  },
+  "additional_source_reads": {
+    "research/0.3-local-correction.3/bridge.mjs": "a54dff90be1d621cd405d813c98bc67dc854de1b",
+    "research/0.3-local-correction.3/vos_verify.py": "791620af04a0bcc5677e414c9761ea58ed2e3a31",
+    "research/0.3-local-correction.4/guard-candidate-v0.2/correction4_guard.py": "cd165d4267c1f3958e3103ce2876756fe387c91f",
+    "research/0.2-core-guard-integration.v1/core_guard.mjs": "32e24c3f13b4871b04ae281cbf9db9610b392e2b",
+    "research/0.2-core-guard-integration.v2/core_guard.mjs": "54be71045615206ab9de5fd111585cea390abc20",
+    "src/p02-research-bridge.mjs": "79d96aec9b9e08d05076a3898eb40d2a14d60968",
+    "DOT-COMMON-STATE-20261208-REV-A.json": "769540fdfd47cad78adcbcdade03df2c276ec269"
+  },
+  "reproduction_limit": "Only the listed byte-matched source subset executed; no full git clone, no independent human or organization validation; local candidate tests are not CI results. No new code patch or production rollback."
+}
