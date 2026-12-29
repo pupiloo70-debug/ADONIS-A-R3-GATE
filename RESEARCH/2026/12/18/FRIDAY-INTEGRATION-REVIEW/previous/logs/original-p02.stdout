@@ -1,0 +1,210 @@
+TAP version 13
+# Subtest: hidden data must not vanish
+not ok 1 - hidden data must not vanish
+  ---
+  duration_ms: 1.424412
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:5:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:5:135)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: array extra property must not vanish
+not ok 2 - array extra property must not vanish
+  ---
+  duration_ms: 0.190331
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:6:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:6:93)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: oversize array property must not bypass size check
+not ok 3 - oversize array property must not bypass size check
+  ---
+  duration_ms: 0.187246
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:7:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:7:131)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: deep input must yield controlled error
+not ok 4 - deep input must yield controlled error
+  ---
+  duration_ms: 20.253304
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:8:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /DEPTH_LIMIT/. Input:
+    
+    'RangeError: Maximum call stack size exceeded'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+  error: 'Maximum call stack size exceeded'
+  name: 'RangeError'
+  stack: |-
+    JSON.stringify (<anonymous>)
+    normalizeP02SyntheticInput (file:///mnt/data/friday-20261211/recovered/original/src/p02-input-boundary.mjs:34:24)
+    file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:8:141
+    getActual (node:assert:531:5)
+    Function.throws (node:assert:677:24)
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:8:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-conflicts.test.mjs:8:130)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: exact serialized byte boundary preserved
+ok 5 - exact serialized byte boundary preserved
+  ---
+  duration_ms: 33.051827
+  type: 'test'
+  ...
+# Subtest: multibyte text counted in UTF8
+ok 6 - multibyte text counted in UTF8
+  ---
+  duration_ms: 4.230232
+  type: 'test'
+  ...
+# Subtest: valid synthetic object round trips and is detached
+ok 7 - valid synthetic object round trips and is detached
+  ---
+  duration_ms: 1.889508
+  type: 'test'
+  ...
+# Subtest: reject non-synthetic
+ok 8 - reject non-synthetic
+  ---
+  duration_ms: 0.538675
+  type: 'test'
+  ...
+# Subtest: reject >2 MiB
+ok 9 - reject >2 MiB
+  ---
+  duration_ms: 12.031282
+  type: 'test'
+  ...
+# Subtest: reject inherited record property
+ok 10 - reject inherited record property
+  ---
+  duration_ms: 0.236188
+  type: 'test'
+  ...
+# Subtest: reject inherited typed dependency reference
+ok 11 - reject inherited typed dependency reference
+  ---
+  duration_ms: 0.15613
+  type: 'test'
+  ...
+# Subtest: reject accessors without reading them
+ok 12 - reject accessors without reading them
+  ---
+  duration_ms: 0.141338
+  type: 'test'
+  ...
+# Subtest: reject cyclic and shared references
+ok 13 - reject cyclic and shared references
+  ---
+  duration_ms: 0.307704
+  type: 'test'
+  ...
+# Subtest: reject sparse arrays and unsafe keys
+ok 14 - reject sparse arrays and unsafe keys
+  ---
+  duration_ms: 0.351649
+  type: 'test'
+  ...
+# Subtest: record raw text field must not cross public synthetic boundary
+not ok 15 - record raw text field must not cross public synthetic boundary
+  ---
+  duration_ms: 1.739397
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-privacy.test.mjs:5:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-privacy.test.mjs:5:157)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: nested raw transcript field must not cross public synthetic boundary
+not ok 16 - nested raw transcript field must not cross public synthetic boundary
+  ---
+  duration_ms: 0.302817
+  type: 'test'
+  location: '/mnt/data/friday-20261211/recovered/original/tests/p02-privacy.test.mjs:6:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/friday-20261211/recovered/original/tests/p02-privacy.test.mjs:6:181)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 10
+# fail 6
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 121.105911
