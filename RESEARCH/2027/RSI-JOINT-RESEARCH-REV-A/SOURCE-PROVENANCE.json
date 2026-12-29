@@ -1,0 +1,83 @@
+{
+  "r3": {
+    "repository": "pupiloo70-debug/SGP-QSV-Archive",
+    "commit": "6b687b8eca928a66bbcbfcd8b1b1148cef7896db",
+    "files": [
+      {
+        "name": "27-R3-constitutional-interpretation-superintelligence-20261130-SHA256SUMS.txt",
+        "sha": "905d0cb743d6013805ddab32c3f31eb0c2492470"
+      },
+      {
+        "name": "27-R3-constitutional-interpretation-superintelligence-20261130.json",
+        "sha": "b3054b0f69961131315ab6d420aa2165cb51e7a5"
+      },
+      {
+        "name": "27-R3-constitutional-interpretation-superintelligence-20261130.md",
+        "sha": "09a5be30651dd93c43f813ecc6cfd6f0f3ff6258"
+      },
+      {
+        "name": "28-R3-independent-penal-research-boundaries-20261130-SHA256SUMS.txt",
+        "sha": "20fb28f1da4e4d3e8356643fd4756e25e749ce7f"
+      },
+      {
+        "name": "28-R3-independent-penal-research-boundaries-20261130.json",
+        "sha": "526196c979dc821486269c4a920ad2134381b095"
+      },
+      {
+        "name": "28-R3-independent-penal-research-boundaries-20261130.md",
+        "sha": "57ad5d83df6a2586e7c01b1b79f826825d29c25a"
+      }
+    ]
+  },
+  "bmc": {
+    "repository": "pupiloo70-debug/SGP-DESIGN",
+    "commit": "4bc8926afb9ed3340d5b6dde5a9c7eba0e30415c",
+    "files": [
+      {
+        "name": "BMC-SYNTHETIC-FIXTURES-REV-A.json",
+        "sha": "a6e673d029fdba3fa3a82a1b1ba9f46df11b4a31"
+      },
+      {
+        "name": "BMC-SYNTHETIC-TEST-RECEIPT-REV-A.json",
+        "sha": "b6944e9529ae299af49613195f723fe249d48070"
+      },
+      {
+        "name": "SGP-QSV-BLOOD-MONEY-CARTEL-RESEARCH-20261227-REV-A.json",
+        "sha": "badcae5b2de3688a162641eabb22626bdfb05d8f"
+      },
+      {
+        "name": "SGP-QSV-CIVIC-ACTIVITY-GENEALOGY-20261227.json",
+        "sha": "2a42199ded9d98bcd596367bf45c057af98a15d4"
+      },
+      {
+        "name": "SGP-QSV-LP728-OFFLINE-MEMORY-20261227.json",
+        "sha": "93c742a8cfe2ebc33bc6a9d84fffea3d52b3e560"
+      },
+      {
+        "name": "SHA256SUMS-20261228-BMC-REV-A.txt",
+        "sha": "fd595e49973d9cd5a5946ac3ddb2a0b90950b4b3"
+      },
+      {
+        "name": "bmc_reference_guard.py",
+        "sha": "2608c8cb9bf56b3de34ebace598704913450b1b5"
+      },
+      {
+        "name": "run_bmc_tests.py",
+        "sha": "fd7cb11ae75f2665aceb9a45864eea431c909d9a"
+      }
+    ]
+  },
+  "dec18": {
+    "repository": "pupiloo70-debug/ADONIS-A-R3-GATE",
+    "commit": "bc1e6dea29d7655b8d87295a037919b4741eee3e",
+    "path": "RESEARCH/2026/12/18/FRIDAY-INTEGRATION-REVIEW",
+    "status": "PRIOR_ARCHIVE_219_GIT_BLOB_MATCH; NOT_RERUN_IN_THIS_CANDIDATE"
+  },
+  "collaboration": {
+    "gpt": "DOT implementation and tests in current task",
+    "grok": "user-relayed 2026-12-29 six-point R2 review; no new execution in that review",
+    "gemini": "user-relayed 2026-12-29 specification; no execution or signed package",
+    "deepseek": "user-relayed R1 reference and proposed BM-06/11/12 counterexamples; no execution",
+    "external_receipts": "user supplied text, not cryptographically authenticated; no external R2 completion"
+  }
+}

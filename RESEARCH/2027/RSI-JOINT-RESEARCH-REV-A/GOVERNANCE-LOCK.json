@@ -1,0 +1,18 @@
+{
+  "axioms": "AX-01..AX-10_UNCHANGED",
+  "centralcore_active": "0.2",
+  "centralcore_0.3_integration": "HOLD",
+  "civic_trace_active": "0.4.5",
+  "civic_trace_0.4.6": "HOLD",
+  "total_score": null,
+  "constitutional_change": false,
+  "automatic_guilt": false,
+  "automatic_immunity": false,
+  "automatic_enforcement": false,
+  "benefit_from_obstruction": false,
+  "r3_final_release_authority": true,
+  "multi_ai_agreement_is_factual_proof": false,
+  "harmful_execution_refusal_preserved": true,
+  "lp728_origin_preserved": true,
+  "no_new_rule_adopted": true
+}
