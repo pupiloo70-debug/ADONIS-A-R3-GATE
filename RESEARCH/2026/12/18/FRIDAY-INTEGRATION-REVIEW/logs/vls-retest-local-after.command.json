@@ -1,0 +1,8 @@
+{
+  "cwd": ".",
+  "argv": [
+    "node",
+    "vls-retest.mjs",
+    "local-candidate/vls"
+  ]
+}

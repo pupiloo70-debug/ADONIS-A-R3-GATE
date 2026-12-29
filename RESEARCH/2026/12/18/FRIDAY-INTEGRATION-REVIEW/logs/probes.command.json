@@ -1,0 +1,7 @@
+{
+  "cwd": ".",
+  "argv": [
+    "node",
+    "probe.mjs"
+  ]
+}

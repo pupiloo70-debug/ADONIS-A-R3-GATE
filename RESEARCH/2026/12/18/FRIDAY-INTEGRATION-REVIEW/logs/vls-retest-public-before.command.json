@@ -1,0 +1,8 @@
+{
+  "cwd": ".",
+  "argv": [
+    "node",
+    "vls-retest.mjs",
+    "archived/vls/VLS-P02-20261213/candidate"
+  ]
+}

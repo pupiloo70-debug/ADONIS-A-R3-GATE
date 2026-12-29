@@ -1,0 +1,9 @@
+{
+  "cwd": "archived/cag/baseline",
+  "argv": [
+    "node",
+    "--test",
+    "tests/controller-accountability-gate.test.mjs",
+    "tests/gap-contract.test.mjs"
+  ]
+}

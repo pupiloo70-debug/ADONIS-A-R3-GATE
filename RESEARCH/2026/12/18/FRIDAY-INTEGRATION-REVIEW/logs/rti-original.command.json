@@ -1,0 +1,10 @@
+{
+  "cwd": "previous/recovered/original/rti",
+  "argv": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-v"
+  ]
+}

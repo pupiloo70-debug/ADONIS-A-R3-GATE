@@ -1,0 +1,8 @@
+{
+  "cwd": "previous/recovered/original",
+  "argv": [
+    "node",
+    "--test",
+    "tests/project.test.mjs"
+  ]
+}

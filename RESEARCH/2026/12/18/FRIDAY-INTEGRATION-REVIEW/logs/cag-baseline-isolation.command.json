@@ -1,0 +1,8 @@
+{
+  "cwd": "archived/cag/baseline",
+  "argv": [
+    "node",
+    "--test",
+    "tests/p02-isolation.test.mjs"
+  ]
+}

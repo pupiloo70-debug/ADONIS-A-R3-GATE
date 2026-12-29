@@ -1,0 +1,3 @@
+job-139597112571.connector-utf8.log: OK
+job-metadata.json: OK
+SOURCE-PROVENANCE.json: OK

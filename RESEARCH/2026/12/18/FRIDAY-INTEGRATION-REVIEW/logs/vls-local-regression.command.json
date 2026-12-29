@@ -1,0 +1,11 @@
+{
+  "cwd": "local-candidate/vls",
+  "argv": [
+    "node",
+    "--test",
+    "litigation-support.test.mjs",
+    "registry-isolation.test.mjs",
+    "validator.test.mjs",
+    "issue-isolation.test.mjs"
+  ]
+}

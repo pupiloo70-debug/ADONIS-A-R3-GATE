@@ -1,0 +1,8 @@
+{
+  "cwd": "archived/vls/VLS-P02-20261213/original",
+  "argv": [
+    "node",
+    "--test",
+    "issue-isolation.test.mjs"
+  ]
+}

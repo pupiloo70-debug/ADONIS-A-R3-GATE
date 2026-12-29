@@ -1,0 +1,195 @@
+[
+  {
+    "id": "VLS/valid_registry",
+    "pass": true,
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "SYNTHETIC_MATCH_ONLY",
+            "reasons": [],
+            "source_sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    }
+  },
+  {
+    "id": "VLS/registry_unavailable",
+    "pass": false,
+    "error": "Cannot read properties of null (reading 'filter')"
+  },
+  {
+    "id": "VLS/registry_empty",
+    "pass": true,
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    }
+  },
+  {
+    "id": "VLS/one_bad_question",
+    "pass": true,
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "held_issues": [
+        {
+          "index": 0,
+          "id": null,
+          "reason": "INVALID_ISSUE",
+          "original": null
+        }
+      ],
+      "issue_review_status": "PARTIAL_ISSUE_QUARANTINE",
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "SYNTHETIC_MATCH_ONLY",
+            "reasons": [],
+            "source_sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    }
+  },
+  {
+    "id": "VLS/one_bad_counter",
+    "pass": false,
+    "error": "INVALID_SYNTHETIC_PROJECT"
+  },
+  {
+    "id": "VLS/all_bad_counter",
+    "pass": false,
+    "error": "INVALID_SYNTHETIC_PROJECT"
+  },
+  {
+    "id": "all-held-not-no-evidence",
+    "pass": false
+  },
+  {
+    "id": "blocked-context-pointer",
+    "pass": false
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "cwd": "previous/recovered/candidate/rti",
+  "argv": [
+    "python",
+    "probe_receipt.py"
+  ]
+}

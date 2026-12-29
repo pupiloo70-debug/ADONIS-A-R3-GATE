@@ -1,0 +1,10 @@
+{
+  "cwd": "archived/vls/VLS-P02-20261213/original",
+  "argv": [
+    "node",
+    "--test",
+    "litigation-support.test.mjs",
+    "registry-isolation.test.mjs",
+    "validator.test.mjs"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "cwd": "previous/recovered/original",
+  "argv": [
+    "node",
+    "src/test.mjs"
+  ]
+}
