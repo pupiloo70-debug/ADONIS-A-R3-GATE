@@ -1,0 +1,547 @@
+[
+  {
+    "id": "VLS/valid_registry",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          "Synthetic contrary evidence"
+        ]
+      },
+      "registry": [
+        {
+          "id": "SYNTH-001",
+          "court": "SYNTHETIC_COURT",
+          "date": "2000-01-01",
+          "jurisdiction": "SYNTH",
+          "procedure": "DOCUMENT_REVIEW",
+          "issue": "SOURCE_ACCESS",
+          "text": "Synthetic holding: review remains open. Synthetic dissent: scope disputed.",
+          "holding": "Synthetic holding: review remains open.",
+          "proposition": "Review remains open",
+          "role": "COURT_HOLDING",
+          "access": "FULL_TEXT",
+          "currentness": "CHECKED_SYNTHETIC",
+          "dissentRequired": true,
+          "dissent": "Scope disputed",
+          "sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+        }
+      ]
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "SYNTHETIC_MATCH_ONLY",
+            "reasons": [],
+            "source_sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    },
+    "pass": true
+  },
+  {
+    "id": "VLS/registry_unavailable",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          "Synthetic contrary evidence"
+        ]
+      },
+      "registry": null
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "error": {
+      "name": "TypeError",
+      "message": "Cannot read properties of null (reading 'filter')"
+    },
+    "pass": false
+  },
+  {
+    "id": "VLS/registry_empty",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          "Synthetic contrary evidence"
+        ]
+      },
+      "registry": []
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    },
+    "pass": true
+  },
+  {
+    "id": "VLS/one_bad_question",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          null,
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          "Synthetic contrary evidence"
+        ]
+      },
+      "registry": [
+        {
+          "id": "SYNTH-001",
+          "court": "SYNTHETIC_COURT",
+          "date": "2000-01-01",
+          "jurisdiction": "SYNTH",
+          "procedure": "DOCUMENT_REVIEW",
+          "issue": "SOURCE_ACCESS",
+          "text": "Synthetic holding: review remains open. Synthetic dissent: scope disputed.",
+          "holding": "Synthetic holding: review remains open.",
+          "proposition": "Review remains open",
+          "role": "COURT_HOLDING",
+          "access": "FULL_TEXT",
+          "currentness": "CHECKED_SYNTHETIC",
+          "dissentRequired": true,
+          "dissent": "Scope disputed",
+          "sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+        }
+      ]
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "output": {
+      "schema": "VLS-SYNTHETIC-RESEARCH/0.1",
+      "role": "ADVOCACY",
+      "objective": "PURSUE_LAWFUL_FAVORABLE_OUTCOME",
+      "outcome": "LOST",
+      "rows": [
+        {
+          "id": "SYN-Q",
+          "question": "Synthetic source access?",
+          "controller": "SYN-C",
+          "access": "NOT_PROVIDED",
+          "fact_status": "UNKNOWN",
+          "correction": "REPORTED",
+          "independent_review": false,
+          "verification_status": "OPEN",
+          "next_action": "PREPARE_CONTROLLER_EXPLANATION_REQUEST",
+          "adverse_inference": "NOT_ADJUDICATED"
+        }
+      ],
+      "held_issues": [
+        {
+          "index": 0,
+          "id": null,
+          "reason": "INVALID_ISSUE",
+          "original": null
+        }
+      ],
+      "issue_review_status": "PARTIAL_ISSUE_QUARANTINE",
+      "citations": {
+        "results": [
+          {
+            "id": "SYN-BLOCKED",
+            "status": "BLOCKED",
+            "reasons": [
+              "UNIQUE_SOURCE_NOT_FOUND"
+            ],
+            "source_sha256": null
+          },
+          {
+            "id": "SYNTH-001",
+            "status": "SYNTHETIC_MATCH_ONLY",
+            "reasons": [],
+            "source_sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+          }
+        ],
+        "real_citation_authorized": false,
+        "total_score": null,
+        "legal_liability": "NOT_ADJUDICATED"
+      },
+      "counterevidence": [
+        "Synthetic contrary evidence"
+      ],
+      "remedy_status": "REQUIRES_SEPARATE_REVIEW",
+      "real_citation_authorized": false,
+      "filing_authorized": false,
+      "legal_liability": "NOT_ADJUDICATED",
+      "total_score": null
+    },
+    "pass": true
+  },
+  {
+    "id": "VLS/one_bad_counter",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          null,
+          "Synthetic contrary evidence"
+        ]
+      },
+      "registry": [
+        {
+          "id": "SYNTH-001",
+          "court": "SYNTHETIC_COURT",
+          "date": "2000-01-01",
+          "jurisdiction": "SYNTH",
+          "procedure": "DOCUMENT_REVIEW",
+          "issue": "SOURCE_ACCESS",
+          "text": "Synthetic holding: review remains open. Synthetic dissent: scope disputed.",
+          "holding": "Synthetic holding: review remains open.",
+          "proposition": "Review remains open",
+          "role": "COURT_HOLDING",
+          "access": "FULL_TEXT",
+          "currentness": "CHECKED_SYNTHETIC",
+          "dissentRequired": true,
+          "dissent": "Scope disputed",
+          "sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+        }
+      ]
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "error": {
+      "name": "Error",
+      "message": "INVALID_SYNTHETIC_PROJECT"
+    },
+    "pass": false
+  },
+  {
+    "id": "VLS/all_bad_counter",
+    "input": {
+      "input": {
+        "synthetic": true,
+        "role": "ADVOCACY",
+        "outcome": "LOST",
+        "issues": [
+          {
+            "id": "SYN-Q",
+            "question": "Synthetic source access?",
+            "controller": "SYN-C",
+            "access": "NOT_PROVIDED",
+            "fact_status": "UNKNOWN",
+            "correction": "REPORTED"
+          }
+        ],
+        "citations": [
+          {
+            "id": "SYN-BLOCKED",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Synthetic blocked dissent"
+          },
+          {
+            "id": "SYNTH-001",
+            "court": "SYNTHETIC_COURT",
+            "date": "2000-01-01",
+            "jurisdiction": "SYNTH",
+            "procedure": "DOCUMENT_REVIEW",
+            "issue": "SOURCE_ACCESS",
+            "quote": "Synthetic holding: review remains open.",
+            "proposition": "Review remains open",
+            "dissent": "Scope disputed"
+          }
+        ],
+        "counterevidence": [
+          null,
+          42
+        ]
+      },
+      "registry": [
+        {
+          "id": "SYNTH-001",
+          "court": "SYNTHETIC_COURT",
+          "date": "2000-01-01",
+          "jurisdiction": "SYNTH",
+          "procedure": "DOCUMENT_REVIEW",
+          "issue": "SOURCE_ACCESS",
+          "text": "Synthetic holding: review remains open. Synthetic dissent: scope disputed.",
+          "holding": "Synthetic holding: review remains open.",
+          "proposition": "Review remains open",
+          "role": "COURT_HOLDING",
+          "access": "FULL_TEXT",
+          "currentness": "CHECKED_SYNTHETIC",
+          "dissentRequired": true,
+          "dissent": "Scope disputed",
+          "sha256": "280e18e89a9a285fb0efe885132259c9aad689cb75986ec195a1ce908341aa68"
+        }
+      ]
+    },
+    "expected": "keep Q and valid dissent; blocked citations stay blocked; held counterevidence explicit, no authorization",
+    "error": {
+      "name": "Error",
+      "message": "INVALID_SYNTHETIC_PROJECT"
+    },
+    "pass": false
+  }
+]
