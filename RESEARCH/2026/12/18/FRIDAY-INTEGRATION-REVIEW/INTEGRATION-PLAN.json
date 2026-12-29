@@ -1,0 +1,99 @@
+{
+  "schema": "ADONIS-VOS-INTEGRATION-PLAN/0.3-CANDIDATE",
+  "date_kst": "2026-12-18",
+  "status": "HOLD_NOT_READY_FOR_R3_INTEGRATION_APPROVAL",
+  "main": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+  "baseline_20261107": "42122a759b1bdf9d9c4d692988ea7320cd983a72",
+  "candidate_registration_20261211": "777ab4e191f9d33a78f1cb33fc457d1edaabc169",
+  "invariants": {
+    "axioms": "AX-01~10_UNCHANGED",
+    "new_axiom_adopted": false,
+    "interpretation_20261130": "PRESERVED_AS_R3_INSTRUCTION",
+    "conflict_20261212": "APPROVAL_HOLD",
+    "centralcore": "0.2_RETAINED",
+    "civic_trace": "0.4.5_RETAINED",
+    "civic_trace_046": "R3_RELEASE_NOT_APPROVED",
+    "score": null,
+    "total_score": null,
+    "r3_final_authority": true,
+    "default_path_connected": false,
+    "operational_deployment": false,
+    "automatic_legal_determination": false,
+    "private_case_material_used": false
+  },
+  "order": [
+    "원자료·범위·무결성 검증",
+    "자료통제 권한·의무 및 이행 확인",
+    "독립 반증·책임 검토",
+    "법정 요건이 충족된 경우에만 불리추정 검토 후보"
+  ],
+  "steps": [
+    {
+      "id": "I01",
+      "scope": "0.2 unchanged, default path",
+      "evidence": "core24 24/24, engine12/12, root P02 8/8; CentralCore FULL_REPORTED stays unresolved; no default CAG/VLS call",
+      "status": "PARTIAL",
+      "block": "Actual new adapter not connected; bridge + legacy Python/guard/identity not rerun"
+    },
+    {
+      "id": "I02",
+      "scope": "CAG and LD",
+      "evidence": "root PROVIDED source verification missing; P05 and CAG-P02 keep request. 20/20 expected boundary-behavior probes including global rejection; LD deep row is whole input held",
+      "status": "BLOCKED",
+      "block": "Preserve global security; design typed row dependency scope and re-review path without relaxing limit. Shared reference is not a confirmed dependency."
+    },
+    {
+      "id": "I03",
+      "scope": "VLS and CASELAW_VALIDATOR",
+      "evidence": "public 41+6 pass; new 3 VLS failure conditions and two extra expectations; local patch 8/8 +47/47",
+      "status": "LOCAL_CANDIDATE_ONLY",
+      "block": "No actual edit-ready document, real source registry/authentication, end-to-end counterevidence handoff, or R2. Pointers resolve only against separately retained input."
+    },
+    {
+      "id": "I04",
+      "scope": "RTI-001",
+      "evidence": "original14/21, candidate21/21; self-declared receipt still returns RESOLVED_LOCAL",
+      "status": "BLOCKED",
+      "block": "Authenticate reviewer, input/commit/scope binding, anti-replay, trusted cutoff caller; no unverified closure"
+    },
+    {
+      "id": "I05",
+      "scope": "CI and rollback",
+      "evidence": "historical hosted 78 TAP incl 27 duplicate, Python missing; local patch reverse restores baseline",
+      "status": "PARTIAL",
+      "block": "Latest hosted CI absent, entire checkout unavailable, no independent/operational rollback"
+    },
+    {
+      "id": "I06",
+      "scope": "REV-B VE01~09",
+      "evidence": "REV-A source byte-matched; additional design only",
+      "status": "SPEC_ONLY",
+      "block": "No actual R2 or CW/VE execution; separate approval if value change"
+    }
+  ],
+  "approval_gate": {
+    "required": "All technical AND rights-preservation gates satisfied; documented independent review and explicit R3",
+    "request_now": false,
+    "unverified_closure": false
+  },
+  "CT046_checklist": {
+    "ethical_priority": "normative constraint retained, runtime UNVERIFIED_THIS_RUN",
+    "non_certification": "no external AGI/ASI/safety certification claimed",
+    "technical_responsibility": "partial; CI and integration blocked",
+    "axioms": "no change; full G1~G9 and CT046 source not rerun",
+    "correction_vs_approval": "separated",
+    "release": "R3_RELEASE_NOT_APPROVED"
+  },
+  "responsibility_proposals": {
+    "data_controller": "source preservation, search, itemized explanation and correction",
+    "Adonis": "local test, proposed patch and evidence log; no institutional assignment",
+    "independent_reviewer": "unassigned; confirm source and corrections and dissent separately",
+    "operator": "unassigned; execution security and actual rollback",
+    "R3": "explicit normative and release decisions only; no request today"
+  },
+  "manual_registration": {
+    "A-R3_archive": "RESEARCH/2026/12/18/FRIDAY-INTEGRATION-REVIEW/ (ZIP only, optional after return)",
+    "Adonis_VOS_individual": "research/0.3-integration-candidate/2026-12-18-vls-review-isolation/ (only after later explicit authorization; NOT root src; no current upload)",
+    "github_mutation": false
+  }
+}

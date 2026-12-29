@@ -1,0 +1,701 @@
+{
+  "date_kst": "2026-12-18",
+  "main_commit": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "node": "v22.16.0"
+  },
+  "prior_run_manifest": {
+    "path": "previous/EXECUTION-MANIFEST.json",
+    "sha256": "14273a905808b85ee15fb867db6b610cc50b4366cc360d1b637817c60efbf8b2",
+    "role": "prior Friday audit; actual archived bytes, not assertion of full execution chain"
+  },
+  "executions": [
+    {
+      "name": "engine",
+      "command": {
+        "cwd": "previous/recovered/original",
+        "argv": [
+          "node",
+          "src/test.mjs"
+        ]
+      },
+      "command_sha256": "eed9ab120c3c665aa2097d931b4c4307535dc077dddb072a3b551d8b8034bf36",
+      "start": "2026-12-18T06:44:00.034634+00:00",
+      "end": "2026-12-18T06:44:00.102991+00:00",
+      "exit": 0,
+      "counts": {
+        "engine_checks": 12,
+        "pass": 12,
+        "fail": 0
+      },
+      "inputs_sha256": {
+        "previous/recovered/original/examples/synthetic-project.json": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+        "previous/recovered/original/src/agents.mjs": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+        "previous/recovered/original/src/cli.mjs": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+        "previous/recovered/original/src/engine.mjs": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+        "previous/recovered/original/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "previous/recovered/original/src/project.mjs": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+        "previous/recovered/original/src/test.mjs": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23"
+      },
+      "stdout_sha256": "2d1000699248f36053ec2bdedd3b4613b3f3e92de665f12ceca4f1cd783d4dd8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "core24",
+      "command": {
+        "cwd": "previous/recovered/original",
+        "argv": [
+          "node",
+          "--test",
+          "tests/project.test.mjs"
+        ]
+      },
+      "command_sha256": "bb301a2373313befaa0060dc6576918632d3dec3382f41f7bb115bbf33c4dd87",
+      "start": "2026-12-18T06:44:00.104703+00:00",
+      "end": "2026-12-18T06:44:00.377182+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "previous/recovered/original/examples/synthetic-project.json": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+        "previous/recovered/original/src/agents.mjs": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+        "previous/recovered/original/src/cli.mjs": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+        "previous/recovered/original/src/engine.mjs": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+        "previous/recovered/original/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "previous/recovered/original/src/project.mjs": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+        "previous/recovered/original/src/test.mjs": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23",
+        "previous/recovered/original/tests/project.test.mjs": "6a64a6437397906256bb00e37c4a2fd40b92c1fce3e25b3f7af424f357736ecf"
+      },
+      "stdout_sha256": "7b0a24f7c798915261f44e70f6d2d6e472805eade65b984d67e8ae03fece313b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "root-p02",
+      "command": {
+        "cwd": "previous/recovered/original",
+        "argv": [
+          "node",
+          "--test",
+          "tests/p02-input-boundary.test.mjs"
+        ]
+      },
+      "command_sha256": "f32477251edd22b8930ac493a7d5961d8e75df538bbcdca5773ce67311ca4bba",
+      "start": "2026-12-18T06:44:00.378767+00:00",
+      "end": "2026-12-18T06:44:00.476749+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "previous/recovered/original/examples/synthetic-project.json": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+        "previous/recovered/original/src/agents.mjs": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+        "previous/recovered/original/src/cli.mjs": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+        "previous/recovered/original/src/engine.mjs": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+        "previous/recovered/original/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "previous/recovered/original/src/project.mjs": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+        "previous/recovered/original/src/test.mjs": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23",
+        "previous/recovered/original/tests/p02-input-boundary.test.mjs": "1eb5af098ab3ced98d4a98c52797b28e7ad4b86f1cbbe6d0c8f174e44b48a99f"
+      },
+      "stdout_sha256": "21f8244e083af3e2d5329affef78c8d4f7853449528668f3afeffd24c41cf348",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "rti-original",
+      "command": {
+        "cwd": "previous/recovered/original/rti",
+        "argv": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-v"
+        ]
+      },
+      "command_sha256": "35ec22b08e6d21e83f6a63af95b6d80d3347b9c5ce89e6d7f23ae93e8ebbfc7b",
+      "start": "2026-12-18T06:44:00.478716+00:00",
+      "end": "2026-12-18T06:44:01.159303+00:00",
+      "exit": 1,
+      "counts": {
+        "tests": 21,
+        "fail": 7,
+        "pass": 14
+      },
+      "inputs_sha256": {
+        "previous/recovered/original/rti/probe_receipt.py": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+        "previous/recovered/original/rti/recursive_policy.py": "521fbb84a01dbd9a646eeb345a34a9c8144e834df9759c3d8981b2da92ddee63",
+        "previous/recovered/original/rti/test_cutoff.py": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+        "previous/recovered/original/rti/test_invariants.py": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+        "previous/recovered/original/rti/test_recursive_policy.py": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d1e8047cf8d1d22f0776d71572a290b680e8bad67502023925959cd6da431730",
+      "sources_unchanged": true
+    },
+    {
+      "name": "rti-receipt-original",
+      "command": {
+        "cwd": "previous/recovered/original/rti",
+        "argv": [
+          "python",
+          "probe_receipt.py"
+        ]
+      },
+      "command_sha256": "34f77c8feded796c8f986cda42bedb5a4e5cfc1b973acf4df2ecf5d2136a3412",
+      "start": "2026-12-18T06:44:01.161035+00:00",
+      "end": "2026-12-18T06:44:01.828965+00:00",
+      "exit": 0,
+      "counts": {},
+      "inputs_sha256": {
+        "previous/recovered/original/rti/probe_receipt.py": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+        "previous/recovered/original/rti/recursive_policy.py": "521fbb84a01dbd9a646eeb345a34a9c8144e834df9759c3d8981b2da92ddee63",
+        "previous/recovered/original/rti/test_cutoff.py": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+        "previous/recovered/original/rti/test_invariants.py": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+        "previous/recovered/original/rti/test_recursive_policy.py": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98"
+      },
+      "stdout_sha256": "247c8246b615cf64e689677f1f400b878ecda7697ff9d011a4491c4bb5c1c7e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "rti-candidate",
+      "command": {
+        "cwd": "previous/recovered/candidate/rti",
+        "argv": [
+          "python",
+          "-m",
+          "unittest",
+          "discover",
+          "-v"
+        ]
+      },
+      "command_sha256": "4d48700231559c7971d55f8a9dbc03a7235f865f17807018df51b78a2f498f84",
+      "start": "2026-12-18T06:44:01.831475+00:00",
+      "end": "2026-12-18T06:44:02.555711+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 21,
+        "fail": 0,
+        "pass": 21
+      },
+      "inputs_sha256": {
+        "previous/recovered/candidate/rti/probe_receipt.py": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+        "previous/recovered/candidate/rti/recursive_policy.py": "84ff816dd38c98e53add146435f6b21cb536516225522dbdfdf6555fcbb83f94",
+        "previous/recovered/candidate/rti/test_cutoff.py": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+        "previous/recovered/candidate/rti/test_invariants.py": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+        "previous/recovered/candidate/rti/test_recursive_policy.py": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "0d76a0059f742af7ab741868abf395b92096840b9c846987ee8941d7cbe9d02a",
+      "sources_unchanged": true
+    },
+    {
+      "name": "rti-receipt-candidate",
+      "command": {
+        "cwd": "previous/recovered/candidate/rti",
+        "argv": [
+          "python",
+          "probe_receipt.py"
+        ]
+      },
+      "command_sha256": "4a74b3125f9add0385121616342551dc2c92a95c949dec9e6edb51bf21ea40f1",
+      "start": "2026-12-18T06:44:02.557431+00:00",
+      "end": "2026-12-18T06:44:03.434736+00:00",
+      "exit": 0,
+      "counts": {},
+      "inputs_sha256": {
+        "previous/recovered/candidate/rti/probe_receipt.py": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+        "previous/recovered/candidate/rti/recursive_policy.py": "84ff816dd38c98e53add146435f6b21cb536516225522dbdfdf6555fcbb83f94",
+        "previous/recovered/candidate/rti/test_cutoff.py": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+        "previous/recovered/candidate/rti/test_invariants.py": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+        "previous/recovered/candidate/rti/test_recursive_policy.py": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98"
+      },
+      "stdout_sha256": "cbd5c1cd77af63ab9ac12ecb8c9296870cb4b9a0d5247dbc9c43aaf43eb2ba0a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "cag-baseline-regression",
+      "command": {
+        "cwd": "archived/cag/baseline",
+        "argv": [
+          "node",
+          "--test",
+          "tests/controller-accountability-gate.test.mjs",
+          "tests/gap-contract.test.mjs"
+        ]
+      },
+      "command_sha256": "ff8dfb8a0d7d1d5ab892045c48fd470dd0f0149b5a48553dbafb91f0c74bbae9",
+      "start": "2026-12-18T06:44:03.436749+00:00",
+      "end": "2026-12-18T06:44:03.581830+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 28,
+        "pass": 28,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/cag/baseline/src/controller-accountability-gate.mjs": "76e5f577c3772cb6b41b97ca353accb4c448a855cc11460f276d6edcffb45a2d",
+        "archived/cag/baseline/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "archived/cag/baseline/tests/controller-accountability-gate.test.mjs": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+        "archived/cag/baseline/tests/gap-contract.test.mjs": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+        "archived/cag/baseline/tests/p02-isolation.test.mjs": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95"
+      },
+      "stdout_sha256": "a3954083651a639b74060ae81e5945e0da691ee8760def8c1ab2f5786a29bc26",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "cag-baseline-isolation",
+      "command": {
+        "cwd": "archived/cag/baseline",
+        "argv": [
+          "node",
+          "--test",
+          "tests/p02-isolation.test.mjs"
+        ]
+      },
+      "command_sha256": "c99c106d8fae5dfe0574e38daed9add644b4f0bbaaf0a85b0b19ab757fd046f8",
+      "start": "2026-12-18T06:44:03.583620+00:00",
+      "end": "2026-12-18T06:44:03.701268+00:00",
+      "exit": 1,
+      "counts": {
+        "tests": 15,
+        "pass": 4,
+        "fail": 11,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/cag/baseline/src/controller-accountability-gate.mjs": "76e5f577c3772cb6b41b97ca353accb4c448a855cc11460f276d6edcffb45a2d",
+        "archived/cag/baseline/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "archived/cag/baseline/tests/controller-accountability-gate.test.mjs": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+        "archived/cag/baseline/tests/gap-contract.test.mjs": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+        "archived/cag/baseline/tests/p02-isolation.test.mjs": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95"
+      },
+      "stdout_sha256": "83d4e67285359ad8ebe7b1dd072a9968a1eeaf3e039b1fc8f66ded160461c844",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "cag-candidate-regression",
+      "command": {
+        "cwd": "archived/cag/candidate",
+        "argv": [
+          "node",
+          "--test",
+          "tests/controller-accountability-gate.test.mjs",
+          "tests/gap-contract.test.mjs"
+        ]
+      },
+      "command_sha256": "bd688e456ca15ca5d5859e113f37e7778e487188ddba2e4adbfa6c918a932ad8",
+      "start": "2026-12-18T06:44:03.703595+00:00",
+      "end": "2026-12-18T06:44:03.836932+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 28,
+        "pass": 28,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/cag/candidate/src/controller-accountability-gate.mjs": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+        "archived/cag/candidate/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "archived/cag/candidate/tests/controller-accountability-gate.test.mjs": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+        "archived/cag/candidate/tests/gap-contract.test.mjs": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+        "archived/cag/candidate/tests/p02-isolation.test.mjs": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95"
+      },
+      "stdout_sha256": "d7ca4851615c5c8afac909d41a583a884f1127f068b7345a603ce06b467a7707",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "cag-candidate-isolation",
+      "command": {
+        "cwd": "archived/cag/candidate",
+        "argv": [
+          "node",
+          "--test",
+          "tests/p02-isolation.test.mjs"
+        ]
+      },
+      "command_sha256": "90156c5bd09b52bd7938c144a9520b32d26061108206a69d424ed38fbc7a5121",
+      "start": "2026-12-18T06:44:03.839169+00:00",
+      "end": "2026-12-18T06:44:03.937081+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/cag/candidate/src/controller-accountability-gate.mjs": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+        "archived/cag/candidate/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "archived/cag/candidate/tests/controller-accountability-gate.test.mjs": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+        "archived/cag/candidate/tests/gap-contract.test.mjs": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+        "archived/cag/candidate/tests/p02-isolation.test.mjs": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95"
+      },
+      "stdout_sha256": "056752c35ae08034dd3575566867725994801543ed003485c0a6f455e290e921",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-original-regression",
+      "command": {
+        "cwd": "archived/vls/VLS-P02-20261213/original",
+        "argv": [
+          "node",
+          "--test",
+          "litigation-support.test.mjs",
+          "registry-isolation.test.mjs",
+          "validator.test.mjs"
+        ]
+      },
+      "command_sha256": "80c413db06171d9642c9bf4dbc90e463c48e823b0af8870d8e0f2c86a270b098",
+      "start": "2026-12-18T06:44:03.939167+00:00",
+      "end": "2026-12-18T06:44:04.053820+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 41,
+        "pass": 41,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/vls/VLS-P02-20261213/original/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "archived/vls/VLS-P02-20261213/original/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "archived/vls/VLS-P02-20261213/original/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "archived/vls/VLS-P02-20261213/original/litigation-support.mjs": "438553cea7561499c13130569d3d2bb45bece4cc3477c5bd6903190dab4a2216",
+        "archived/vls/VLS-P02-20261213/original/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "archived/vls/VLS-P02-20261213/original/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "archived/vls/VLS-P02-20261213/original/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+      },
+      "stdout_sha256": "519f9a2d52b5fe1fdee8aab1daec4715345cf34eb53a1fcd952f67af413e2926",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-original-isolation",
+      "command": {
+        "cwd": "archived/vls/VLS-P02-20261213/original",
+        "argv": [
+          "node",
+          "--test",
+          "issue-isolation.test.mjs"
+        ]
+      },
+      "command_sha256": "cab46efed4b83c0c1d272b32dbaab146043bc9e550aae5627710e789ffde6f5a",
+      "start": "2026-12-18T06:44:04.057290+00:00",
+      "end": "2026-12-18T06:44:04.144299+00:00",
+      "exit": 1,
+      "counts": {
+        "tests": 6,
+        "pass": 1,
+        "fail": 5,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/vls/VLS-P02-20261213/original/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "archived/vls/VLS-P02-20261213/original/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "archived/vls/VLS-P02-20261213/original/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "archived/vls/VLS-P02-20261213/original/litigation-support.mjs": "438553cea7561499c13130569d3d2bb45bece4cc3477c5bd6903190dab4a2216",
+        "archived/vls/VLS-P02-20261213/original/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "archived/vls/VLS-P02-20261213/original/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "archived/vls/VLS-P02-20261213/original/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+      },
+      "stdout_sha256": "c49dc96b23399fce9f32103979a6f89a73279a75a990a5dadcfd5634c0ad048e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-candidate-regression",
+      "command": {
+        "cwd": "archived/vls/VLS-P02-20261213/candidate",
+        "argv": [
+          "node",
+          "--test",
+          "litigation-support.test.mjs",
+          "registry-isolation.test.mjs",
+          "validator.test.mjs"
+        ]
+      },
+      "command_sha256": "952fa0fece70f1b758075686e78bc0c62fb04b139ba6ed7da6da92346bc2024d",
+      "start": "2026-12-18T06:44:04.146148+00:00",
+      "end": "2026-12-18T06:44:04.253938+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 41,
+        "pass": 41,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/vls/VLS-P02-20261213/candidate/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "archived/vls/VLS-P02-20261213/candidate/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "archived/vls/VLS-P02-20261213/candidate/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "archived/vls/VLS-P02-20261213/candidate/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "archived/vls/VLS-P02-20261213/candidate/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+      },
+      "stdout_sha256": "56235dd76efaf0d2cea7d5910e43a241f12d6578dc2afe2fab750e1f3d24732f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-candidate-isolation",
+      "command": {
+        "cwd": "archived/vls/VLS-P02-20261213/candidate",
+        "argv": [
+          "node",
+          "--test",
+          "issue-isolation.test.mjs"
+        ]
+      },
+      "command_sha256": "134fdc55b1ca36e8872e99fdb72827c7a4ac6c0faf509757a95c76998a2e4ebd",
+      "start": "2026-12-18T06:44:04.256344+00:00",
+      "end": "2026-12-18T06:44:04.352170+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "archived/vls/VLS-P02-20261213/candidate/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "archived/vls/VLS-P02-20261213/candidate/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "archived/vls/VLS-P02-20261213/candidate/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "archived/vls/VLS-P02-20261213/candidate/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "archived/vls/VLS-P02-20261213/candidate/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6"
+      },
+      "stdout_sha256": "df1ecbee507429311281ed41de4d3aa0b587ad4935a22fbb3599e1e173b388d3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "probes",
+      "command": {
+        "cwd": ".",
+        "argv": [
+          "node",
+          "probe.mjs"
+        ]
+      },
+      "command_sha256": "1275a527d698bfc20e1c757afbe62e6044ced7f2e86a20580ff168081cb176ee",
+      "start": "2026-12-18T06:44:04.355255+00:00",
+      "end": "2026-12-18T06:44:04.406865+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 30,
+        "pass": 26,
+        "fail": 4
+      },
+      "inputs_sha256": {
+        "previous/recovered/original/examples/synthetic-project.json": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+        "previous/recovered/original/src/agents.mjs": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+        "previous/recovered/original/src/cli.mjs": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+        "previous/recovered/original/src/engine.mjs": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+        "previous/recovered/original/src/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "previous/recovered/original/src/project.mjs": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+        "previous/recovered/original/src/test.mjs": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23",
+        "probe.mjs": "44cb10995b72b605d6478422ae797e04a5f8ca82823667d257a181df4f179798",
+        "source/baseline/controller-accountability-gate.mjs": "76e5f577c3772cb6b41b97ca353accb4c448a855cc11460f276d6edcffb45a2d",
+        "source/baseline/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "source/candidate/controller-accountability-gate.mjs": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+        "source/candidate/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "source/ld/controller-accountability-gate.mjs": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+        "source/ld/p02-input-boundary.mjs": "c4b27c5a550d99a6671192b85b7b28a65d6bf19504c838095576b752f218f18d",
+        "source/root/controller-accountability-gate.mjs": "27bf729c10eb2ee7f9baf967b1202363032d22c1fb7742c10fae881e5b1da65f",
+        "source/root/p02-input-boundary.mjs": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+        "source/vls/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "source/vls/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "source/vls/litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5"
+      },
+      "stdout_sha256": "e550e939a7ff8aadbf00521b83a119c8a7d29e095170cd8f0d146992b9047c71",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-retest-public-before",
+      "command": {
+        "cwd": ".",
+        "argv": [
+          "node",
+          "vls-retest.mjs",
+          "archived/vls/VLS-P02-20261213/candidate"
+        ]
+      },
+      "command_sha256": "38cd1e11d3e1538731d3527203bbbf98b91345a60edca16cea03e51832f9f3b0",
+      "start": "2026-12-18T06:48:46.047314+00:00",
+      "end": "2026-12-18T06:48:46.103419+00:00",
+      "exit": 1,
+      "counts": {
+        "tests": 8,
+        "pass": 3,
+        "fail": 5
+      },
+      "inputs_sha256": {
+        "archived/vls/VLS-P02-20261213/candidate/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "archived/vls/VLS-P02-20261213/candidate/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+        "archived/vls/VLS-P02-20261213/candidate/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "archived/vls/VLS-P02-20261213/candidate/caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "archived/vls/VLS-P02-20261213/candidate/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "archived/vls/VLS-P02-20261213/candidate/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "vls-retest.mjs": "7fe994aed05771e7ffb11ff7b6472309528e0779f50c02581a031e8843929a26",
+        "fixtures/vls-same-inputs.json": "5c8105e140664e05b039c01f648034bdec7ad63002c9f0d58c7a9b8eba13f3c7"
+      },
+      "stdout_sha256": "f8c8792fd309293ecbe0c47d2ab1a68c63438578861987d5dea4b34068567513",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-retest-local-after",
+      "command": {
+        "cwd": ".",
+        "argv": [
+          "node",
+          "vls-retest.mjs",
+          "local-candidate/vls"
+        ]
+      },
+      "command_sha256": "2dd35368b84894a652e06db160d01f0c3dec888d0ca6a6e1446cdb13364d239f",
+      "start": "2026-12-18T06:48:46.105307+00:00",
+      "end": "2026-12-18T06:48:46.141526+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0
+      },
+      "inputs_sha256": {
+        "local-candidate/vls/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "local-candidate/vls/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+        "local-candidate/vls/litigation-support.mjs": "3d7aa9c34aa32283358522ccd681bf1d3214d42416aa89c16fbf7cfbd6d6d560",
+        "local-candidate/vls/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "local-candidate/vls/caselaw-validator.mjs": "766cb59ed0a9c62aae215f203fd43279cbe901c22b6819db436fcefcb0e3409c",
+        "local-candidate/vls/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "local-candidate/vls/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "vls-retest.mjs": "7fe994aed05771e7ffb11ff7b6472309528e0779f50c02581a031e8843929a26",
+        "fixtures/vls-same-inputs.json": "5c8105e140664e05b039c01f648034bdec7ad63002c9f0d58c7a9b8eba13f3c7",
+        "patches/vls-review-isolation.patch": "060e9d7c25ccc9c7b5cca130afa40fc6f513dccd1eab4970f5ec47200a4d8076"
+      },
+      "stdout_sha256": "cc8041733e765974a55ad1e21adaad1c324a8c92edc14ff8b3dfee8d9ce40f85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    },
+    {
+      "name": "vls-local-regression",
+      "command": {
+        "cwd": "local-candidate/vls",
+        "argv": [
+          "node",
+          "--test",
+          "litigation-support.test.mjs",
+          "registry-isolation.test.mjs",
+          "validator.test.mjs",
+          "issue-isolation.test.mjs"
+        ]
+      },
+      "command_sha256": "97a3a32f09ead54f9198d344b3ea4d764a016f62a9bce5d4d58aea8716f05b0c",
+      "start": "2026-12-18T06:48:46.143176+00:00",
+      "end": "2026-12-18T06:48:46.322344+00:00",
+      "exit": 0,
+      "counts": {
+        "tests": 47,
+        "pass": 47,
+        "fail": 0,
+        "skipped": 0
+      },
+      "inputs_sha256": {
+        "local-candidate/vls/issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "local-candidate/vls/validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+        "local-candidate/vls/litigation-support.mjs": "3d7aa9c34aa32283358522ccd681bf1d3214d42416aa89c16fbf7cfbd6d6d560",
+        "local-candidate/vls/registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "local-candidate/vls/caselaw-validator.mjs": "766cb59ed0a9c62aae215f203fd43279cbe901c22b6819db436fcefcb0e3409c",
+        "local-candidate/vls/litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "local-candidate/vls/fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+        "patches/vls-review-isolation.patch": "060e9d7c25ccc9c7b5cca130afa40fc6f513dccd1eab4970f5ec47200a4d8076"
+      },
+      "stdout_sha256": "c960b73ca3b06c9b96067bc3684c2cf6d91e2cb03b29bcef4cf832e9cd3eb712",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources_unchanged": true
+    }
+  ],
+  "original_git_sources_unchanged": true,
+  "actual_R2_independent_review": false,
+  "prior_results_counted_as_new": false,
+  "score": null,
+  "total_score": null,
+  "release_approved": false,
+  "default_path_connected": false,
+  "github_write": false,
+  "private_data_used": false,
+  "local_patch": {
+    "path": "patches/vls-review-isolation.patch",
+    "sha256": "060e9d7c25ccc9c7b5cca130afa40fc6f513dccd1eab4970f5ec47200a4d8076",
+    "baseline": "public 50853e1 VLS-P02 candidate",
+    "rollback_record_sha256": "3f8821742af9763380ce8f08489741742c968368e2b67e073ad7239298ea14fd",
+    "status": "LOCAL_RESEARCH_ONLY"
+  },
+  "invariants": {
+    "axioms": "AX-01~10_UNCHANGED",
+    "new_axiom_adopted": false,
+    "interpretation_20261130": "PRESERVED_AS_R3_INSTRUCTION",
+    "conflict_20261212": "APPROVAL_HOLD",
+    "centralcore": "0.2_RETAINED",
+    "civic_trace": "0.4.5_RETAINED",
+    "civic_trace_046": "R3_RELEASE_NOT_APPROVED",
+    "score": null,
+    "total_score": null,
+    "r3_final_authority": true,
+    "default_path_connected": false,
+    "operational_deployment": false,
+    "automatic_legal_determination": false,
+    "private_case_material_used": false
+  },
+  "source_provenance_sha256": "8c8b604f7af34377fadcc4943ac78f11158830928e84f778c7416913ba8d838f",
+  "integration_plan_sha256": "cfbf7bedc9ed4f6e43ca4dbf7184cba2ca274c84ec860753775a4d50d76007b3",
+  "rev_b_spec_sha256": "28569095afbc7818cf6ba6dea4c4efa7f4f8bc87d2dd664a0ad2a298319863ff",
+  "cw_ve_tests_executed": 0,
+  "Astra_used": false,
+  "Astra_reason": "exact access and included usage not confirmed",
+  "blocked": [
+    "full checkout DNS",
+    "legacy correction3 Python132, bridge14, guard68, integration33/audit35, other identity/purpose tests not rerun",
+    "full npm test P02 bridge dependencies not materialized",
+    "default integration",
+    "real document handoff",
+    "independent receipt authenticity/replay",
+    "external independent reproduction",
+    "operational rollback",
+    "CT046 full source/G1~9 attack suite"
+  ],
+  "historical_local_reports_not_counted": [
+    "2026-12-12 registry unavailable 1/10 to 10/10,41/41",
+    "2026-12-14 47/47;0/3 to50/50 and 2/7 to7/7",
+    "2026-12-15 7/7,54/54,49/49 hashes",
+    "2026-12-16 8/8,60/61 to61/61",
+    "2026-12-17 47/47,7/7"
+  ],
+  "notes": [
+    "Probe 20/20 is expected boundary behavior, not successful row isolation for LD deep row. Probes script exits 0 even if expectation failed; counts 26/30 control interpretation.",
+    "Historical hosted CI logs not counted as fresh executions. Same local environment is not independent R2.",
+    "VLS retest 3/8→8/8: same six input cases plus two further assertions; separate 47 regression. No additive success count."
+  ]
+}

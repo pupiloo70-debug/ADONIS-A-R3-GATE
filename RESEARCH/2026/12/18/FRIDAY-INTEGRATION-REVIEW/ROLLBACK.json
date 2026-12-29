@@ -1,0 +1,70 @@
+{
+  "disposable_copy": true,
+  "patch_sha256": "060e9d7c25ccc9c7b5cca130afa40fc6f513dccd1eab4970f5ec47200a4d8076",
+  "before": {
+    "issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+    "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+    "litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+    "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+    "caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+    "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+    "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d"
+  },
+  "candidate": {
+    "issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+    "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+    "litigation-support.mjs": "3d7aa9c34aa32283358522ccd681bf1d3214d42416aa89c16fbf7cfbd6d6d560",
+    "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+    "caselaw-validator.mjs": "766cb59ed0a9c62aae215f203fd43279cbe901c22b6819db436fcefcb0e3409c",
+    "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+    "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d"
+  },
+  "events": [
+    {
+      "command": [
+        "patch",
+        "-p1",
+        "--batch",
+        "-i",
+        "/mnt/data/Adonis_20261218/patches/vls-review-isolation.patch"
+      ],
+      "exit": 0,
+      "sha256_stdout": "2c819e2e4852a5bbd5d873b387902bd4389138b9df93249549cbee8ea5577301",
+      "sha256_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "snapshot": {
+        "issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+        "litigation-support.mjs": "3d7aa9c34aa32283358522ccd681bf1d3214d42416aa89c16fbf7cfbd6d6d560",
+        "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "caselaw-validator.mjs": "766cb59ed0a9c62aae215f203fd43279cbe901c22b6819db436fcefcb0e3409c",
+        "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d"
+      }
+    },
+    {
+      "command": [
+        "patch",
+        "-R",
+        "-p1",
+        "--batch",
+        "-i",
+        "/mnt/data/Adonis_20261218/patches/vls-review-isolation.patch"
+      ],
+      "exit": 0,
+      "sha256_stdout": "2c819e2e4852a5bbd5d873b387902bd4389138b9df93249549cbee8ea5577301",
+      "sha256_stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "snapshot": {
+        "issue-isolation.test.mjs": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+        "validator.test.mjs": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+        "litigation-support.mjs": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+        "registry-isolation.test.mjs": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+        "caselaw-validator.mjs": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+        "litigation-support.test.mjs": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+        "fixture.mjs": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d"
+      }
+    }
+  ],
+  "result": "LOCAL_RESTORE_VERIFIED",
+  "operational_rollback": "ROLLBACK_UNVERIFIED",
+  "originals_unchanged": true
+}

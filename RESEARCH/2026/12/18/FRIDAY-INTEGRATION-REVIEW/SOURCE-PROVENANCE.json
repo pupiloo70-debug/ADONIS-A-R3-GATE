@@ -1,0 +1,731 @@
+{
+  "main": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+  "method": "public Git blob ids from current tree and fetch_file; verified local bytes; SHA-1 blob distinct from SHA-256",
+  "files": [
+    {
+      "local": "previous/recovered/original/src/agents.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/agents.mjs",
+      "git_blob_expected": "328b3e6f1916b2780fff9a1aa17327be8c1234f8",
+      "git_blob_actual": "328b3e6f1916b2780fff9a1aa17327be8c1234f8",
+      "sha256": "83b491ef1f3697724d2a0d70d3d24e3345790641eed9a031ecc0162b0d531a8e",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/src/cli.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/cli.mjs",
+      "git_blob_expected": "9ae64f4569db92453395b8085882cd0ccd83c279",
+      "git_blob_actual": "9ae64f4569db92453395b8085882cd0ccd83c279",
+      "sha256": "bf7d9418ebe0c1c3e4dd445af11a81f7aa907fbc7887cbce53614b64fe5c074b",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/src/engine.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/engine.mjs",
+      "git_blob_expected": "43ad65aa1227fef66fd6e3ed7a939e32c7e0d089",
+      "git_blob_actual": "43ad65aa1227fef66fd6e3ed7a939e32c7e0d089",
+      "sha256": "520a39ea8cd899efcd83a91037ec625386c7e4bf1ed7f2de223a530a14842430",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/src/project.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/project.mjs",
+      "git_blob_expected": "8e19946db317736679c270384937fce77dae9335",
+      "git_blob_actual": "8e19946db317736679c270384937fce77dae9335",
+      "sha256": "32d1dbc44eff4e94fbf4a7de2e7878b55aeb789fedce32645f01d611e2acf0c0",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/src/test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/test.mjs",
+      "git_blob_expected": "1c9fbaf0bc24cf2718405cb1a82e082493aee9bc",
+      "git_blob_actual": "1c9fbaf0bc24cf2718405cb1a82e082493aee9bc",
+      "sha256": "fc7c2968043c4f55e9e5f272948d19df1fab784dee2de8958da6f741fa40ab23",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/src/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/tests/project.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "tests/project.test.mjs",
+      "git_blob_expected": "de6c4d910931ad27f78ba7861651a0b5993ab0d2",
+      "git_blob_actual": "de6c4d910931ad27f78ba7861651a0b5993ab0d2",
+      "sha256": "6a64a6437397906256bb00e37c4a2fd40b92c1fce3e25b3f7af424f357736ecf",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/tests/p02-input-boundary.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "tests/p02-input-boundary.test.mjs",
+      "git_blob_expected": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "git_blob_actual": "e5c1632d93663f6773e0d91a0d31ff7f4dd7cd05",
+      "sha256": "1eb5af098ab3ced98d4a98c52797b28e7ad4b86f1cbbe6d0c8f174e44b48a99f",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/examples/synthetic-project.json",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "examples/synthetic-project.json",
+      "git_blob_expected": "78e995025a254a42ee166f577762559f4fd07988",
+      "git_blob_actual": "78e995025a254a42ee166f577762559f4fd07988",
+      "sha256": "eef71af06b3923356413439dfbd7a33ce2fa3cfef31d990aedb772ad2341d5fd",
+      "match": true
+    },
+    {
+      "local": "previous/ci/adonis-research-regression.yml",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": ".github/workflows/adonis-research-regression.yml",
+      "git_blob_expected": "21156bae48136703108d060b9ccf6b438f20ce10",
+      "git_blob_actual": "21156bae48136703108d060b9ccf6b438f20ce10",
+      "sha256": "f2388ec4a8507f692bb2649b5e0fdeaaa1627e08a5a3066f5cca6be362a6725c",
+      "match": true
+    },
+    {
+      "local": "previous/ci/package.json",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "package.json",
+      "git_blob_expected": "88d3fae689269e3ad1d53a97c3d1dd85b254a7f7",
+      "git_blob_actual": "88d3fae689269e3ad1d53a97c3d1dd85b254a7f7",
+      "sha256": "172662862a22cd7877b972bd0d8fd6bde89330bddd3c69a2716ae6b0080f5abf",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/rti/recursive_policy.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/original/rti/recursive_policy.py",
+      "git_blob_expected": "60d26e14e73c367efd37f928b21a6e81080727ae",
+      "git_blob_actual": "60d26e14e73c367efd37f928b21a6e81080727ae",
+      "sha256": "521fbb84a01dbd9a646eeb345a34a9c8144e834df9759c3d8981b2da92ddee63",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/rti/test_cutoff.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/original/rti/test_cutoff.py",
+      "git_blob_expected": "40c94ed08add9388c2854db298b5900dcafae077",
+      "git_blob_actual": "40c94ed08add9388c2854db298b5900dcafae077",
+      "sha256": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/rti/test_invariants.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/original/rti/test_invariants.py",
+      "git_blob_expected": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "git_blob_actual": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "sha256": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/rti/test_recursive_policy.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/original/rti/test_recursive_policy.py",
+      "git_blob_expected": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "git_blob_actual": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "sha256": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/original/rti/probe_receipt.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/original/rti/probe_receipt.py",
+      "git_blob_expected": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "git_blob_actual": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "sha256": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/candidate/rti/recursive_policy.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/candidate/rti/recursive_policy.py",
+      "git_blob_expected": "ad95f806088613330d320dedf57d857cf74e0742",
+      "git_blob_actual": "ad95f806088613330d320dedf57d857cf74e0742",
+      "sha256": "84ff816dd38c98e53add146435f6b21cb536516225522dbdfdf6555fcbb83f94",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/candidate/rti/test_cutoff.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/candidate/rti/test_cutoff.py",
+      "git_blob_expected": "40c94ed08add9388c2854db298b5900dcafae077",
+      "git_blob_actual": "40c94ed08add9388c2854db298b5900dcafae077",
+      "sha256": "ba53bfae4dd4dd4492cbe718ece106e6c3191627e90bf181512b7c120f54eb94",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/candidate/rti/test_invariants.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/candidate/rti/test_invariants.py",
+      "git_blob_expected": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "git_blob_actual": "24f18bbadb66acebb0e0fd5480d0be2bdb41efe1",
+      "sha256": "4c2c7f540889b68bc615b4f15b132fd8d449e5e8b55c1db79d4257ad9567e34a",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/candidate/rti/test_recursive_policy.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/candidate/rti/test_recursive_policy.py",
+      "git_blob_expected": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "git_blob_actual": "9b48e31277cb9f7db1b5874be72eb267984c28a7",
+      "sha256": "533fe843118118b15b53bf273c9aca3f9f7a2673636c6b647b007ab2a7e0ec98",
+      "match": true
+    },
+    {
+      "local": "previous/recovered/candidate/rti/probe_receipt.py",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-04-friday-regression/candidate/rti/probe_receipt.py",
+      "git_blob_expected": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "git_blob_actual": "bc3455789a10b1571fa04b72728d6bb4d98c1f02",
+      "sha256": "b315ddc99df188ff603a7fbb8e13c4e7978901369f5182760fa6ce976116de78",
+      "match": true
+    },
+    {
+      "local": "archived/cag/baseline/src/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/src/controller-accountability-gate.mjs",
+      "git_blob_expected": "b7856d13ac2c119a29ce8e62389bb0260af9c5bd",
+      "git_blob_actual": "b7856d13ac2c119a29ce8e62389bb0260af9c5bd",
+      "sha256": "76e5f577c3772cb6b41b97ca353accb4c448a855cc11460f276d6edcffb45a2d",
+      "match": true
+    },
+    {
+      "local": "archived/cag/baseline/src/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "archived/cag/baseline/tests/controller-accountability-gate.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/tests/controller-accountability-gate.test.mjs",
+      "git_blob_expected": "a226d7fea10ef20fc3ed9e89ce3ff8da13c4cf01",
+      "git_blob_actual": "a226d7fea10ef20fc3ed9e89ce3ff8da13c4cf01",
+      "sha256": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+      "match": true
+    },
+    {
+      "local": "archived/cag/baseline/tests/gap-contract.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/tests/gap-contract.test.mjs",
+      "git_blob_expected": "d1d80e0b2b433c7b2ac0cc82df55b2539a20c397",
+      "git_blob_actual": "d1d80e0b2b433c7b2ac0cc82df55b2539a20c397",
+      "sha256": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+      "match": true
+    },
+    {
+      "local": "archived/cag/baseline/tests/p02-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/tests/p02-isolation.test.mjs",
+      "git_blob_expected": "597b4ee972d590e59a1bd2a0548ecc7632a8effe",
+      "git_blob_actual": "597b4ee972d590e59a1bd2a0548ecc7632a8effe",
+      "sha256": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95",
+      "match": true
+    },
+    {
+      "local": "archived/cag/candidate/src/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/src/controller-accountability-gate.mjs",
+      "git_blob_expected": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "git_blob_actual": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "sha256": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+      "match": true
+    },
+    {
+      "local": "archived/cag/candidate/src/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "archived/cag/candidate/tests/controller-accountability-gate.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/tests/controller-accountability-gate.test.mjs",
+      "git_blob_expected": "a226d7fea10ef20fc3ed9e89ce3ff8da13c4cf01",
+      "git_blob_actual": "a226d7fea10ef20fc3ed9e89ce3ff8da13c4cf01",
+      "sha256": "7b6110460d86fcd6499151f0773b5790c0f69346c1dfc93055d88462acfab1c9",
+      "match": true
+    },
+    {
+      "local": "archived/cag/candidate/tests/gap-contract.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/tests/gap-contract.test.mjs",
+      "git_blob_expected": "d1d80e0b2b433c7b2ac0cc82df55b2539a20c397",
+      "git_blob_actual": "d1d80e0b2b433c7b2ac0cc82df55b2539a20c397",
+      "sha256": "5be871f09062d628a83f638a07c20e9f3111c226d2504c4f50962a735cb42f41",
+      "match": true
+    },
+    {
+      "local": "archived/cag/candidate/tests/p02-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/tests/p02-isolation.test.mjs",
+      "git_blob_expected": "597b4ee972d590e59a1bd2a0548ecc7632a8effe",
+      "git_blob_actual": "597b4ee972d590e59a1bd2a0548ecc7632a8effe",
+      "sha256": "88a2135b696871486291531f00e25657c31c56e155f957baa094a925475edc95",
+      "match": true
+    },
+    {
+      "local": "archived/cag/EXECUTION-MANIFEST.json",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/EXECUTION-MANIFEST.json",
+      "git_blob_expected": "2a74a69691e26f257bec5840c80b3684c9f64aa3",
+      "git_blob_actual": "2a74a69691e26f257bec5840c80b3684c9f64aa3",
+      "sha256": "4c4d43a156429ee308b9f34acecfaf120065ff6bdc5778bd41ad03532375d5ac",
+      "match": true
+    },
+    {
+      "local": "archived/cag/predecessor/EXECUTION-MANIFEST.json",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/predecessor/EXECUTION-MANIFEST.json",
+      "git_blob_expected": "bff47780b2564532c502144867bea0cccd034f7e",
+      "git_blob_actual": "bff47780b2564532c502144867bea0cccd034f7e",
+      "sha256": "52b4d807662a8fd79b8dd24bcf1345f4df6503936522035595a1659fae8f1cae",
+      "match": true
+    },
+    {
+      "local": "source/root/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/controller-accountability-gate.mjs",
+      "git_blob_expected": "fc72e7764fbb8f8d98645e99e886a59cb90951fb",
+      "git_blob_actual": "fc72e7764fbb8f8d98645e99e886a59cb90951fb",
+      "sha256": "27bf729c10eb2ee7f9baf967b1202363032d22c1fb7742c10fae881e5b1da65f",
+      "match": true
+    },
+    {
+      "local": "source/root/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "source/baseline/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/baseline/src/controller-accountability-gate.mjs",
+      "git_blob_expected": "b7856d13ac2c119a29ce8e62389bb0260af9c5bd",
+      "git_blob_actual": "b7856d13ac2c119a29ce8e62389bb0260af9c5bd",
+      "sha256": "76e5f577c3772cb6b41b97ca353accb4c448a855cc11460f276d6edcffb45a2d",
+      "match": true
+    },
+    {
+      "local": "source/baseline/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "source/candidate/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/src/controller-accountability-gate.mjs",
+      "git_blob_expected": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "git_blob_actual": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "sha256": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+      "match": true
+    },
+    {
+      "local": "source/candidate/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "src/p02-input-boundary.mjs",
+      "git_blob_expected": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "git_blob_actual": "c738dae941fc8d187f825852c65247f9098c51d4",
+      "sha256": "eb3747ce474b3f9720d6fbb45d133257c55167ad3267bbc91619b9ac5143e7b2",
+      "match": true
+    },
+    {
+      "local": "source/ld/controller-accountability-gate.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-11-cag-p02/candidate/src/controller-accountability-gate.mjs",
+      "git_blob_expected": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "git_blob_actual": "7d53c027adc16242590b1240a6fb4e2929a7787d",
+      "sha256": "c3f847ec08d5bbe9d99e39050b2ba12635515f14ce2a6104e5515bbec8db6cda",
+      "match": true
+    },
+    {
+      "local": "source/ld/p02-input-boundary.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/2026-12-02-p02-ld-local-research/candidate/src/p02-input-boundary.mjs",
+      "git_blob_expected": "d6e971ef51445f9d4e90c5f51dfab550e8309ee5",
+      "git_blob_actual": "d6e971ef51445f9d4e90c5f51dfab550e8309ee5",
+      "sha256": "c4b27c5a550d99a6671192b85b7b28a65d6bf19504c838095576b752f218f18d",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/litigation-support.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/litigation-support.mjs",
+      "git_blob_expected": "a5362b25eca251188d72d66eaca3a35431bc5464",
+      "git_blob_actual": "a5362b25eca251188d72d66eaca3a35431bc5464",
+      "sha256": "438553cea7561499c13130569d3d2bb45bece4cc3477c5bd6903190dab4a2216",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/caselaw-validator.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/caselaw-validator.mjs",
+      "git_blob_expected": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "git_blob_actual": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "sha256": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/fixture.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/fixture.mjs",
+      "git_blob_expected": "de224d65947c412affe645f9359d83855380563c",
+      "git_blob_actual": "de224d65947c412affe645f9359d83855380563c",
+      "sha256": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/issue-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/issue-isolation.test.mjs",
+      "git_blob_expected": "1050b2fe83d4b2caff6fe1644e7b6ca4696c6b10",
+      "git_blob_actual": "1050b2fe83d4b2caff6fe1644e7b6ca4696c6b10",
+      "sha256": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/litigation-support.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/litigation-support.test.mjs",
+      "git_blob_expected": "ac703fea35ea7b5b810d9f9a790ec2ce7e4a8ff3",
+      "git_blob_actual": "ac703fea35ea7b5b810d9f9a790ec2ce7e4a8ff3",
+      "sha256": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/registry-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/registry-isolation.test.mjs",
+      "git_blob_expected": "d1a6e50ce5a600479d6a0af9132033b0bd5ef2b0",
+      "git_blob_actual": "d1a6e50ce5a600479d6a0af9132033b0bd5ef2b0",
+      "sha256": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/original/validator.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/original/validator.test.mjs",
+      "git_blob_expected": "8a686860fdae519743d2c3d62345521449ce21ff",
+      "git_blob_actual": "8a686860fdae519743d2c3d62345521449ce21ff",
+      "sha256": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/litigation-support.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/litigation-support.mjs",
+      "git_blob_expected": "525ebc43c156a188a3183533eaf946742d8a27d7",
+      "git_blob_actual": "525ebc43c156a188a3183533eaf946742d8a27d7",
+      "sha256": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/caselaw-validator.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/caselaw-validator.mjs",
+      "git_blob_expected": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "git_blob_actual": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "sha256": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/fixture.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/fixture.mjs",
+      "git_blob_expected": "de224d65947c412affe645f9359d83855380563c",
+      "git_blob_actual": "de224d65947c412affe645f9359d83855380563c",
+      "sha256": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/issue-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/issue-isolation.test.mjs",
+      "git_blob_expected": "1050b2fe83d4b2caff6fe1644e7b6ca4696c6b10",
+      "git_blob_actual": "1050b2fe83d4b2caff6fe1644e7b6ca4696c6b10",
+      "sha256": "e6e4d44103cf821b566006625838fc0996a174235452b750d8725a87517f6074",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/litigation-support.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/litigation-support.test.mjs",
+      "git_blob_expected": "ac703fea35ea7b5b810d9f9a790ec2ce7e4a8ff3",
+      "git_blob_actual": "ac703fea35ea7b5b810d9f9a790ec2ce7e4a8ff3",
+      "sha256": "a1678b9661b3eb185ff2fdf3990a4b67a0b253b0964c4993348c106d49f2d6cd",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/registry-isolation.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/registry-isolation.test.mjs",
+      "git_blob_expected": "d1a6e50ce5a600479d6a0af9132033b0bd5ef2b0",
+      "git_blob_actual": "d1a6e50ce5a600479d6a0af9132033b0bd5ef2b0",
+      "sha256": "bcc0f2d87a66334d5e50b5a350d66c9cf9eba0bee12f0896efff8b2ccb0796d0",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/candidate/validator.test.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/validator.test.mjs",
+      "git_blob_expected": "8a686860fdae519743d2c3d62345521449ce21ff",
+      "git_blob_actual": "8a686860fdae519743d2c3d62345521449ce21ff",
+      "sha256": "20e142f1a6277dcb1c5726807f9d7299fe0642409b3010160d08979ee19be6c6",
+      "match": true
+    },
+    {
+      "local": "archived/vls/VLS-P02-20261213/EXECUTION-MANIFEST.json",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/EXECUTION-MANIFEST.json",
+      "git_blob_expected": "d9f146788175f3c9b0ddf79e13cfda6565c93538",
+      "git_blob_actual": "d9f146788175f3c9b0ddf79e13cfda6565c93538",
+      "sha256": "08deb9d103170e4aeeb7e178a39f95a25c6690acaa485b69ada43e2d941e7358",
+      "match": true
+    },
+    {
+      "local": "source/vls/litigation-support.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/litigation-support.mjs",
+      "git_blob_expected": "525ebc43c156a188a3183533eaf946742d8a27d7",
+      "git_blob_actual": "525ebc43c156a188a3183533eaf946742d8a27d7",
+      "sha256": "f5eb54cdd31628442e156ce152baa3efb92dd491e7ba2f7226daefe344d088d5",
+      "match": true
+    },
+    {
+      "local": "source/vls/caselaw-validator.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/caselaw-validator.mjs",
+      "git_blob_expected": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "git_blob_actual": "6a866dd4667eeded532a83a1933a91c5c28f00fd",
+      "sha256": "71cb9b69d5db7b1789e48b7ca9d197e16e4795e67cb1ef11c40a2fb012dffc9c",
+      "match": true
+    },
+    {
+      "local": "source/vls/fixture.mjs",
+      "repo": "adonis-vos",
+      "ref": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+      "path": "research/0.3-integration-candidate/2026-12-13-vls-p02/candidate/fixture.mjs",
+      "git_blob_expected": "de224d65947c412affe645f9359d83855380563c",
+      "git_blob_actual": "de224d65947c412affe645f9359d83855380563c",
+      "sha256": "54289d9a70346ee1dbe40c01c435a0130c8c350c15073f12433b0ce204009a0d",
+      "match": true
+    },
+    {
+      "local": "archived/cw/ADDENDUM-DESIGN-RECEIPT.json",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/ADDENDUM-DESIGN-RECEIPT.json",
+      "git_blob_expected": "df3c96f260e359f03620e01eef7d0d7ee345e09c",
+      "git_blob_actual": "df3c96f260e359f03620e01eef7d0d7ee345e09c",
+      "sha256": "09f612fa8e1c0282f22b09313a6a79c8775c8e4519251f7d5783ffc480a9c2f0",
+      "match": true
+    },
+    {
+      "local": "archived/cw/ADDENDUM-REV-A-KO.md",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/ADDENDUM-REV-A-KO.md",
+      "git_blob_expected": "18ca36af1e52336ed7b363e8c286f9bb0184e2e9",
+      "git_blob_actual": "18ca36af1e52336ed7b363e8c286f9bb0184e2e9",
+      "sha256": "8e31853ae25b943ed78d5ac14ecd5a7039a03a1984b590145bd07ef6e7cfbcfa",
+      "match": true
+    },
+    {
+      "local": "archived/cw/DESIGN-RECEIPT.json",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/DESIGN-RECEIPT.json",
+      "git_blob_expected": "b453f34e0d1f61b78a355d450621dfd5b3c7c46d",
+      "git_blob_actual": "b453f34e0d1f61b78a355d450621dfd5b3c7c46d",
+      "sha256": "e324d3674df90b1a298c87f83ec29d00dc1705945678b9733feb143540576491",
+      "match": true
+    },
+    {
+      "local": "archived/cw/README-KO.md",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/README-KO.md",
+      "git_blob_expected": "2faf0fdf0c80be1c65c67e05116e24da194e1774",
+      "git_blob_actual": "2faf0fdf0c80be1c65c67e05116e24da194e1774",
+      "sha256": "dc5b9c27c2b697ddf94abb5f39a178e03bf391a19de1925e821d0165d70c8c08",
+      "match": true
+    },
+    {
+      "local": "archived/cw/RESEARCH-ADDENDUM-REV-A.json",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-ADDENDUM-REV-A.json",
+      "git_blob_expected": "e21377797443e5b6eb28aa52744fd830c3221329",
+      "git_blob_actual": "e21377797443e5b6eb28aa52744fd830c3221329",
+      "sha256": "13b172c6b7df37a4df427b7f01672c6f7022c42f0a88bb549cbd5e23df780b04",
+      "match": true
+    },
+    {
+      "local": "archived/cw/RESEARCH-SPEC.json",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-SPEC.json",
+      "git_blob_expected": "9b60aaf44bda4475116c8ba41ab92814cc6d0a55",
+      "git_blob_actual": "9b60aaf44bda4475116c8ba41ab92814cc6d0a55",
+      "sha256": "562ce17d6c7e1695cb63b2cc3d8df983b4196deb46644af117e472f9faefda4e",
+      "match": true
+    },
+    {
+      "local": "archived/cw/SHA256SUMS",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/SHA256SUMS",
+      "git_blob_expected": "ae232e5937c4931dc748cee75e25289a39d1345a",
+      "git_blob_actual": "ae232e5937c4931dc748cee75e25289a39d1345a",
+      "sha256": "1c7e380a0dd901e067f8773d0235297bce143b70fd6a0da79cd4516633fdf864",
+      "match": true
+    },
+    {
+      "local": "archived/cw/SHA256SUMS-REV-A",
+      "repo": "ADONIS-A-R3-GATE",
+      "ref": "adcdc065279b799c578b907312a47b6582367444",
+      "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/SHA256SUMS-REV-A",
+      "git_blob_expected": "26b6e79a2b466a60ad8f21763d071bea1cb39a6f",
+      "git_blob_actual": "26b6e79a2b466a60ad8f21763d071bea1cb39a6f",
+      "sha256": "4d45462eec7a1c5194ced0dad0fed9889931359178357edf225b877b6a15c9c2",
+      "match": true
+    }
+  ],
+  "current_public_checks": {
+    "main": "50853e15f13718c584b5b5bf82757bce27f29fd3",
+    "A_R3_main": "adcdc065279b799c578b907312a47b6582367444",
+    "SGP_DESIGN_main": "69a50a983c9f8a0eac26c702ed5f09a535dd3892",
+    "previous_week_compare": {
+      "base": "672629dd05df7e888398d11adf1f5c24b1cead68",
+      "ahead": 22,
+      "scope": "candidate folders; root workflow/package/source unchanged in returned diff"
+    },
+    "registration_compare": {
+      "base": "777ab4e191f9d33a78f1cb33fc457d1edaabc169",
+      "ahead": 8,
+      "added_files": 30,
+      "scope": "candidate folders only"
+    },
+    "nov7_compare": {
+      "base": "42122a759b1bdf9d9c4d692988ea7320cd983a72",
+      "ahead": 170,
+      "files_returned": 300,
+      "complete": false
+    },
+    "hosted_CI": {
+      "last_run": 45726358200,
+      "job": 139597112571,
+      "head": "52b4791a95eb81060abd41780bf456dbddc47352",
+      "url": "https://github.com/pupiloo70-debug/adonis-vos/actions/runs/45726358200",
+      "date": "2026-11-26",
+      "fresh_main_runs_found": 0,
+      "TAP_executions": 78,
+      "unique_TAP": 51,
+      "duplicates": 27,
+      "failed": 0,
+      "python": false,
+      "log_retrieved_this_run": true,
+      "archived_CI_is_official_zip": false
+    },
+    "workflow_blob": "21156bae48136703108d060b9ccf6b438f20ce10",
+    "package_blob": "88d3fae689269e3ad1d53a97c3d1dd85b254a7f7",
+    "homepage_handoff": "ACCESS_FAILED",
+    "checkout": "DNS_FAILED",
+    "Astra_exact_access_and_no_credit_cost": "UNCONFIRMED_NOT_USED",
+    "independent_R2": false
+  },
+  "lineage_recheck": {
+    "VLS_to_CAG": {
+      "sha256": "4c4d43a156429ee308b9f34acecfaf120065ff6bdc5778bd41ad03532375d5ac",
+      "same_previously_reported_link": true
+    },
+    "CAG_to_preserved_P05": {
+      "sha256": "52b4d807662a8fd79b8dd24bcf1345f4df6503936522035595a1659fae8f1cae",
+      "same_previously_reported_link": true
+    },
+    "VLS_local_previous_manifest_sha256": null,
+    "complete_chain_verified": false
+  }
+}

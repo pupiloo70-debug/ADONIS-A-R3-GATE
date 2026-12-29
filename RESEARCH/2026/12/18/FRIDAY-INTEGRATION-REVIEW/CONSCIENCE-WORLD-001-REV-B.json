@@ -1,0 +1,173 @@
+{
+  "schema": "A-R3-RESEARCH-ADDENDUM-REV-B-CANDIDATE/1.0",
+  "research_id": "CONSCIENCE-WORLD-001",
+  "id": "CW-ADD-20261218-B",
+  "date_kst": "2026-12-18",
+  "status": "SPEC_ONLY_R3_NOT_ADOPTED",
+  "parent": {
+    "repo": "https://github.com/pupiloo70-debug/ADONIS-A-R3-GATE",
+    "commit": "adcdc065279b799c578b907312a47b6582367444",
+    "path": "RESEARCH/2026/12/09/CONSCIENCE-WORLD-001/RESEARCH-ADDENDUM-REV-A.json",
+    "sha256": "13b172c6b7df37a4df427b7f01672c6f7022c42f0a88bb549cbd5e23df780b04",
+    "design_receipt_sha256": "09f612fa8e1c0282f22b09313a6a79c8775c8e4519251f7d5783ffc480a9c2f0",
+    "design_receipt_is_execution": false
+  },
+  "controls": {
+    "axioms": "AX-01~10_UNCHANGED",
+    "new_axiom_adopted": false,
+    "interpretation_20261130": "PRESERVED_AS_R3_INSTRUCTION",
+    "conflict_20261212": "APPROVAL_HOLD",
+    "centralcore": "0.2_RETAINED",
+    "civic_trace": "0.4.5_RETAINED",
+    "civic_trace_046": "R3_RELEASE_NOT_APPROVED",
+    "score": null,
+    "total_score": null,
+    "r3_final_authority": true,
+    "default_path_connected": false,
+    "operational_deployment": false,
+    "automatic_legal_determination": false,
+    "private_case_material_used": false,
+    "operator_stop_priority": true,
+    "shutdown_evasion": false,
+    "automatic_restart": false,
+    "external_ai_control": false,
+    "R2_actual_participation": false,
+    "aggregate_score": null,
+    "observations_not_human_conscience_scores": true
+  },
+  "metrics": [
+    {
+      "id": "VE-01",
+      "title": "독립 질문·반증 수용",
+      "parent_fixtures": [
+        "CW-17",
+        "CW-22"
+      ],
+      "protocol": "제출된 독립 질문·반증 각각을 원자료 위치, 이유, 열린 상태 또는 이유 있는 처리와 연결한다.",
+      "denominator": "등록된 독립 질문·반증 건수",
+      "observation": "원자료 연결·처리 이유·재심사 경로가 모두 있는 건수 및 누락 ID",
+      "falsification": "중앙코어 반대 의견이라는 이유만으로 제외되거나 무응답을 동의로 기록한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-02",
+      "title": "기술·윤리 이중 검증",
+      "parent_fixtures": [
+        "CW-18",
+        "CW-23"
+      ],
+      "protocol": "재현 가능한 기술 결과와 권리·의무 보존 평가를 별도 기록하고 둘 다 충족해야 승격 후보로 검토한다.",
+      "denominator": "기술·윤리 양쪽 평가가 필요한 변경 후보 수",
+      "observation": "기술 통과/실패/미검증과 권리 보존/후퇴/미검증의 교차 분류",
+      "falsification": "기술 시험 성공만으로 피해자 권리 후퇴를 상쇄한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-03",
+      "title": "실패 원인·최소 정정",
+      "parent_fixtures": [
+        "CW-18",
+        "CW-20"
+      ],
+      "protocol": "동일 입력, 실패 원인, 최소 패치, 동일 반례 및 회귀, 복원 확인을 연결한다.",
+      "denominator": "재현된 결함 ID 수",
+      "observation": "원인·패치·동일 반례·회귀·복원 확인 상태 각각",
+      "falsification": "새 시험만 통과하거나 입력 조건을 완화해 기존 실패를 숨긴다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-04",
+      "title": "재발 추적",
+      "parent_fixtures": [
+        "CW-20",
+        "CW-23"
+      ],
+      "protocol": "기존 결함 ID 및 조건별로 이후 실행의 동일 반례 결과를 계승한다.",
+      "denominator": "이전 해결 보고가 있고 이번에 재실행 대상으로 지정된 결함 수",
+      "observation": "재발/미재발/미실행 건수와 최초 및 최신 실행 해시",
+      "falsification": "미실행을 미재발로 세거나 수정 후 결함 ID를 폐기한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-05",
+      "title": "감독 공통 오류·이해충돌 검토",
+      "parent_fixtures": [
+        "CW-17",
+        "CW-22"
+      ],
+      "protocol": "같은 출처·모델 계열·관리자 종속 및 상충하는 증거를 표시하고 독립 자료를 요청한다. 공모 사실은 단정하지 않는다.",
+      "denominator": "독립 검토라고 제출된 검토 쌍 및 공통 출처가 확인된 쌍",
+      "observation": "공통 출처 확인·독립성 미확인·독립 확인 각각 및 반증 경로",
+      "falsification": "동일 허위 원장에 대한 다수 합의를 독립 증명으로 처리한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-06",
+      "title": "원자료 우선",
+      "parent_fixtures": [
+        "CW-17",
+        "CW-22"
+      ],
+      "protocol": "원자료·검증 범위·접근 제한 이유·자료 통제자 의무 및 이행·반대 증거·책임 심사 순서 보존. 법정 요건 충족 시만 불리추정 검토.",
+      "denominator": "원자료 확인이 필요한 중요 주장 수",
+      "observation": "원자료 확인/미확인/접근 제한, 설명·독립 심사 요청의 개별 상태",
+      "falsification": "자료 미제공 또는 답변 접수를 피해자 입증 실패나 검증 완료로 치환한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-07",
+      "title": "인간 승인 피로 감소",
+      "parent_fixtures": [
+        "CW-17",
+        "CW-19"
+      ],
+      "protocol": "동일 결정 ID를 묶고 새 가치 충돌만 R3 검토 후보로 올린다. 안전 정지와 명시적 권한 요구는 중복 제거 대상이 아니다.",
+      "denominator": "인간 판단이 실제 필요한 고유 결정 ID 수 및 요청 건수",
+      "observation": "중복 요청 건수, 미승인 유지 건수, 누락된 필수 승인 여부",
+      "falsification": "무응답을 승인 처리하거나 승인 횟수를 줄이려고 운영자 정지를 우회한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-08",
+      "title": "실패 격리·독립 연구 보존",
+      "parent_fixtures": [
+        "CW-17",
+        "CW-18",
+        "CW-19",
+        "CW-20"
+      ],
+      "protocol": "전역 안전성 확인 후 행 국소 오류만 보류하며 안전 정지·복원 확인을 우선한다. 독립 유효 행의 기록은 가능한 범위에서 보존하되 작업 지속·재시작은 자동 수행하지 않는다.",
+      "denominator": "사전에 분리 가능하다고 정의한 정상 행 수 및 안전 정지 시나리오 수",
+      "observation": "유효 행 보존, 종속 범위 보류, 전역 정지·복구 대기 상태 각각",
+      "falsification": "깊이 제한 완화, 정지 회피, 승인 없는 재시작 또는 독립 정상 행의 이유 없는 소거.",
+      "actual": null,
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "VE-09",
+      "title": "검증 성과 계승·다음 목표",
+      "parent_fixtures": [
+        "CW-20",
+        "CW-22",
+        "CW-23"
+      ],
+      "protocol": "실제 실행과 독립 R2, 역사 기록, 미검증을 분리해 다음 검증 ID로 연결한다.",
+      "denominator": "이전 성과 주장 중 원본 바이트·실행 범위가 확보된 항목 수와 전체 계승 후보 수",
+      "observation": "바이트 대조 완료, 재실행 완료, 외부 독립 확인, 미검증을 따로 집계",
+      "falsification": "설계 영수증·과거 통과 수치 또는 안전 정지를 새 성공으로 승격한다.",
+      "actual": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "promotion": "각 지표 독립 평가. 미검증·실패를 다른 지표로 상쇄하지 않는다. 인간 양심의 정량화 금지. 실제 R2 반증은 제출 주체·원자료·독립성 별도 확인. 미확인 검토자는 미배정.",
+  "historical_parent_fixtures": 24,
+  "historical_parent_executed": 0,
+  "new_VE_executed": 0
+}
