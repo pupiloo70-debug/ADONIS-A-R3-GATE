@@ -1,0 +1,23 @@
+{
+  "record_type": "SPECIFICATION_PREPARATION_RECEIPT_NOT_EXECUTION",
+  "addendum_id": "CW-ADD-20261209-A",
+  "created_utc": "2026-12-09T02:58:41.460176+00:00",
+  "created_kst": "2026-12-09T11:58:41.460176+09:00",
+  "parent_zip_sha256": "c6a10916db4da00437acc9868b4e6fa01ba7aed599d7f613271ff610d778565d",
+  "previous_receipt_sha256": "e324d3674df90b1a298c87f83ec29d00dc1705945678b9733feb143540576491",
+  "original_files_sha256": {
+    "SHA256SUMS": "1c7e380a0dd901e067f8773d0235297bce143b70fd6a0da79cd4516633fdf864",
+    "RESEARCH-SPEC.json": "562ce17d6c7e1695cb63b2cc3d8df983b4196deb46644af117e472f9faefda4e",
+    "README-KO.md": "dc5b9c27c2b697ddf94abb5f39a178e03bf391a19de1925e821d0165d70c8c08",
+    "DESIGN-RECEIPT.json": "e324d3674df90b1a298c87f83ec29d00dc1705945678b9733feb143540576491"
+  },
+  "new_files": {
+    "RESEARCH-ADDENDUM-REV-A.json": "13b172c6b7df37a4df427b7f01672c6f7022c42f0a88bb549cbd5e23df780b04",
+    "ADDENDUM-REV-A-KO.md": "8e31853ae25b943ed78d5ac14ecd5a7039a03a1984b590145bd07ef6e7cfbcfa"
+  },
+  "tests_executed": 0,
+  "code_modified": false,
+  "prior_execution_reused": false,
+  "rollback": "NOT_REQUIRED",
+  "github_write": "NOT_ATTEMPTED_THIS_RUN"
+}
