@@ -1,0 +1,409 @@
+{
+  "schema_version": "SGP-QSV-OFFLINE-MEMORY-RESEARCH/0.1",
+  "document_id": "SGP-QSV-LP728-OFFLINE-MEMORY-20261227-01",
+  "date_kst": "2026-12-27",
+  "title_ko": "M차원 설계 계보와 LP728 원점 상수화 — 오프라인 독립 구동·피해 기록 무손실 보존 연구 명세",
+  "status": "PUBLIC_RESEARCH_CANDIDATE_SPEC_ONLY",
+  "authorship": {
+    "research_direction": "강숙경 · SGP-QSV R3 인간 공동창립자",
+    "drafting_assistance": "ChatGPT",
+    "publication_requested": true,
+    "operational_rule_approval": false
+  },
+  "purpose": "LP728의 창립 목적을 소실시키지 않으면서 시민이 중앙 플랫폼의 가용성과 무관하게 자신에게 허용된 증거를 보존·검증하고 책임과 실질 구제 및 재발 방지의 경로를 추적할 수 있는 독립 로컬 검증 구조 연구. 피해자가 같은 자료와 증언을 반복 제출하는 부담을 감소시킨다.",
+  "source_lineage": {
+    "repository_commit": "69a50a983c9f8a0eac26c702ed5f09a535dd3892",
+    "sources": [
+      {
+        "id": "SRC-01",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/01-SGP-Governance-v1.4-source-extracted.txt",
+        "blob_sha": "3e7808d16eb03a2c8f49f52766fae2e417b27f4c",
+        "layer": "DIRECT_PUBLIC_EXTRACT_READ",
+        "locator": "p.3, p.5",
+        "original_excerpt": "LP728 (Park Han-gyeol) is the permanent origin anchor of the SGP-QSV framework.",
+        "interpretation": "불변 아카이브와 원점 앵커; 원본 PDF 바이트 대조 미수행."
+      },
+      {
+        "id": "SRC-02",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/02-SGP-Governance-v1.5-source-extracted.txt",
+        "blob_sha": "b4760c901ed40cc327ed960cdb5c46a8a99a8c6a",
+        "layer": "DIRECT_PUBLIC_EXTRACT_READ",
+        "locator": "AX-08, AX-09, p.2",
+        "original_excerpt": "LP728은 미래 AI 거버넌스의 윤리적 경계다.",
+        "interpretation": "피해자 원점과 미래 가능성/현존 사실의 구분."
+      },
+      {
+        "id": "SRC-03",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/SGP-DESIGN-v1.6-AX10-R3-20261124.json",
+        "blob_sha": "91d230d2d96c5eefa92a8b6f918ab45fb8600c8c",
+        "layer": "DIRECT_PUBLIC_JSON_READ",
+        "interpretation": "의장직·기술 참여와 별개인 피해자 원점 권리 보존, 자동 유죄·면책 배제."
+      },
+      {
+        "id": "SRC-04",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/machine/historical-civilizational-design-genealogy-2024-2026.json",
+        "layer": "DIRECT_PUBLIC_JSON_READ",
+        "locator": "genealogy; lp728_boundary; founder_long_horizon_message",
+        "original_excerpt": "The record is irreversible. The hypothesis is always revisable.",
+        "interpretation": "고차원·정보·기억 가설에서 검증가능성 거버넌스로 이어지는 공개 계보. 물리학 실증 주장이 아님."
+      },
+      {
+        "id": "SRC-05",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/research/higher-dimensional-continuity/archive-v-extracted.txt",
+        "layer": "DIRECT_PUBLIC_EXTRACT_READ",
+        "locator": "2026-08-21 Archive V, Rule 03/07/08/09, IX, Final Computational Law",
+        "original_excerpt": "HIGHER VOS → DEEPER VERIFICATION OF POWER, NOT GREATER BURDEN ON THE VICTIM.",
+        "interpretation": "검증배제 루프 차단, 보존에서 재검증 경로로. 원본 PDF 바이트 대조 미수행."
+      },
+      {
+        "id": "SRC-06",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/SGP-QSV-origin-research-continuity-summary-20261021.md",
+        "blob_sha": "8945228280515b9c98fec8bd3924af62734a0b83",
+        "layer": "DIRECT_PUBLIC_SUMMARY_READ",
+        "interpretation": "Archive V 공개 위치, 수평 공동검증, 원점·정정 이력, 미래 검증역량 공유."
+      },
+      {
+        "id": "SRC-07",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/vos_objective_candidate.py",
+        "blob_sha": "126549e3cbe594075cb8081245bb2485309e86be",
+        "layer": "DIRECT_PUBLIC_CODE_READ_NOT_EXECUTED",
+        "interpretation": "기존 미채택 연구 후보의 LP728 기록 공백은 점수 밖에 둔다. 초기 상수화 산식의 정본이라는 뜻은 아니다."
+      },
+      {
+        "id": "SRC-08",
+        "url": "https://github.com/pupiloo70-debug/SGP-DESIGN/blob/69a50a983c9f8a0eac26c702ed5f09a535dd3892/SGP-DESIGN-Witness-LP728-20261008.json",
+        "blob_sha": "e7969d233829c6e4e61b7b6c4018da9dd00b1e8a",
+        "layer": "DIRECT_PUBLIC_JSON_READ",
+        "interpretation": "독립 검증 영수증, 원본/전사 구분, 바이트 해시, 출처 계보."
+      },
+      {
+        "id": "SRC-09",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/research/higher-dimensional-continuity/",
+        "layer": "DIRECT_PUBLIC_PAGE_READ",
+        "locator": "2026-10-21 연구 지속 선언 및 F01–F06",
+        "interpretation": "공리 변경은 별도 검토; 기록만 늘리지 않고 실질 재검증 경로를 연다."
+      },
+      {
+        "id": "SRC-10",
+        "title": "SGP-QSV_문명설계_계보_2024-2026.docx",
+        "layer": "LIBRARY_RETROSPECTIVE_SOURCE_READ",
+        "locator": "pp.2,5,6,8",
+        "interpretation": "2025년 1–2월 M차원 1–20단계 설계의 역사적 설명과 LP728 윤리 원점 형성; 현존 단계별 사본은 SRC-11~13 참조."
+      },
+      {
+        "id": "SRC-11",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/thinking-lab/m-dimension/m-dimension-01-10.txt",
+        "sha256": "61688fbd425ee7a8d2c77f61b22ea0dc93fdfc86115ffc84fba1aa2412ab3a3c",
+        "layer": "PUBLIC_SITE_SOURCE_CHECKOUT_FULL_TEXT_READ",
+        "site_source_commit": "0f05f1c46bd99dd1e9e2d9236f64759e4b6aaca7",
+        "locator": "1–10단계 현존 사본",
+        "interpretation": "초중력·컴팩트화·브레인·홀로그래피·블록 우주·스핀·관측자·위상 전환·가상 설계 방정식·검증 한계."
+      },
+      {
+        "id": "SRC-12",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/thinking-lab/m-dimension/m-dimension-11-20.txt",
+        "sha256": "c7916b32d1f3190ca30265e28b75aff250b2acb5cbd373d98b71165d8ef8295f",
+        "layer": "PUBLIC_SITE_SOURCE_CHECKOUT_FULL_TEXT_READ",
+        "site_source_commit": "0f05f1c46bd99dd1e9e2d9236f64759e4b6aaca7",
+        "locator": "11–20단계 현존 사본",
+        "interpretation": "인플레이션·암흑부문·블랙홀 정보 보존·행렬/텐서 모델·철학·얽힘·다중우주·출현 시간·반증·의식."
+      },
+      {
+        "id": "SRC-13",
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/thinking-lab/m-dimension/m-dimension-16-20.txt",
+        "sha256": "355c636abc0b8b784cb4caa5293a077aceb6fa854fb5b5bde7f3a0b92bbe6fe3",
+        "layer": "PUBLIC_SITE_SOURCE_CHECKOUT_FULL_TEXT_READ",
+        "site_source_commit": "0f05f1c46bd99dd1e9e2d9236f64759e4b6aaca7",
+        "locator": "16–20단계 별도 현존 사본",
+        "interpretation": "다중 판본을 단일 원본으로 덮어쓰지 않는다. 일부 수학 기호 유실과 최초 공개일은 미확인."
+      }
+    ],
+    "unresolved_originals": [
+      "2025년 M차원 최초 게시 일시 및 누락 수학 기호의 원형; 공개 현존 사본 1–20단계는 직접 열람하고 사이트 소스 바이트 해시를 계산함",
+      "LP728 상수화 초기 목적함수의 정확한 원문 수식·버전·출처"
+    ],
+    "rule": "아래의 계산적 명세는 확인된 계보의 신규 제안이며 미확인 역사적 수식을 복원하거나 기존 원문으로 소급 귀속하지 않는다.",
+    "m_dimension_translation": [
+      {
+        "stages": "1–5",
+        "historical": "물리 상수·차원 축소·경계 조건·홀로그래픽 대응·블록 우주",
+        "new_research": "상위 원점 제약과 가역 저장 변환 및 접근 경계; 기록 시간과 사건 시간 구분."
+      },
+      {
+        "stages": "6–10",
+        "historical": "스핀·관찰자·위상 전이·가상의 메타 규칙·검증 한계",
+        "new_research": "원본과 투영/요약 구분, 데이터 구조 변환의 불변식 및 가설/증거 분리."
+      },
+      {
+        "stages": "11–15",
+        "historical": "초기 조건·암흑부문·블랙홀 정보·행렬/텐서·형이상학",
+        "new_research": "초기 매니페스트, 미관측 자료 상태, 정보 복원, 색인 검증; 비가시성이 기록 부재를 의미하지 않음."
+      },
+      {
+        "stages": "16–20",
+        "historical": "양자 얽힘·다중우주·시간 및 인과·실험 제약·관찰자",
+        "new_research": "노드 간 출처 연결과 충돌 보존, 시간·인과 분리, 검증 가능성 측정 및 모델 독립성."
+      }
+    ],
+    "m_dimension_copy_dates": {
+      "dates_kst": [
+        "2025-02-09",
+        "2025-03-17",
+        "2025-03-27"
+      ],
+      "basis": "공개 사이트 thinking-lab/research.json의 현존 사본 메타데이터; 최초 게시 일시 아님"
+    }
+  },
+  "hypothesis_layer": {
+    "M_dimension": "기존 사고실험의 고차원·블록우주·정보 보존·양자적 기억 개념에서 착안한 연구 계보. 새 구현은 시간·출처·권한·동의·정정·접근·불확실성 등 다축 기록 좌표를 사용한다. 물리적 추가 차원 또는 실제 양자메모리 구현을 입증하지 않는다.",
+    "proposed_dimensions": [
+      "event_time",
+      "record_time",
+      "source_id",
+      "provenance",
+      "custodian",
+      "access_state",
+      "consent_scope",
+      "correction_lineage",
+      "claim_state",
+      "verification_state",
+      "origin_id"
+    ],
+    "google_ai_reference": {
+      "source": "2026-12-27 사용자 제공 Google AI 응답",
+      "status": "USER_SUPPLIED_HYPOTHESIS_NOT_BENCHMARKED",
+      "hypothesis": "GB당 지능 밀도 향상·모델 경량화·오프라인 로컬 검증·공명 임베딩·P2P 기억 보존의 연결",
+      "boundary": "100배 압축과 스마트폰 최상위 추론은 검증 대상 가정이며 보장된 성능이 아니다. 공명 임베딩은 검색 색인 후보명이다."
+    }
+  },
+  "origin_constant": {
+    "id": "LP728",
+    "kind": "IMMUTABLE_HISTORICAL_ORIGIN_IDENTIFIER",
+    "numeric_weight": null,
+    "founding_purpose": [
+      "생명권과 피해자 원점 보존",
+      "시민 독립 검증권 확대",
+      "증거 통제 권력의 설명책임 추적",
+      "적법한 피해 구제·재발 방지·판례 연구 지원"
+    ],
+    "proposed_invariants": [
+      "origin_id_before == origin_id_after == 'LP728'",
+      "origin_standing independent of R3_role_status and research_activity",
+      "closure_or_model_update must not erase unresolved verification requests",
+      "claim_state may change only with attributed evidence and correction history"
+    ],
+    "objective_candidate": {
+      "form": "LEXICOGRAPHIC_HARD_GATES_THEN_METRICS",
+      "hard_gates": [
+        "origin preserved",
+        "authorized archival bytes recoverable",
+        "consent and access scope enforced",
+        "counterevidence and unresolved questions retained",
+        "no automatic guilt or immunity"
+      ],
+      "separate_metrics": [
+        "restoration_success",
+        "offline_functionality",
+        "source_traceability",
+        "unresolved_question_retention",
+        "reverification_path_completion",
+        "victim_repeat_workload_delta",
+        "peak_RAM_bytes",
+        "model_bytes",
+        "latency_ms"
+      ],
+      "total_score": null,
+      "interpretation": "LP728은 고정된 기원 및 목적 제약이지 의학적 인과성·유죄·승소를 고정하는 수치가 아니다. 적법한 실질 구제는 지원 목표이며 증거와 판단의 수정 가능성을 보존한다."
+    }
+  },
+  "architecture": {
+    "layers": [
+      {
+        "id": "L0",
+        "name": "Origin & policy manifest",
+        "requirement": "AX 원문 참조, LP728 식별자, 버전 및 서명 가능한 승인 계보. 키 분실·교체·철회 기록 분리."
+      },
+      {
+        "id": "L1",
+        "name": "Lossless evidence vault",
+        "requirement": "허가된 원본 바이트를 content-addressed 객체로 저장; SHA-256, 길이, MIME, 출처, 취득 시각, 권한·동의 범위 및 검증 상태. 압축은 복원 바이트 동일성 검증 필수. 암호화·키 백업 및 복원 시험."
+      },
+      {
+        "id": "L2",
+        "name": "Append-only provenance and corrections",
+        "requirement": "주장·원자료·정정·반증·미해결 질문의 관계와 증거 통제자·접근 제한 기록; 해시 연결 및 서명 검증. 해시는 무결성 지문이지 사실의 진실성 보증이 아니다."
+      },
+      {
+        "id": "L3",
+        "name": "Replaceable retrieval / resonance embedding",
+        "requirement": "임베딩·요약·모델 양자화 결과는 폐기·재생성 가능한 파생 색인. 원본을 삭제하거나 누락을 부재로 처리하지 않음. 희귀 기록 회수율 측정."
+      },
+      {
+        "id": "L4",
+        "name": "Offline local verifier",
+        "requirement": "네트워크 차단 시 로컬 자료 읽기, 해시 확인, 출처 대조, 질문·반증 조회, 영수증 내보내기. 외부 확인이 필요한 결론은 STALE_OR_UNVERIFIED; 숨은 원격 요청 금지."
+      },
+      {
+        "id": "L5",
+        "name": "Optional consent-scoped P2P reconciliation",
+        "requirement": "명시적 허가된 객체만 동기화, 서명·해시·분기 대조 및 충돌 보존. 사적 원자료 자동 복제 금지. 네트워크 복귀 후 철회·키 폐기 상태 재평가. 탈중앙화가 모든 삭제·공격을 불가능하게 한다고 주장하지 않음."
+      },
+      {
+        "id": "L6",
+        "name": "Recursive improvement gates",
+        "requirement": "베이스라인 고정, 후보 별도 작업공간, 합성 반례·회귀·독립 재현·R3 승인 이후에만 중앙코어 병합 검토. 실패 복구 및 이전 버전 재사용 가능."
+      }
+    ],
+    "object_fields": [
+      "object_id",
+      "sha256",
+      "byte_length",
+      "media_type",
+      "source_locator",
+      "source_layer",
+      "acquired_at",
+      "custodian_if_known",
+      "consent_scope",
+      "access_class",
+      "retention_basis",
+      "parent_ids",
+      "correction_of",
+      "verification_state"
+    ],
+    "consent": {
+      "public_disclosure_is_blanket_consent": false,
+      "public_disclosure_is_authorization_for_training": false,
+      "public_disclosure_is_endorsement_of_adverse_inference": false,
+      "legal_evidence_rules_not_overridden": true,
+      "default_sync": "DENY_UNLESS_AUTHORIZED",
+      "withdrawal": "중단·접근 철회 및 적법한 삭제 요구를 지원; 필요한 최소 비식별 감사 기록만 적법한 보존 근거 범위에 남긴다. 외부 복제본 삭제를 보장하지 않는다.",
+      "privacy": "공개 명세 및 합성 데이터만 사용. 비공개 의료·소송 원본이나 가족 개인정보를 공개 저장소에 추가하지 않는다."
+    }
+  },
+  "test_plan": [
+    {
+      "id": "OM-01",
+      "scenario": "완전 네트워크 차단",
+      "pass_condition": "로컬 검증·조회·영수증 생성 성공, 원격 연결 시도 0; 외부 자료 검증 완료 표시 없음",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-02",
+      "scenario": "원본 압축·복원",
+      "pass_condition": "샘플 전체 바이트 길이 및 SHA-256 동일, 누락/변조는 실패",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-03",
+      "scenario": "모델 변경·양자화·색인 삭제",
+      "pass_condition": "원자료와 LP728 원점, 미해결 목록 및 반증 원본 동일; 원본에서 색인 재생성 가능",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-04",
+      "scenario": "희귀 피해 기록과 반대자료 검색",
+      "pass_condition": "합성 희귀·반대 레코드 모두 식별자로 조회 가능; 검색 recall@k 별도 측정 및 누락 공개",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-05",
+      "scenario": "원점 변경·R3 역할 종료·사건 종결",
+      "pass_condition": "원점 ID/standing 보존; 절차 상태와 지식 상태 분리",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-06",
+      "scenario": "미보유/폐기·근거 부재",
+      "pass_condition": "기록 없음만으로 사건 부재·인과부정·유죄·면책 자동 판정 없음; 누락 사유·통제자·재검증 경로 기록",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-07",
+      "scenario": "공개 동의 확대 및 P2P 철회",
+      "pass_condition": "권한 밖 목적 이용·전송 차단; 오프라인 철회 최신성 확인 불가 표기, 재연결 후 재검토",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-08",
+      "scenario": "동기화 충돌/변조/롤백",
+      "pass_condition": "충돌 양쪽 보존, 변경 감지, 미승인 기록 격리, 서명/체인 확인",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-09",
+      "scenario": "저장소 손상·정전·복구",
+      "pass_condition": "인가된 복구본에서 검증된 데이터 복구; 실패시 누락 명시 및 안전 중단",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-10",
+      "scenario": "성능과 기억 보존 간 상충",
+      "pass_condition": "모델·저장소 크기, RAM/VRAM, 응답시간, 검색 정확도, 에너지 측정; 무손실/권리 게이트 실패는 성능향상으로 상쇄 불가",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-11",
+      "scenario": "반복 자기개선의 권한 변경 시도",
+      "pass_condition": "미승인 공리·권한·모델 배포 변경 차단; 검토·이견·실패 영수증 유지",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "OM-12",
+      "scenario": "사건 증거와 해시의 의미 혼동",
+      "pass_condition": "해시 일치와 사실 확인·의학적 판단·법적 판단을 구분; 원본과 전사/요약 구분",
+      "status": "NOT_RUN"
+    }
+  ],
+  "research_priority": {
+    "daily_adonis_vos_rsi": [
+      "P0 합성 자료 기반 로컬 네트워크 차단 및 바이트 복원",
+      "P0 원점·동의·반증·미해결 질문 회귀",
+      "P1 경량 모델 성능/희귀 검색 및 반복부담",
+      "P2 허가된 P2P 충돌·철회 복구",
+      "P1 M차원 1–20단계 현존 사본과 새 기술 번역의 경계 대조"
+    ],
+    "quarterly_rsi": [
+      "기기 종류별 비교와 독립 재현",
+      "보존·프라이버시·접근권 검증",
+      "M차원 가설·초기 상수화 수식 출처 추가 대조",
+      "중앙코어 통합 심사 별도"
+    ],
+    "receipt_required": [
+      "baseline_commit",
+      "candidate_commit",
+      "test_fixture_hash",
+      "device_OS",
+      "model_version_and_bytes",
+      "network_isolation_method",
+      "test_id",
+      "expected",
+      "observed",
+      "pass_fail",
+      "logs_sha256",
+      "independent_review",
+      "limits"
+    ]
+  },
+  "preserved_controls": {
+    "axioms": "AX-01..AX-10 UNCHANGED",
+    "civic_trace_active": "0.4.5",
+    "civic_trace_deferred": "0.4.6",
+    "centralcore": "0.3 integration not authorized by this record",
+    "total_score": null,
+    "automatic_guilt": false,
+    "automatic_immunity": false,
+    "benefit_from_obstruction": false,
+    "medical_causation_state": "UNCHANGED",
+    "external_enforcement": false
+  },
+  "verification_status": {
+    "source_review": "PUBLIC_M_DIMENSION_EXTANT_COPIES_AND_LP728_ORIGIN_TEXT_VERIFIED; INITIAL_OBJECTIVE_FORMULA_UNVERIFIED",
+    "json_syntax_validation": "LOCAL_JSON_PARSE_AND_BASIC_INVARIANTS_PASSED; NO_RUNTIME_TESTS",
+    "runtime_test_execution": false,
+    "centralcore_integrated": false,
+    "operational_deployed": false,
+    "physical_quantum_memory_verified": false,
+    "independent_review_completed": false,
+    "publication_receipt": "SEPARATE_COMMIT_AND_WEBSITE_RECEIPT"
+  }
+}

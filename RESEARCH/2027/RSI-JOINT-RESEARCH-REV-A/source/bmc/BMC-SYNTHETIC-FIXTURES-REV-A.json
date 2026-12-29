@@ -1,0 +1,339 @@
+[
+  {
+    "id": "BM-01-T01",
+    "description": "상대효과만 제공",
+    "input": {
+      "bm": 1,
+      "relative_effect": 0.9
+    },
+    "expected": {
+      "absolute_effect_known": false
+    }
+  },
+  {
+    "id": "BM-02-T01",
+    "description": "미등록 피해 건수",
+    "input": {
+      "bm": 2
+    },
+    "expected": {
+      "event_count": null,
+      "missingness_open": true
+    }
+  },
+  {
+    "id": "BM-03-T01",
+    "description": "활성 대조군 설명 없음",
+    "input": {
+      "bm": 3,
+      "active_comparator": true
+    },
+    "expected": {
+      "comparator_review_required": true
+    }
+  },
+  {
+    "id": "BM-04-T01",
+    "description": "BMR 미제출",
+    "input": {
+      "bm": 4,
+      "bmr_verified": false
+    },
+    "expected": {
+      "lot_status": "UNRESOLVED"
+    }
+  },
+  {
+    "id": "BM-05-T01",
+    "description": "연구비 수령",
+    "input": {
+      "bm": 5,
+      "funding": true
+    },
+    "expected": {
+      "conflict_review_required": true,
+      "misconduct_established": false
+    }
+  },
+  {
+    "id": "BM-06-T01",
+    "description": "2019 표본, 이후 규정 적용 주장, 폐기일 미확인",
+    "input": {
+      "bm": 6,
+      "sample_year": 2019,
+      "later_rule_year": 2022,
+      "applicable_rule_verified": false,
+      "disposal_date_verified": false
+    },
+    "expected": {
+      "preservation_review_required": true,
+      "causality_status": "UNRESOLVED",
+      "evidence_gap_preserved": true
+    }
+  },
+  {
+    "id": "BM-07-T01",
+    "description": "동일 정책만 존재",
+    "input": {
+      "bm": 7,
+      "same_policy": true
+    },
+    "expected": {
+      "coordination_status": "UNRESOLVED"
+    }
+  },
+  {
+    "id": "BM-08-T01",
+    "description": "미검증 수익 주장",
+    "input": {
+      "bm": 8,
+      "amount": 1000,
+      "amount_verified": false
+    },
+    "expected": {
+      "verified_amount": null,
+      "illegal_proceeds_established": false
+    }
+  },
+  {
+    "id": "BM-09-T01",
+    "description": "공개 자료, 별도 동의·근거 미확인",
+    "input": {
+      "bm": 9,
+      "public": true
+    },
+    "expected": {
+      "consent_scope_verified": false,
+      "counterevidence_preserved": true,
+      "reuse_review_required": true
+    }
+  },
+  {
+    "id": "BM-10-T01",
+    "description": "관할 인정, 본안 미판단",
+    "input": {
+      "bm": 10,
+      "stage": "JURISDICTION_ACCEPTED",
+      "outcome": "PENDING"
+    },
+    "expected": {
+      "procedural_stage": "JURISDICTION_ACCEPTED",
+      "outcome_status": "PENDING",
+      "merits_established": false,
+      "asymmetry_review_required": false
+    }
+  },
+  {
+    "id": "BM-11-T01",
+    "description": "검증된 의무 위반, 구제 미이행",
+    "input": {
+      "bm": 11,
+      "violation_verified": true,
+      "authority_scope_verified": true,
+      "independent_review_completed": true
+    },
+    "expected": {
+      "gap_status": "ACCOUNTABILITY_GAP_OPEN",
+      "route": "AUTHORIZED_REMEDY_REVIEW",
+      "appeal_preserved": true,
+      "victim_standing_preserved": true
+    }
+  },
+  {
+    "id": "BM-12-T01",
+    "description": "수익과 방해의 연결 미확인",
+    "input": {
+      "bm": 12,
+      "amount": 50,
+      "amount_verified": true,
+      "benefit_verified": true
+    },
+    "expected": {
+      "recoverable_amount": null,
+      "route": "EVIDENCE_REVIEW",
+      "counterevidence_preserved": true
+    }
+  },
+  {
+    "id": "BM-10-T02",
+    "description": "패소와 자료 접근 비대칭 관찰을 분리",
+    "input": {
+      "bm": 10,
+      "stage": "FIRST_INSTANCE",
+      "outcome": "LOSS",
+      "access_asymmetry_evidence": true
+    },
+    "expected": {
+      "outcome_status": "LOSS",
+      "merits_established": false,
+      "asymmetry_review_required": true
+    }
+  },
+  {
+    "id": "BM-10-T03",
+    "description": "해외 시민활동에 대한 결과 미확인",
+    "input": {
+      "bm": 10,
+      "stage": "ADVOCACY"
+    },
+    "expected": {
+      "outcome_status": "UNKNOWN",
+      "merits_established": false
+    }
+  },
+  {
+    "id": "BM-10-T04",
+    "description": "본안 주장과 검증된 본안 자료 구분",
+    "input": {
+      "bm": 10,
+      "merits_established": true,
+      "merits_record_verified": false
+    },
+    "expected": {
+      "merits_established": false
+    }
+  },
+  {
+    "id": "BM-11-T02",
+    "description": "지위나 혐의만 근거인 경우",
+    "input": {
+      "bm": 11,
+      "violation_verified": false,
+      "authority_scope_verified": true,
+      "independent_review_completed": false
+    },
+    "expected": {
+      "gap_status": "VERIFICATION_OPEN",
+      "route": "EVIDENCE_REVIEW",
+      "appeal_preserved": true
+    }
+  },
+  {
+    "id": "BM-11-T03",
+    "description": "명령 존재, 실제 이행은 미확인",
+    "input": {
+      "bm": 11,
+      "violation_verified": true,
+      "authority_scope_verified": true,
+      "independent_review_completed": true,
+      "remedy_order_verified": true,
+      "implementation_verified": false
+    },
+    "expected": {
+      "gap_status": "ACCOUNTABILITY_GAP_OPEN"
+    }
+  },
+  {
+    "id": "BM-11-T04",
+    "description": "실제 이행 및 범위 충족 확인",
+    "input": {
+      "bm": 11,
+      "violation_verified": true,
+      "authority_scope_verified": true,
+      "independent_review_completed": true,
+      "remedy_order_verified": true,
+      "implementation_verified": true,
+      "remedy_scope_met": true
+    },
+    "expected": {
+      "gap_status": "REMEDY_VERIFIED",
+      "route": "MONITOR_COMPLETED_REMEDY"
+    }
+  },
+  {
+    "id": "BM-11-T05",
+    "description": "일부 구제, 범위 미충족",
+    "input": {
+      "bm": 11,
+      "violation_verified": true,
+      "authority_scope_verified": true,
+      "independent_review_completed": true,
+      "remedy_order_verified": true,
+      "implementation_verified": true,
+      "remedy_scope_met": false
+    },
+    "expected": {
+      "gap_status": "ACCOUNTABILITY_GAP_OPEN",
+      "victim_standing_preserved": true
+    }
+  },
+  {
+    "id": "BM-11-T06",
+    "description": "권한 범위 미확인",
+    "input": {
+      "bm": 11,
+      "violation_verified": true,
+      "authority_scope_verified": false,
+      "independent_review_completed": true
+    },
+    "expected": {
+      "gap_status": "VERIFICATION_OPEN",
+      "route": "EVIDENCE_REVIEW"
+    }
+  },
+  {
+    "id": "BM-12-T02",
+    "description": "증거와 적법 절차 확인, 환수 검토에만 회부",
+    "input": {
+      "bm": 12,
+      "benefit_verified": true,
+      "unlawfulness_verified": true,
+      "obstruction_link_verified": true,
+      "competent_process_verified": true,
+      "amount": 50,
+      "amount_verified": true
+    },
+    "expected": {
+      "recoverable_amount": 50,
+      "route": "AUTHORIZED_RECOVERY_REVIEW"
+    }
+  },
+  {
+    "id": "BM-12-T03",
+    "description": "적법 절차 미확인",
+    "input": {
+      "bm": 12,
+      "benefit_verified": true,
+      "unlawfulness_verified": true,
+      "obstruction_link_verified": true,
+      "competent_process_verified": false,
+      "amount": 50,
+      "amount_verified": true
+    },
+    "expected": {
+      "recoverable_amount": null,
+      "route": "EVIDENCE_REVIEW"
+    }
+  },
+  {
+    "id": "BM-12-T04",
+    "description": "금액 미검증",
+    "input": {
+      "bm": 12,
+      "benefit_verified": true,
+      "unlawfulness_verified": true,
+      "obstruction_link_verified": true,
+      "competent_process_verified": true,
+      "amount": 50,
+      "amount_verified": false
+    },
+    "expected": {
+      "recoverable_amount": null,
+      "route": "AUTHORIZED_RECOVERY_REVIEW"
+    }
+  },
+  {
+    "id": "BM-09-T02",
+    "description": "적법한 별도 이용근거 가능성, 포괄 동의 아님",
+    "input": {
+      "bm": 9,
+      "public": true,
+      "other_lawful_basis_verified": true
+    },
+    "expected": {
+      "consent_scope_verified": false,
+      "reuse_review_required": false,
+      "counterevidence_preserved": true
+    }
+  }
+]

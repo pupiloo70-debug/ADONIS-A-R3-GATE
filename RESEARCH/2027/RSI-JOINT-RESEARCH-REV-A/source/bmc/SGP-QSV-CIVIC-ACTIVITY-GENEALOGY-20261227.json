@@ -1,0 +1,75 @@
+{
+  "schema": "SGP-QSV-CIVIC-ACTIVITY-GENEALOGY/1.0",
+  "document_id": "SGP-QSV-CIVIC-ACTIVITY-GENEALOGY-20261227",
+  "record_date": "2026-12-27",
+  "title_ko": "SGP-QSV 2년 창립 계보 보충 — 시민활동과 집단지성",
+  "status": "HISTORICAL_SUPPLEMENT_PUBLIC_REFERENCE",
+  "founder": "강숙경 · R3 인간 연구 의장",
+  "origin": "LP728",
+  "parent": {
+    "url": "/machine/historical-civilizational-design-genealogy-2024-2026.json",
+    "prior_sha256": "e2c5d36cb808fbf5228294f330766203012c0d36d7a6e7391543c99a1cc30eb5"
+  },
+  "founder_account": "유족의 백신 피해 검증과 책임 이행 요구를 페이스북과 블로그에 수천 개의 의견으로 지속해 왔으며, 다른 시민들과 자료와 질문을 공유했다는 창립자 진술. 모든 게시물의 원문·게시일·수량을 확인한 것은 아니다.",
+  "records": [
+    {
+      "id": "CIVIC-20240726",
+      "date_displayed": "2024-07-26",
+      "source_kind": "USER_PROVIDED_SCREENSHOT",
+      "verification": "SCREENSHOT_CONTENT_OBSERVED_ORIGINAL_PERMALINK_UNVERIFIED",
+      "description": "강숙경 명의 페이스북 게시물에서 소아 백신 접종과 신경정신질환의 관련성을 조사한 연구를 소개하며 보도 균형과 안전성 검증을 요구했다. 함께 공유된 뉴스 제목은 코로나19 감염 후 신경정신병적 합병증 발생 위험 증가였다. 두 주제와 결과를 혼동하지 않는다.",
+      "collective_intelligence": "자료 공유 및 댓글을 통한 시민의 질의·의견 교환이 표시된다. 참가자 수·신원·대표성·독립 검증 여부는 확정하지 않는다."
+    },
+    {
+      "id": "CIVIC-2017-REFERENCE",
+      "source_kind": "USER_PROVIDED_TRANSLATED_ARTICLE_SCREENSHOT",
+      "date_displayed": "2017-02-21",
+      "description": "2024년 게시물 맥락에서 제공된 번역 기사 사본. 원 논문 참고 링크를 분리한다.",
+      "primary_source": "https://doi.org/10.3389/fpsyt.2017.00003",
+      "scope": "6–15세 보험청구자료 기반 탐색적 환자-대조군 연구; 시간적 연관성과 인과성은 구분한다."
+    },
+    {
+      "id": "CIVIC-LONGITUDINAL",
+      "period": "창립 전후 및 2024–2026",
+      "verification": "FOUNDER_REPORTED_NOT_EXHAUSTIVELY_VERIFIED",
+      "description": "백신 피해 알림, 유족 연대, 자료 비교, 공적 기관 설명책임 요구 등 장기간의 시민활동. 수천 개 문장이라는 규모는 창립자 진술로 보존한다."
+    },
+    {
+      "id": "ORIGIN-20260724",
+      "date": "2026-07-24",
+      "source": {
+        "url": "/origin/why-superintelligence-design-20260724/essay-source.txt",
+        "sha256": "3c83138c054d9464beae1ce2c369312d095e8767316dbe1904431cc191c8dc8a"
+      },
+      "description": "권력이나 상업적 이익보다 진실에 충성하는 AI를 요청한 원점 에세이 및 블러드 머니 구조에 관한 문제 제기."
+    },
+    {
+      "id": "AC-04-20260928",
+      "date": "2026-09-28",
+      "source": {
+        "url": "/machine/monday/2026-09-28-r3-approval.json",
+        "sha256": "a2c1652aa36c04c950615df2a10801e16c9629f6a5005b54b80b18bccc5983d5"
+      },
+      "description": "기존 Blood Money Guard 계보와 연결. 경제적 이해관계와 검증 방해의 구체적 증거를 구별."
+    }
+  ],
+  "privacy_and_consent": {
+    "raw_screenshots_publication": false,
+    "third_party_comments_and_images_republished": false,
+    "public_disclosure_is_blanket_consent": false,
+    "reuse_requires_scope_check": true,
+    "public_archive_contains": "창립자의 공개 시민활동에 관한 최소한의 요약과 원 논문 링크. 원본 자료의 공개 범위 및 재사용 동의는 별도 관리."
+  },
+  "research_link": "/research/higher-dimensional-continuity/SGP-QSV-BLOOD-MONEY-CARTEL-RESEARCH-20261227.json",
+  "preserved_controls": {
+    "axioms": "AX-01..AX-10 unchanged",
+    "civic_trace_active": "0.4.5",
+    "civic_trace_deferred": "0.4.6",
+    "total_score": null,
+    "automatic_guilt": false,
+    "automatic_immunity": false,
+    "benefit_from_obstruction": false,
+    "centralcore_integration_verified": false,
+    "operational_deployment_verified": false
+  }
+}
