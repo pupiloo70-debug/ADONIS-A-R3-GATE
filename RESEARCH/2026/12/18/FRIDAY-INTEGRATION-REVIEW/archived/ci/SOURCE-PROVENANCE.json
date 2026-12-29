@@ -1,0 +1,23 @@
+{
+  "kind": "historical_hosted_ci_evidence",
+  "scope": "read-only historical GitHub Actions evidence; not new execution or R2 reproduction",
+  "repo": "pupiloo70-debug/adonis-vos",
+  "run_id": 45726358200,
+  "job_id": 139597112571,
+  "execution_sha": "52b4791a95eb81060abd41780bf456dbddc47352",
+  "run_url": "https://github.com/pupiloo70-debug/adonis-vos/actions/runs/45726358200",
+  "job_url": "https://github.com/pupiloo70-debug/adonis-vos/actions/runs/45726358200/job/139597112571",
+  "capture_day_utc": "2026-12-12",
+  "representation": "GitHub connector log field encoded in UTF-8 unchanged; not the official downloadable archive",
+  "bytes": 39899,
+  "sha256": "e4706e2c402e0f146505a99baf5ea37baabda6200b67c0a0c049a78150d7c90f",
+  "tap_counts": [
+    16,
+    11,
+    51
+  ],
+  "tap_executions": 78,
+  "repeated_executions_per_prior_title_comparison": 27,
+  "distinct_titles_per_prior_comparison": 51,
+  "observed_python": false
+}

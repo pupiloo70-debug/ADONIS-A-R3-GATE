@@ -1,0 +1,655 @@
+﻿2026-11-26T00:06:52.3781159Z Current runner version: '2.338.2'
+2026-11-26T00:06:52.3816976Z ##[group]Runner Image Provisioner
+2026-11-26T00:06:52.3818518Z Hosted Compute Agent
+2026-11-26T00:06:52.3819763Z Version: 20261111.635
+2026-11-26T00:06:52.3821101Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-26T00:06:52.3822393Z Build Date: 2026-11-11T01:49:01Z
+2026-11-26T00:06:52.3823665Z Worker ID: {fa00cd20-16ad-4554-a47f-964d31d66bd4}
+2026-11-26T00:06:52.3824927Z Region: eastus
+2026-11-26T00:06:52.3825849Z Cloud: Azure
+2026-11-26T00:06:52.3826957Z ##[endgroup]
+2026-11-26T00:06:52.3829381Z ##[group]Operating System
+2026-11-26T00:06:52.3830796Z Ubuntu
+2026-11-26T00:06:52.3831679Z 26.04.1
+2026-11-26T00:06:52.3833269Z LTS
+2026-11-26T00:06:52.3834166Z ##[endgroup]
+2026-11-26T00:06:52.3835199Z ##[group]Runner Image
+2026-11-26T00:06:52.3836246Z Image: ubuntu-26.04
+2026-11-26T00:06:52.3837326Z Version: 20261122.9.1
+2026-11-26T00:06:52.3839736Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-26T00:06:52.3842633Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-11-26T00:06:52.3844464Z ##[endgroup]
+2026-11-26T00:06:52.3846418Z ##[group]GITHUB_TOKEN Permissions
+2026-11-26T00:06:52.3849338Z Contents: read
+2026-11-26T00:06:52.3850540Z Metadata: read
+2026-11-26T00:06:52.3851478Z ##[endgroup]
+2026-11-26T00:06:52.3854553Z Secret source: Actions
+2026-11-26T00:06:52.3856211Z Cache mode: write
+2026-11-26T00:06:52.3857709Z Prepare workflow directory
+2026-11-26T00:06:52.4352297Z Prepare all required actions
+2026-11-26T00:06:52.4425919Z Getting action download info
+2026-11-26T00:06:52.5991898Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-26T00:06:52.6897570Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+2026-11-26T00:06:52.8598249Z Complete job name: regression
+2026-11-26T00:06:52.9496500Z ##[group]Run actions/checkout@v4
+2026-11-26T00:06:52.9497413Z with:
+2026-11-26T00:06:52.9497881Z   repository: pupiloo70-debug/adonis-vos
+2026-11-26T00:06:52.9501687Z   token: ***
+2026-11-26T00:06:52.9502122Z   ssh-strict: true
+2026-11-26T00:06:52.9502557Z   ssh-user: git
+2026-11-26T00:06:52.9503003Z   persist-credentials: true
+2026-11-26T00:06:52.9503493Z   clean: true
+2026-11-26T00:06:52.9503940Z   sparse-checkout-cone-mode: true
+2026-11-26T00:06:52.9504460Z   fetch-depth: 1
+2026-11-26T00:06:52.9504894Z   fetch-tags: false
+2026-11-26T00:06:52.9505345Z   show-progress: true
+2026-11-26T00:06:52.9505792Z   lfs: false
+2026-11-26T00:06:52.9506202Z   submodules: false
+2026-11-26T00:06:52.9506648Z   set-safe-directory: true
+2026-11-26T00:06:52.9507157Z   allow-unsafe-pr-checkout: false
+2026-11-26T00:06:52.9507925Z ##[endgroup]
+2026-11-26T00:06:53.2185801Z Syncing repository: pupiloo70-debug/adonis-vos
+2026-11-26T00:06:53.2188432Z ##[group]Getting Git version info
+2026-11-26T00:06:53.2190261Z Working directory is '/home/runner/work/adonis-vos/adonis-vos'
+2026-11-26T00:06:53.2192140Z [command]/usr/bin/git version
+2026-11-26T00:06:53.2198394Z git version 2.56.1
+2026-11-26T00:06:53.2254663Z ##[endgroup]
+2026-11-26T00:06:53.2268212Z Temporarily overriding HOME='/home/runner/work/_temp/8001d78c-1322-4735-a396-d1327e0bfa18' before making global git config changes
+2026-11-26T00:06:53.2271193Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-26T00:06:53.2273851Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/adonis-vos/adonis-vos
+2026-11-26T00:06:53.2340208Z Deleting the contents of '/home/runner/work/adonis-vos/adonis-vos'
+2026-11-26T00:06:53.2345227Z ##[group]Initializing the repository
+2026-11-26T00:06:53.2349956Z [command]/usr/bin/git init /home/runner/work/adonis-vos/adonis-vos
+2026-11-26T00:06:53.2455966Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-26T00:06:53.2457883Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-26T00:06:53.2460201Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-26T00:06:53.2461658Z hint: call:
+2026-11-26T00:06:53.2462517Z hint:
+2026-11-26T00:06:53.2463494Z hint: 	git config --global init.defaultBranch <name>
+2026-11-26T00:06:53.2464644Z hint:
+2026-11-26T00:06:53.2465706Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-26T00:06:53.2467407Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-26T00:06:53.2468780Z hint:
+2026-11-26T00:06:53.2470159Z hint: 	git branch -m <name>
+2026-11-26T00:06:53.2471122Z hint:
+2026-11-26T00:06:53.2472285Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-26T00:06:53.2474208Z Initialized empty Git repository in /home/runner/work/adonis-vos/adonis-vos/.git/
+2026-11-26T00:06:53.2478839Z [command]/usr/bin/git remote add origin https://github.com/pupiloo70-debug/adonis-vos
+2026-11-26T00:06:53.2534301Z ##[endgroup]
+2026-11-26T00:06:53.2535935Z ##[group]Disabling automatic garbage collection
+2026-11-26T00:06:53.2537612Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-26T00:06:53.2576461Z ##[endgroup]
+2026-11-26T00:06:53.2577693Z ##[group]Setting up auth
+2026-11-26T00:06:53.2583773Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-26T00:06:53.2619978Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-26T00:06:53.3120750Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-26T00:06:53.3162295Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-26T00:06:53.3446539Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-26T00:06:53.3483474Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-26T00:06:53.3777939Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-26T00:06:53.3827362Z ##[endgroup]
+2026-11-26T00:06:53.3828377Z ##[group]Fetching the repository
+2026-11-26T00:06:53.3842583Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +52b4791a95eb81060abd41780bf456dbddc47352:refs/remotes/origin/main
+2026-11-26T00:06:53.6784450Z From https://github.com/pupiloo70-debug/adonis-vos
+2026-11-26T00:06:53.6789249Z  * [new ref]         52b4791a95eb81060abd41780bf456dbddc47352 -> origin/main
+2026-11-26T00:06:53.6793452Z ##[endgroup]
+2026-11-26T00:06:53.6795524Z ##[group]Determining the checkout info
+2026-11-26T00:06:53.6797926Z ##[endgroup]
+2026-11-26T00:06:53.6802486Z [command]/usr/bin/git sparse-checkout disable
+2026-11-26T00:06:53.6860794Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-26T00:06:53.6892085Z ##[group]Checking out the ref
+2026-11-26T00:06:53.6897041Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-11-26T00:06:53.7234500Z Switched to a new branch 'main'
+2026-11-26T00:06:53.7240068Z branch 'main' set up to track 'origin/main'.
+2026-11-26T00:06:53.7248300Z ##[endgroup]
+2026-11-26T00:06:53.7301560Z [command]/usr/bin/git log -1 --format=%H
+2026-11-26T00:06:53.7328694Z 52b4791a95eb81060abd41780bf456dbddc47352
+2026-11-26T00:06:53.7690875Z ##[group]Run actions/setup-node@v4
+2026-11-26T00:06:53.7691766Z with:
+2026-11-26T00:06:53.7692345Z   node-version: 22
+2026-11-26T00:06:53.7692995Z   always-auth: false
+2026-11-26T00:06:53.7693686Z   check-latest: false
+2026-11-26T00:06:53.7702550Z   token: ***
+2026-11-26T00:06:53.7703151Z ##[endgroup]
+2026-11-26T00:06:53.9177581Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+2026-11-26T00:06:53.9181849Z (node:2406) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-26T00:06:53.9185244Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-26T00:06:53.9187538Z ##[group]Environment details
+2026-11-26T00:06:54.3580896Z node: v22.23.5
+2026-11-26T00:06:54.3582450Z npm: 10.9.9
+2026-11-26T00:06:54.3583260Z yarn: 1.22.22
+2026-11-26T00:06:54.3584998Z ##[endgroup]
+2026-11-26T00:06:54.3847603Z ##[group]Run node --test tests/controller-accountability-gate.test.mjs
+2026-11-26T00:06:54.3850252Z [36;1mnode --test tests/controller-accountability-gate.test.mjs[0m
+2026-11-26T00:06:54.3898849Z shell: /usr/bin/bash -e {0}
+2026-11-26T00:06:54.3900395Z ##[endgroup]
+2026-11-26T00:06:54.4438990Z TAP version 13
+2026-11-26T00:06:54.5039440Z # Subtest: claim only is review not guilt, certification or claimant failure
+2026-11-26T00:06:54.5046775Z ok 1 - claim only is review not guilt, certification or claimant failure
+2026-11-26T00:06:54.5050453Z   ---
+2026-11-26T00:06:54.5052571Z   duration_ms: 2.389242
+2026-11-26T00:06:54.5054869Z   type: 'test'
+2026-11-26T00:06:54.5056785Z   ...
+2026-11-26T00:06:54.5059197Z # Subtest: independently reviewed duty + document linked gap yields counsel review only
+2026-11-26T00:06:54.5062751Z ok 2 - independently reviewed duty + document linked gap yields counsel review only
+2026-11-26T00:06:54.5064720Z   ---
+2026-11-26T00:06:54.5065761Z   duration_ms: 0.426598
+2026-11-26T00:06:54.5066891Z   type: 'test'
+2026-11-26T00:06:54.5067874Z   ...
+2026-11-26T00:06:54.5070317Z # Subtest: legitimate restrictions require independent review and are not automatically wrongdoing
+2026-11-26T00:06:54.5074899Z ok 3 - legitimate restrictions require independent review and are not automatically wrongdoing
+2026-11-26T00:06:54.5077470Z   ---
+2026-11-26T00:06:54.5078469Z   duration_ms: 0.269384
+2026-11-26T00:06:54.5079780Z   type: 'test'
+2026-11-26T00:06:54.5080797Z   ...
+2026-11-26T00:06:54.5083265Z # Subtest: provided and independently checked item is only eligible for human certification
+2026-11-26T00:06:54.5087019Z ok 4 - provided and independently checked item is only eligible for human certification
+2026-11-26T00:06:54.5089410Z   ---
+2026-11-26T00:06:54.5091285Z   duration_ms: 0.235912
+2026-11-26T00:06:54.5092722Z   type: 'test'
+2026-11-26T00:06:54.5094032Z   ...
+2026-11-26T00:06:54.5096554Z # Subtest: missing or destroyed triggers preservation review without automatic adverse inference
+2026-11-26T00:06:54.5101766Z ok 5 - missing or destroyed triggers preservation review without automatic adverse inference
+2026-11-26T00:06:54.5104376Z   ---
+2026-11-26T00:06:54.5105480Z   duration_ms: 0.484287
+2026-11-26T00:06:54.5107276Z   type: 'test'
+2026-11-26T00:06:54.5108783Z   ...
+2026-11-26T00:06:54.5110079Z # Subtest: cross case must be blocked
+2026-11-26T00:06:54.5111480Z ok 6 - cross case must be blocked
+2026-11-26T00:06:54.5112622Z   ---
+2026-11-26T00:06:54.5113508Z   duration_ms: 0.516587
+2026-11-26T00:06:54.5114549Z   type: 'test'
+2026-11-26T00:06:54.5115434Z   ...
+2026-11-26T00:06:54.5116453Z # Subtest: duplicate IDs must be blocked
+2026-11-26T00:06:54.5117843Z ok 7 - duplicate IDs must be blocked
+2026-11-26T00:06:54.5119020Z   ---
+2026-11-26T00:06:54.5120194Z   duration_ms: 0.333484
+2026-11-26T00:06:54.5121257Z   type: 'test'
+2026-11-26T00:06:54.5122149Z   ...
+2026-11-26T00:06:54.5123270Z # Subtest: non synthetic or wrong schema rejected
+2026-11-26T00:06:54.5124897Z ok 8 - non synthetic or wrong schema rejected
+2026-11-26T00:06:54.5126204Z   ---
+2026-11-26T00:06:54.5127231Z   duration_ms: 0.239218
+2026-11-26T00:06:54.5128951Z   type: 'test'
+2026-11-26T00:06:54.5130678Z   ...
+2026-11-26T00:06:54.5132797Z # Subtest: oversized input rejected with P02 2MiB limit
+2026-11-26T00:06:54.5135697Z ok 9 - oversized input rejected with P02 2MiB limit
+2026-11-26T00:06:54.5137129Z   ---
+2026-11-26T00:06:54.5138041Z   duration_ms: 11.821396
+2026-11-26T00:06:54.5139090Z   type: 'test'
+2026-11-26T00:06:54.5140253Z   ...
+2026-11-26T00:06:54.5141649Z # Subtest: inherited property blocked
+2026-11-26T00:06:54.5143032Z ok 10 - inherited property blocked
+2026-11-26T00:06:54.5144226Z   ---
+2026-11-26T00:06:54.5145162Z   duration_ms: 0.451865
+2026-11-26T00:06:54.5146186Z   type: 'test'
+2026-11-26T00:06:54.5147073Z   ...
+2026-11-26T00:06:54.5148181Z # Subtest: accessor rejected before evaluation
+2026-11-26T00:06:54.5150015Z ok 11 - accessor rejected before evaluation
+2026-11-26T00:06:54.5151355Z   ---
+2026-11-26T00:06:54.5152498Z   duration_ms: 0.284432
+2026-11-26T00:06:54.5153552Z   type: 'test'
+2026-11-26T00:06:54.5154975Z   ...
+2026-11-26T00:06:54.5156201Z # Subtest: unsupported legal evidence status rejected
+2026-11-26T00:06:54.5157897Z ok 12 - unsupported legal evidence status rejected
+2026-11-26T00:06:54.5159246Z   ---
+2026-11-26T00:06:54.5160350Z   duration_ms: 0.193342
+2026-11-26T00:06:54.5161369Z   type: 'test'
+2026-11-26T00:06:54.5162278Z   ...
+2026-11-26T00:06:54.5163500Z # Subtest: document linked without references rejected
+2026-11-26T00:06:54.5165285Z ok 13 - document linked without references rejected
+2026-11-26T00:06:54.5166771Z   ---
+2026-11-26T00:06:54.5167737Z   duration_ms: 0.175739
+2026-11-26T00:06:54.5168808Z   type: 'test'
+2026-11-26T00:06:54.5170042Z   ...
+2026-11-26T00:06:54.5171303Z # Subtest: functions are not accepted as data
+2026-11-26T00:06:54.5172894Z ok 14 - functions are not accepted as data
+2026-11-26T00:06:54.5174203Z   ---
+2026-11-26T00:06:54.5175242Z   duration_ms: 0.193672
+2026-11-26T00:06:54.5176368Z   type: 'test'
+2026-11-26T00:06:54.5177252Z   ...
+2026-11-26T00:06:54.5178418Z # Subtest: raw private data unexpected field blocked
+2026-11-26T00:06:54.5180640Z ok 15 - raw private data unexpected field blocked
+2026-11-26T00:06:54.5182273Z   ---
+2026-11-26T00:06:54.5183170Z   duration_ms: 0.18652
+2026-11-26T00:06:54.5184175Z   type: 'test'
+2026-11-26T00:06:54.5185080Z   ...
+2026-11-26T00:06:54.5186291Z # Subtest: status does not imply integration or approval
+2026-11-26T00:06:54.5188020Z ok 16 - status does not imply integration or approval
+2026-11-26T00:06:54.5189396Z   ---
+2026-11-26T00:06:54.5191258Z   duration_ms: 0.114825
+2026-11-26T00:06:54.5192534Z   type: 'test'
+2026-11-26T00:06:54.5193432Z   ...
+2026-11-26T00:06:54.5244400Z 1..16
+2026-11-26T00:06:54.5245605Z # tests 16
+2026-11-26T00:06:54.5246827Z # suites 0
+2026-11-26T00:06:54.5248140Z # pass 16
+2026-11-26T00:06:54.5249878Z # fail 0
+2026-11-26T00:06:54.5251360Z # cancelled 0
+2026-11-26T00:06:54.5252347Z # skipped 0
+2026-11-26T00:06:54.5253256Z # todo 0
+2026-11-26T00:06:54.5254238Z # duration_ms 93.874717
+2026-11-26T00:06:54.5384703Z ##[group]Run node --test tests/p02-input-boundary.test.mjs tests/p02-research-bridge.test.mjs
+2026-11-26T00:06:54.5387465Z [36;1mnode --test tests/p02-input-boundary.test.mjs tests/p02-research-bridge.test.mjs[0m
+2026-11-26T00:06:54.5424886Z shell: /usr/bin/bash -e {0}
+2026-11-26T00:06:54.5425957Z ##[endgroup]
+2026-11-26T00:06:54.5971118Z TAP version 13
+2026-11-26T00:06:54.6482544Z # Subtest: valid synthetic object round trips and is detached
+2026-11-26T00:06:54.6502062Z ok 1 - valid synthetic object round trips and is detached
+2026-11-26T00:06:54.6521097Z   ---
+2026-11-26T00:06:54.6523473Z   duration_ms: 1.815397
+2026-11-26T00:06:54.6525635Z   type: 'test'
+2026-11-26T00:06:54.6527555Z   ...
+2026-11-26T00:06:54.6529882Z # Subtest: reject non-synthetic
+2026-11-26T00:06:54.6531872Z ok 2 - reject non-synthetic
+2026-11-26T00:06:54.6533468Z   ---
+2026-11-26T00:06:54.6534863Z   duration_ms: 0.584193
+2026-11-26T00:06:54.6536426Z   type: 'test'
+2026-11-26T00:06:54.6537800Z   ...
+2026-11-26T00:06:54.6539284Z # Subtest: reject >2 MiB
+2026-11-26T00:06:54.6541464Z ok 3 - reject >2 MiB
+2026-11-26T00:06:54.6543411Z   ---
+2026-11-26T00:06:54.6545345Z   duration_ms: 11.571839
+2026-11-26T00:06:54.6547372Z   type: 'test'
+2026-11-26T00:06:54.6549171Z   ...
+2026-11-26T00:06:54.6551522Z # Subtest: reject inherited record property
+2026-11-26T00:06:54.6554210Z ok 4 - reject inherited record property
+2026-11-26T00:06:54.6556491Z   ---
+2026-11-26T00:06:54.6558995Z   duration_ms: 0.233076
+2026-11-26T00:06:54.6561389Z   type: 'test'
+2026-11-26T00:06:54.6563101Z   ...
+2026-11-26T00:06:54.6565259Z # Subtest: reject inherited typed dependency reference
+2026-11-26T00:06:54.6567767Z ok 5 - reject inherited typed dependency reference
+2026-11-26T00:06:54.6570847Z   ---
+2026-11-26T00:06:54.6572625Z   duration_ms: 0.286436
+2026-11-26T00:06:54.6574568Z   type: 'test'
+2026-11-26T00:06:54.6576258Z   ...
+2026-11-26T00:06:54.6578334Z # Subtest: reject accessors without reading them
+2026-11-26T00:06:54.6580958Z ok 6 - reject accessors without reading them
+2026-11-26T00:06:54.6582534Z   ---
+2026-11-26T00:06:54.6583830Z   duration_ms: 0.209883
+2026-11-26T00:06:54.6585533Z   type: 'test'
+2026-11-26T00:06:54.6586764Z   ...
+2026-11-26T00:06:54.6588330Z # Subtest: reject cyclic and shared references
+2026-11-26T00:06:54.6590269Z ok 7 - reject cyclic and shared references
+2026-11-26T00:06:54.6591855Z   ---
+2026-11-26T00:06:54.6593071Z   duration_ms: 0.251851
+2026-11-26T00:06:54.6594409Z   type: 'test'
+2026-11-26T00:06:54.6595629Z   ...
+2026-11-26T00:06:54.6597032Z # Subtest: reject sparse arrays and unsafe keys
+2026-11-26T00:06:54.6598821Z ok 8 - reject sparse arrays and unsafe keys
+2026-11-26T00:06:54.6600642Z   ---
+2026-11-26T00:06:54.6601857Z   duration_ms: 0.256179
+2026-11-26T00:06:54.6603191Z   type: 'test'
+2026-11-26T00:06:54.6604405Z   ...
+2026-11-26T00:06:54.6624881Z # Subtest: P02 must reject real or unmarked input
+2026-11-26T00:06:54.6627624Z ok 9 - P02 must reject real or unmarked input
+2026-11-26T00:06:54.6630015Z   ---
+2026-11-26T00:06:54.6631615Z   duration_ms: 1.44789
+2026-11-26T00:06:54.6633255Z   type: 'test'
+2026-11-26T00:06:54.6635059Z   ...
+2026-11-26T00:06:54.6637736Z # Subtest: P02 bridges the typed dependency candidate without releasing it
+2026-11-26T00:06:54.6641997Z ok 10 - P02 bridges the typed dependency candidate without releasing it
+2026-11-26T00:06:54.6644375Z   ---
+2026-11-26T00:06:54.6645595Z   duration_ms: 1.25563
+2026-11-26T00:06:54.6646921Z   type: 'test'
+2026-11-26T00:06:54.6648158Z   ...
+2026-11-26T00:06:54.6650964Z # Subtest: P02 isolates missing typed dependencies rather than accepting the record
+2026-11-26T00:06:54.6654085Z ok 11 - P02 isolates missing typed dependencies rather than accepting the record
+2026-11-26T00:06:54.6656296Z   ---
+2026-11-26T00:06:54.6657599Z   duration_ms: 1.076154
+2026-11-26T00:06:54.6659021Z   type: 'test'
+2026-11-26T00:06:54.6660536Z   ...
+2026-11-26T00:06:54.6662210Z 1..11
+2026-11-26T00:06:54.6663542Z # tests 11
+2026-11-26T00:06:54.6664722Z # suites 0
+2026-11-26T00:06:54.6666209Z # pass 11
+2026-11-26T00:06:54.6667414Z # fail 0
+2026-11-26T00:06:54.6668598Z # cancelled 0
+2026-11-26T00:06:54.6669957Z # skipped 0
+2026-11-26T00:06:54.6671184Z # todo 0
+2026-11-26T00:06:54.6672426Z # duration_ms 82.765945
+2026-11-26T00:06:54.6763921Z ##[group]Run npm test
+2026-11-26T00:06:54.6764909Z [36;1mnpm test[0m
+2026-11-26T00:06:54.6801407Z shell: /usr/bin/bash -e {0}
+2026-11-26T00:06:54.6802431Z ##[endgroup]
+2026-11-26T00:06:54.7917431Z 
+2026-11-26T00:06:54.7918861Z > adonis-vos@0.2.0-draft test
+2026-11-26T00:06:54.7921398Z > node src/test.mjs && node --test tests/*.test.mjs
+2026-11-26T00:06:54.7922867Z 
+2026-11-26T00:06:54.8243788Z 12 core checks passed
+2026-11-26T00:06:54.8841532Z TAP version 13
+2026-11-26T00:06:54.9622852Z # Subtest: claim only is review not guilt, certification or claimant failure
+2026-11-26T00:06:54.9654195Z ok 1 - claim only is review not guilt, certification or claimant failure
+2026-11-26T00:06:54.9680642Z   ---
+2026-11-26T00:06:54.9682202Z   duration_ms: 3.532402
+2026-11-26T00:06:54.9683815Z   type: 'test'
+2026-11-26T00:06:54.9685304Z   ...
+2026-11-26T00:06:54.9688048Z # Subtest: independently reviewed duty + document linked gap yields counsel review only
+2026-11-26T00:06:54.9712473Z ok 2 - independently reviewed duty + document linked gap yields counsel review only
+2026-11-26T00:06:54.9740691Z   ---
+2026-11-26T00:06:54.9746206Z   duration_ms: 0.621774
+2026-11-26T00:06:54.9748176Z   type: 'test'
+2026-11-26T00:06:54.9750708Z   ...
+2026-11-26T00:06:54.9754187Z # Subtest: legitimate restrictions require independent review and are not automatically wrongdoing
+2026-11-26T00:06:54.9759345Z ok 3 - legitimate restrictions require independent review and are not automatically wrongdoing
+2026-11-26T00:06:54.9762997Z   ---
+2026-11-26T00:06:54.9771235Z   duration_ms: 0.36353
+2026-11-26T00:06:54.9782711Z   type: 'test'
+2026-11-26T00:06:54.9784671Z   ...
+2026-11-26T00:06:54.9788187Z # Subtest: provided and independently checked item is only eligible for human certification
+2026-11-26T00:06:54.9793085Z ok 4 - provided and independently checked item is only eligible for human certification
+2026-11-26T00:06:54.9796221Z   ---
+2026-11-26T00:06:54.9798088Z   duration_ms: 0.371456
+2026-11-26T00:06:54.9801476Z   type: 'test'
+2026-11-26T00:06:54.9803276Z   ...
+2026-11-26T00:06:54.9806329Z # Subtest: missing or destroyed triggers preservation review without automatic adverse inference
+2026-11-26T00:06:54.9810763Z ok 5 - missing or destroyed triggers preservation review without automatic adverse inference
+2026-11-26T00:06:54.9812566Z   ---
+2026-11-26T00:06:54.9813405Z   duration_ms: 0.735587
+2026-11-26T00:06:54.9814331Z   type: 'test'
+2026-11-26T00:06:54.9815172Z   ...
+2026-11-26T00:06:54.9816134Z # Subtest: cross case must be blocked
+2026-11-26T00:06:54.9817336Z ok 6 - cross case must be blocked
+2026-11-26T00:06:54.9818336Z   ---
+2026-11-26T00:06:54.9819186Z   duration_ms: 0.731059
+2026-11-26T00:06:54.9820739Z   type: 'test'
+2026-11-26T00:06:54.9822168Z   ...
+2026-11-26T00:06:54.9823978Z # Subtest: duplicate IDs must be blocked
+2026-11-26T00:06:54.9826197Z ok 7 - duplicate IDs must be blocked
+2026-11-26T00:06:54.9828039Z   ---
+2026-11-26T00:06:54.9829869Z   duration_ms: 0.544579
+2026-11-26T00:06:54.9831546Z   type: 'test'
+2026-11-26T00:06:54.9833083Z   ...
+2026-11-26T00:06:54.9835030Z # Subtest: non synthetic or wrong schema rejected
+2026-11-26T00:06:54.9837551Z ok 8 - non synthetic or wrong schema rejected
+2026-11-26T00:06:54.9839464Z   ---
+2026-11-26T00:06:54.9841265Z   duration_ms: 0.338213
+2026-11-26T00:06:54.9842816Z   type: 'test'
+2026-11-26T00:06:54.9844160Z   ...
+2026-11-26T00:06:54.9845683Z # Subtest: oversized input rejected with P02 2MiB limit
+2026-11-26T00:06:54.9847226Z ok 9 - oversized input rejected with P02 2MiB limit
+2026-11-26T00:06:54.9848389Z   ---
+2026-11-26T00:06:54.9849219Z   duration_ms: 14.924463
+2026-11-26T00:06:54.9850675Z   type: 'test'
+2026-11-26T00:06:54.9851506Z   ...
+2026-11-26T00:06:54.9852501Z # Subtest: inherited property blocked
+2026-11-26T00:06:54.9853740Z ok 10 - inherited property blocked
+2026-11-26T00:06:54.9854751Z   ---
+2026-11-26T00:06:54.9855564Z   duration_ms: 0.73746
+2026-11-26T00:06:54.9856466Z   type: 'test'
+2026-11-26T00:06:54.9857281Z   ...
+2026-11-26T00:06:54.9858677Z # Subtest: accessor rejected before evaluation
+2026-11-26T00:06:54.9860326Z ok 11 - accessor rejected before evaluation
+2026-11-26T00:06:54.9861421Z   ---
+2026-11-26T00:06:54.9862244Z   duration_ms: 0.414787
+2026-11-26T00:06:54.9863181Z   type: 'test'
+2026-11-26T00:06:54.9864012Z   ...
+2026-11-26T00:06:54.9865152Z # Subtest: unsupported legal evidence status rejected
+2026-11-26T00:06:54.9866677Z ok 12 - unsupported legal evidence status rejected
+2026-11-26T00:06:54.9867822Z   ---
+2026-11-26T00:06:54.9868635Z   duration_ms: 0.29962
+2026-11-26T00:06:54.9869714Z   type: 'test'
+2026-11-26T00:06:54.9870667Z   ...
+2026-11-26T00:06:54.9871831Z # Subtest: document linked without references rejected
+2026-11-26T00:06:54.9873359Z ok 13 - document linked without references rejected
+2026-11-26T00:06:54.9874502Z   ---
+2026-11-26T00:06:54.9875317Z   duration_ms: 0.322553
+2026-11-26T00:06:54.9876235Z   type: 'test'
+2026-11-26T00:06:54.9877160Z   ...
+2026-11-26T00:06:54.9878219Z # Subtest: functions are not accepted as data
+2026-11-26T00:06:54.9879832Z ok 14 - functions are not accepted as data
+2026-11-26T00:06:54.9880942Z   ---
+2026-11-26T00:06:54.9881800Z   duration_ms: 0.301244
+2026-11-26T00:06:54.9882708Z   type: 'test'
+2026-11-26T00:06:54.9883745Z   ...
+2026-11-26T00:06:54.9884887Z # Subtest: raw private data unexpected field blocked
+2026-11-26T00:06:54.9886356Z ok 15 - raw private data unexpected field blocked
+2026-11-26T00:06:54.9887500Z   ---
+2026-11-26T00:06:54.9888325Z   duration_ms: 0.27238
+2026-11-26T00:06:54.9889225Z   type: 'test'
+2026-11-26T00:06:54.9890364Z   ...
+2026-11-26T00:06:54.9891564Z # Subtest: status does not imply integration or approval
+2026-11-26T00:06:54.9893128Z ok 16 - status does not imply integration or approval
+2026-11-26T00:06:54.9894283Z   ---
+2026-11-26T00:06:54.9895109Z   duration_ms: 0.152174
+2026-11-26T00:06:54.9896026Z   type: 'test'
+2026-11-26T00:06:54.9896847Z   ...
+2026-11-26T00:06:54.9898091Z # Subtest: valid synthetic object round trips and is detached
+2026-11-26T00:06:54.9899983Z ok 17 - valid synthetic object round trips and is detached
+2026-11-26T00:06:54.9901215Z   ---
+2026-11-26T00:06:54.9902053Z   duration_ms: 2.760527
+2026-11-26T00:06:54.9902969Z   type: 'test'
+2026-11-26T00:06:54.9903795Z   ...
+2026-11-26T00:06:54.9904757Z # Subtest: reject non-synthetic
+2026-11-26T00:06:54.9905842Z ok 18 - reject non-synthetic
+2026-11-26T00:06:54.9906793Z   ---
+2026-11-26T00:06:54.9907626Z   duration_ms: 0.882812
+2026-11-26T00:06:54.9908541Z   type: 'test'
+2026-11-26T00:06:54.9909361Z   ...
+2026-11-26T00:06:54.9910529Z # Subtest: reject >2 MiB
+2026-11-26T00:06:54.9911521Z ok 19 - reject >2 MiB
+2026-11-26T00:06:54.9912394Z   ---
+2026-11-26T00:06:54.9913224Z   duration_ms: 14.552196
+2026-11-26T00:06:54.9914162Z   type: 'test'
+2026-11-26T00:06:54.9914986Z   ...
+2026-11-26T00:06:54.9916031Z # Subtest: reject inherited record property
+2026-11-26T00:06:54.9917345Z ok 20 - reject inherited record property
+2026-11-26T00:06:54.9918407Z   ---
+2026-11-26T00:06:54.9919241Z   duration_ms: 0.315711
+2026-11-26T00:06:54.9920384Z   type: 'test'
+2026-11-26T00:06:54.9921217Z   ...
+2026-11-26T00:06:54.9922386Z # Subtest: reject inherited typed dependency reference
+2026-11-26T00:06:54.9923917Z ok 21 - reject inherited typed dependency reference
+2026-11-26T00:06:54.9925114Z   ---
+2026-11-26T00:06:54.9925938Z   duration_ms: 0.380823
+2026-11-26T00:06:54.9926855Z   type: 'test'
+2026-11-26T00:06:54.9927677Z   ...
+2026-11-26T00:06:54.9928773Z # Subtest: reject accessors without reading them
+2026-11-26T00:06:54.9930485Z ok 22 - reject accessors without reading them
+2026-11-26T00:06:54.9931634Z   ---
+2026-11-26T00:06:54.9932459Z   duration_ms: 0.30961
+2026-11-26T00:06:54.9933372Z   type: 'test'
+2026-11-26T00:06:54.9934192Z   ...
+2026-11-26T00:06:54.9935266Z # Subtest: reject cyclic and shared references
+2026-11-26T00:06:54.9936649Z ok 23 - reject cyclic and shared references
+2026-11-26T00:06:54.9937725Z   ---
+2026-11-26T00:06:54.9938565Z   duration_ms: 0.422621
+2026-11-26T00:06:54.9939485Z   type: 'test'
+2026-11-26T00:06:54.9940565Z   ...
+2026-11-26T00:06:54.9941921Z # Subtest: reject sparse arrays and unsafe keys
+2026-11-26T00:06:54.9943336Z ok 24 - reject sparse arrays and unsafe keys
+2026-11-26T00:06:54.9944442Z   ---
+2026-11-26T00:06:54.9945284Z   duration_ms: 0.377947
+2026-11-26T00:06:54.9946206Z   type: 'test'
+2026-11-26T00:06:54.9947037Z   ...
+2026-11-26T00:06:54.9948139Z # Subtest: P02 must reject real or unmarked input
+2026-11-26T00:06:54.9949822Z ok 25 - P02 must reject real or unmarked input
+2026-11-26T00:06:54.9950961Z   ---
+2026-11-26T00:06:54.9951803Z   duration_ms: 2.083099
+2026-11-26T00:06:54.9952724Z   type: 'test'
+2026-11-26T00:06:54.9953559Z   ...
+2026-11-26T00:06:54.9954986Z # Subtest: P02 bridges the typed dependency candidate without releasing it
+2026-11-26T00:06:54.9956941Z ok 26 - P02 bridges the typed dependency candidate without releasing it
+2026-11-26T00:06:54.9958287Z   ---
+2026-11-26T00:06:54.9959130Z   duration_ms: 1.818063
+2026-11-26T00:06:54.9960286Z   type: 'test'
+2026-11-26T00:06:54.9961119Z   ...
+2026-11-26T00:06:54.9962668Z # Subtest: P02 isolates missing typed dependencies rather than accepting the record
+2026-11-26T00:06:54.9964829Z ok 27 - P02 isolates missing typed dependencies rather than accepting the record
+2026-11-26T00:06:54.9966429Z   ---
+2026-11-26T00:06:54.9967259Z   duration_ms: 1.557625
+2026-11-26T00:06:54.9968165Z   type: 'test'
+2026-11-26T00:06:54.9968985Z   ...
+2026-11-26T00:06:55.1618755Z # Subtest: partial A provision leaves B missing and both questions unresolved
+2026-11-26T00:06:55.1622537Z ok 28 - partial A provision leaves B missing and both questions unresolved
+2026-11-26T00:06:55.1625198Z   ---
+2026-11-26T00:06:55.1627335Z   duration_ms: 2.366529
+2026-11-26T00:06:55.1629770Z   type: 'test'
+2026-11-26T00:06:55.1631920Z   ...
+2026-11-26T00:06:55.1634341Z # Subtest: reported FULL is not content verification
+2026-11-26T00:06:55.1637002Z ok 29 - reported FULL is not content verification
+2026-11-26T00:06:55.1639332Z   ---
+2026-11-26T00:06:55.1641604Z   duration_ms: 0.381053
+2026-11-26T00:06:55.1643738Z   type: 'test'
+2026-11-26T00:06:55.1645856Z   ...
+2026-11-26T00:06:55.1648212Z # Subtest: cannot supply an item outside its request
+2026-11-26T00:06:55.1650955Z ok 30 - cannot supply an item outside its request
+2026-11-26T00:06:55.1653405Z   ---
+2026-11-26T00:06:55.1655493Z   duration_ms: 1.21271
+2026-11-26T00:06:55.1657722Z   type: 'test'
+2026-11-26T00:06:55.1660003Z   ...
+2026-11-26T00:06:55.1662371Z # Subtest: duplicate source IDs rejected
+2026-11-26T00:06:55.1664777Z ok 31 - duplicate source IDs rejected
+2026-11-26T00:06:55.1667054Z   ---
+2026-11-26T00:06:55.1669133Z   duration_ms: 0.230972
+2026-11-26T00:06:55.1674321Z   type: 'test'
+2026-11-26T00:06:55.1675967Z   ...
+2026-11-26T00:06:55.1677883Z # Subtest: dangling answer references rejected
+2026-11-26T00:06:55.1680292Z ok 32 - dangling answer references rejected
+2026-11-26T00:06:55.1682148Z   ---
+2026-11-26T00:06:55.1683799Z   duration_ms: 0.325409
+2026-11-26T00:06:55.1685529Z   type: 'test'
+2026-11-26T00:06:55.1687154Z   ...
+2026-11-26T00:06:55.1689193Z # Subtest: unknown answer keys rejected rather than discarded
+2026-11-26T00:06:55.1691761Z ok 33 - unknown answer keys rejected rather than discarded
+2026-11-26T00:06:55.1693702Z   ---
+2026-11-26T00:06:55.1695363Z   duration_ms: 0.227606
+2026-11-26T00:06:55.1697158Z   type: 'test'
+2026-11-26T00:06:55.1698792Z   ...
+2026-11-26T00:06:55.1701125Z # Subtest: unreviewed stigma observation cannot become evidence linked
+2026-11-26T00:06:55.1703704Z ok 34 - unreviewed stigma observation cannot become evidence linked
+2026-11-26T00:06:55.1705738Z   ---
+2026-11-26T00:06:55.1707387Z   duration_ms: 0.395911
+2026-11-26T00:06:55.1709110Z   type: 'test'
+2026-11-26T00:06:55.1711064Z   ...
+2026-11-26T00:06:55.1713180Z # Subtest: content reviewed basis supports a review record, never guilt
+2026-11-26T00:06:55.1715768Z ok 35 - content reviewed basis supports a review record, never guilt
+2026-11-26T00:06:55.1717816Z   ---
+2026-11-26T00:06:55.1719748Z   duration_ms: 0.276768
+2026-11-26T00:06:55.1721407Z   type: 'test'
+2026-11-26T00:06:55.1722681Z   ...
+2026-11-26T00:06:55.1724104Z # Subtest: withdrawn observation remains in output with references
+2026-11-26T00:06:55.1726063Z ok 36 - withdrawn observation remains in output with references
+2026-11-26T00:06:55.1727227Z   ---
+2026-11-26T00:06:55.1728133Z   duration_ms: 0.61959
+2026-11-26T00:06:55.1729078Z   type: 'test'
+2026-11-26T00:06:55.1730745Z   ...
+2026-11-26T00:06:55.1732246Z # Subtest: observation without evidence rejected
+2026-11-26T00:06:55.1733869Z ok 37 - observation without evidence rejected
+2026-11-26T00:06:55.1735339Z   ---
+2026-11-26T00:06:55.1736802Z   duration_ms: 0.515565
+2026-11-26T00:06:55.1738221Z   type: 'test'
+2026-11-26T00:06:55.1740184Z   ...
+2026-11-26T00:06:55.1742154Z # Subtest: destroyed source cannot be silently marked read
+2026-11-26T00:06:55.1744435Z ok 38 - destroyed source cannot be silently marked read
+2026-11-26T00:06:55.1746407Z   ---
+2026-11-26T00:06:55.1748068Z   duration_ms: 0.299992
+2026-11-26T00:06:55.1750025Z   type: 'test'
+2026-11-26T00:06:55.1751693Z   ...
+2026-11-26T00:06:55.1753542Z # Subtest: unknown remains distinct from NO
+2026-11-26T00:06:55.1755586Z ok 39 - unknown remains distinct from NO
+2026-11-26T00:06:55.1757215Z   ---
+2026-11-26T00:06:55.1759094Z   duration_ms: 0.235831
+2026-11-26T00:06:55.1760879Z   type: 'test'
+2026-11-26T00:06:55.1762246Z   ...
+2026-11-26T00:06:55.1764580Z # Subtest: analysis preserves original input and unknown narrative metadata
+2026-11-26T00:06:55.1767007Z ok 40 - analysis preserves original input and unknown narrative metadata
+2026-11-26T00:06:55.1768586Z   ---
+2026-11-26T00:06:55.1770110Z   duration_ms: 1.021401
+2026-11-26T00:06:55.1771487Z   type: 'test'
+2026-11-26T00:06:55.1772806Z   ...
+2026-11-26T00:06:55.1774700Z # Subtest: unsupported version and oversized import rejected
+2026-11-26T00:06:55.1776528Z ok 41 - unsupported version and oversized import rejected
+2026-11-26T00:06:55.1778039Z   ---
+2026-11-26T00:06:55.1779374Z   duration_ms: 1.427312
+2026-11-26T00:06:55.1781040Z   type: 'test'
+2026-11-26T00:06:55.1782461Z   ...
+2026-11-26T00:06:55.1784153Z # Subtest: named willingness cannot be dispatched as connected agent
+2026-11-26T00:06:55.1786059Z ok 42 - named willingness cannot be dispatched as connected agent
+2026-11-26T00:06:55.1787687Z   ---
+2026-11-26T00:06:55.1789137Z   duration_ms: 0.403245
+2026-11-26T00:06:55.1790710Z   type: 'test'
+2026-11-26T00:06:55.1792179Z   ...
+2026-11-26T00:06:55.1793830Z # Subtest: bounded local assignment is recorded as not executed
+2026-11-26T00:06:55.1795640Z ok 43 - bounded local assignment is recorded as not executed
+2026-11-26T00:06:55.1797508Z   ---
+2026-11-26T00:06:55.1818670Z   duration_ms: 0.226123
+2026-11-26T00:06:55.1820737Z   type: 'test'
+2026-11-26T00:06:55.1822126Z   ...
+2026-11-26T00:06:55.1823575Z # Subtest: capability mismatch is denied
+2026-11-26T00:06:55.1825139Z ok 44 - capability mismatch is denied
+2026-11-26T00:06:55.1826568Z   ---
+2026-11-26T00:06:55.1827915Z   duration_ms: 0.164919
+2026-11-26T00:06:55.1829277Z   type: 'test'
+2026-11-26T00:06:55.1830939Z   ...
+2026-11-26T00:06:55.1832476Z # Subtest: resource limits and duplicate task IDs enforced
+2026-11-26T00:06:55.1834399Z ok 45 - resource limits and duplicate task IDs enforced
+2026-11-26T00:06:55.1836041Z   ---
+2026-11-26T00:06:55.1837418Z   duration_ms: 0.206266
+2026-11-26T00:06:55.1838905Z   type: 'test'
+2026-11-26T00:06:55.1840400Z   ...
+2026-11-26T00:06:55.1842017Z # Subtest: suspension holds queued tasks and denies further assignment
+2026-11-26T00:06:55.1843829Z ok 46 - suspension holds queued tasks and denies further assignment
+2026-11-26T00:06:55.1845358Z   ---
+2026-11-26T00:06:55.1846687Z   duration_ms: 0.249737
+2026-11-26T00:06:55.1848042Z   type: 'test'
+2026-11-26T00:06:55.1849389Z   ...
+2026-11-26T00:06:55.1851432Z # Subtest: registry cannot promote narrative into execution by assertion
+2026-11-26T00:06:55.1853513Z ok 47 - registry cannot promote narrative into execution by assertion
+2026-11-26T00:06:55.1855087Z   ---
+2026-11-26T00:06:55.1856449Z   duration_ms: 0.161221
+2026-11-26T00:06:55.1858199Z   type: 'test'
+2026-11-26T00:06:55.1859830Z   ...
+2026-11-26T00:06:55.1861463Z # Subtest: snapshot cannot mutate coordinator
+2026-11-26T00:06:55.1863184Z ok 48 - snapshot cannot mutate coordinator
+2026-11-26T00:06:55.1864751Z   ---
+2026-11-26T00:06:55.1866252Z   duration_ms: 0.136575
+2026-11-26T00:06:55.1867718Z   type: 'test'
+2026-11-26T00:06:55.1869118Z   ...
+2026-11-26T00:06:55.1871281Z # Subtest: central core actually executes built-in task and emits content hashes
+2026-11-26T00:06:55.1873384Z ok 49 - central core actually executes built-in task and emits content hashes
+2026-11-26T00:06:55.1874979Z   ---
+2026-11-26T00:06:55.1876287Z   duration_ms: 1.197011
+2026-11-26T00:06:55.1877796Z   type: 'test'
+2026-11-26T00:06:55.1879116Z   ...
+2026-11-26T00:06:55.1880988Z # Subtest: invalid local task input records failure rather than success
+2026-11-26T00:06:55.1882815Z ok 50 - invalid local task input records failure rather than success
+2026-11-26T00:06:55.1884344Z   ---
+2026-11-26T00:06:55.1885697Z   duration_ms: 0.191207
+2026-11-26T00:06:55.1887066Z   type: 'test'
+2026-11-26T00:06:55.1888434Z   ...
+2026-11-26T00:06:55.1890191Z # Subtest: CLI JSON roundtrip, no overwrite, malformed input failure
+2026-11-26T00:06:55.1892310Z ok 51 - CLI JSON roundtrip, no overwrite, malformed input failure
+2026-11-26T00:06:55.1893925Z   ---
+2026-11-26T00:06:55.1895364Z   duration_ms: 131.589284
+2026-11-26T00:06:55.1897162Z   type: 'test'
+2026-11-26T00:06:55.1898881Z   ...
+2026-11-26T00:06:55.1900843Z 1..51
+2026-11-26T00:06:55.1902551Z # tests 51
+2026-11-26T00:06:55.1904258Z # suites 0
+2026-11-26T00:06:55.1905986Z # pass 51
+2026-11-26T00:06:55.1907732Z # fail 0
+2026-11-26T00:06:55.1909450Z # cancelled 0
+2026-11-26T00:06:55.1911476Z # skipped 0
+2026-11-26T00:06:55.1913181Z # todo 0
+2026-11-26T00:06:55.1915018Z # duration_ms 327.627641
+2026-11-26T00:06:55.2116812Z Post job cleanup.
+2026-11-26T00:06:55.3369038Z (node:2568) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-26T00:06:55.3373783Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-26T00:06:55.3724655Z Post job cleanup.
+2026-11-26T00:06:55.4634832Z [command]/usr/bin/git version
+2026-11-26T00:06:55.4680763Z git version 2.56.1
+2026-11-26T00:06:55.4726525Z Temporarily overriding HOME='/home/runner/work/_temp/08d418dd-0c33-4d61-9a02-b0ccdf01725f' before making global git config changes
+2026-11-26T00:06:55.4730453Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-26T00:06:55.4736609Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/adonis-vos/adonis-vos
+2026-11-26T00:06:55.4776175Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-26T00:06:55.4813876Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-26T00:06:55.5178487Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-26T00:06:55.5229959Z http.https://github.com/.extraheader
+2026-11-26T00:06:55.5252054Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-26T00:06:55.5322541Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-26T00:06:55.5804566Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-26T00:06:55.5864060Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-26T00:06:55.6308560Z Cleaning up orphan processes
+2026-11-26T00:06:55.6760573Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
